@@ -2,6 +2,7 @@
 title: "Dragan Solak Analiz Ediyor!"
 date: 2013-10-31 12:00:00 +0300
 permalink: /yazilar/dragan-solak-analiz-ediyor
+published: false
 summary: "Beşiktaş'ta oynayan Dragan Solak, Avrupa Kulüpler Şampiyonası'nda Hikaru Nakamura'ya karşı oynadığı oyunu kendisi analiz ediyor."
 ---
 
