@@ -28,9 +28,9 @@ Açılış yavaş yavaş tamamlanırken beyazın taşlarını **izole vezir piyo
 [BlackElo "2687"]
 [FEN "r1bqk2r/pp3ppp/2n2n2/3p2B1/Qb6/2N3P1/PPP2P1P/R3KBNR w KQkq - 0 9"]
 [SetUp "1"]
-[Orientation "white"]
 
-{[P]} 9. Ne2! { [%cal Ge2c3] } 9... Bxc3+ (9... Bg4 10. Bg2 Bxe2 11. Kxe2 O-O 12. Nxd5 Qd7 $132 { Esquivel León, Jorge A. - Somani, Sunil K., 1/2-1/2, MEX-IND 21, 2021, https://lichess.org/b81csgf6 } { [%csl Ge2] }) 10. Nxc3 Qe7+ 11. Be2 Be6 12. O-O-O O-O-O {[P]} 13. Bb5! d4 14. Bxc6 dxc3 15. Qxa7 cxb2+ 16. Kb1 Qb4 17. Bf4 1-0
+{ [P] } 9. Ne2! { [%cal Ge2c3] } 9... Bxc3+ (9... Bg4 10. Bg2 Bxe2 11. Kxe2 O-O 12. Nxd5 Qd7! $132 { Esquivel León, Jorge A. - Somani, Sunil K., 1/2-1/2, ICCF 2021 } { [%csl Gd4,Re2][%cal Bd7a4,Gc6d4] }) 10. Nxc3 Qe7+ 11. Be2 Be6 12. O-O-O O-O-O { [P] } 13. Bb5! d4 14. Bxc6! dxc3 15. Qxa7 cxb2+ 16. Kb1! (16. Kxb2?? Qb4+ $10) 16... Qb4 17. Bf4 { 1-0 White wins. } 1-0
+
 </pgn-player>
 {% endraw %}
 
