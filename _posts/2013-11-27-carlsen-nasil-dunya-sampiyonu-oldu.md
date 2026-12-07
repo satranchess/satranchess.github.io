@@ -25,7 +25,7 @@ Satrançseverlerin uzun süredir beklediği Anand ve Carlsen arasındaki Dünya 
 
 ![kasparovtwit]({{ '/assets/images/carlsen-2013/kasparovtwit.jpg' | relative_url }})
 
-Hindistan’ın Chennai şehrinde devam eden mücadelede, Anand ev sahibi olmanın avantajını yaşarken, Carlsen ise çoğunlukla favori kabul ediliyor. İki tarafın da artı ve eksilerinin dengeli olduğunu düşündüğüm mücadelede Carlsen için en büyük dezavantaj Carlsen ‘in tecrübesiz, Anand’ ın ise “maç oyunculuğu” konusunda yeterince deneyimli olması.
+Hindistan’ın Chennai şehrinde devam eden mücadelede, Anand ev sahibi olmanın avantajını yaşarken, Carlsen ise çoğunlukla favori kabul ediliyor. İki tarafın da artı ve eksilerinin dengeli olduğunu düşündüğüm mücadelede Carlsen için en büyük dezavantaj Carlsen'in tecrübesiz, Anand’ ın ise “maç oyunculuğu” konusunda yeterince deneyimli olması.
 
 Bir satrançsever olarak iki dev ismin, böylesi önemli bir karşılaşmada izleyicileri tatmin etmek gibi zorunluluğu olduğunu düşünmesem de yine de, maçın böyle heyecansız devam etmeyeceğini umuyorum.
 
@@ -84,7 +84,7 @@ Rgf3 Kg8 ½-½
 
 ![anandcarlsen3]({{ '/assets/images/carlsen-2013/anandcarlsen3.jpeg' | relative_url }})
 
-“*Açılıştan sonra konum çok karışıktı ve ayrıntılara rakibimin daha çok hakim olduğunu düşünüyordum. Kararlarım biraz ihtiyatlıydı. İlk iki oyunun tatmin edici olmadığını biliyorum, ama henüz ısınıyoruz*. *Eminim önümüzdeki maçlar daha iyi olacaktır. Bence bu iki maçta, iki taraf birbirinin ne yapmaya çalıştığını anladı. Bundan sonra her şey daha ilginç olacak.” –*Anand
+“*Açılıştan sonra konum çok karışıktı ve ayrıntılara rakibimin daha çok hakim olduğunu düşünüyordum. Kararlarım biraz ihtiyatlıydı. İlk iki oyunun tatmin edici olmadığını biliyorum, ama henüz ısınıyoruz*. *Eminim önümüzdeki oyunlar daha iyi olacaktır. Bence bu iki oyunda, iki taraf birbirinin ne yapmaya çalıştığını anladı. Bundan sonra her şey daha ilginç olacak.” –*Anand
 
 ![carlsenfan]({{ '/assets/images/carlsen-2013/carlsenfan.jpg' | relative_url }})
 
@@ -97,7 +97,7 @@ Rgf3 Kg8 ½-½
 
 ![carlsen2]({{ '/assets/images/carlsen-2013/carlsen2.jpg' | relative_url }})
 
-Hepimizin bildiği gibi son üç oyunda iki puan alan Norveçli Büyükusta Magnus Carlsen, Dünya Şampiyonu Viswanathan Anand karşısında, maçın bitimine beş maç kala büyük bir avantaj elde etti.
+Hepimizin bildiği gibi son üç oyunda iki puan alan Norveçli Büyükusta Magnus Carlsen, Dünya Şampiyonu Viswanathan Anand karşısında, maçın bitimine beş oyun kala büyük bir avantaj elde etti.
 
 Benim yorumum ise şu; Kasparov’un *Benim Ustalarım* ismiyle dilimize aktarılan kitabında, dünya şampiyonlarını içinde bulundukları dönemden bağımsız değerlendirmemek gerektiği yorumunu yapıyordu. Şimdiye kadar öyle görünüyor ki, Carlsen de selefleri gibi (henüz ünvanı ele geçirmemiş olsa da) bir dönemin kapanışına işaret ediyor: O dönem, açılış analizlerinin oyunsonuna kadar gittiği, yeniliklerin 30’lu hamlelerde bulunduğu, oyunun “makineleştiği” bir dönemdir. Artık mücadele, açılış hamleleri, bilgisayar değerlendirmeleri ne olursa olsun, oyunun başından sonuna kadar sürecek ve bilgisayarın varlığı sebebiyle belki “gerçek kazanan” masa başında, daha çok mücadeleciliği sayesinde belirlenecek. Yeni dönemin müjdecisi Carlsen, açılıştan hiçbir şey ummadan, fazla teorik münakaşalara girmeden, açılıştan oynanabilir konumlarla çıkarak rakibiyle sadece “satranç” oynamak istiyor. Oyunun son anına kadar konumun “suyunu sıkarcasına” en küçük üstünlüklerin bile izini sürüyor.
 
