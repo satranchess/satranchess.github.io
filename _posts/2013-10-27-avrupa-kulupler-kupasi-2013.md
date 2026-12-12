@@ -89,7 +89,7 @@ Kamsky a8-h1 çaprazında fena açmaza yakalanmış siyahın durumundan ince bir
 </pgn>
 {% endraw %}
 
-Beyazın oyunu bitirmesi için yalnız doğru fikri bulması gerekiyor.
+Beyazın konumu her türlü kazanç gibi ve oyunu bitirmek için en hızlı fikri bulmuştu. Sizce bu fikir ne olabilir?
 
 {% raw %}
 <pgn>
