@@ -449,13 +449,13 @@ Anand’ın sekundantlarından biri olan Wojtaszek a-hattında yarattığı inis
 [FEN "r7/1n1n1pk1/1p1p2p1/3P4/1PP2q1p/r1NB1P2/1K1R1QPP/7R b - - 0 1"]
 
 1... Nbc5 $3 2. bxc5 Nxc5 {Atın c5’deki konumu sayesinde, kalelerin istilası kaçınılmaz oluyor.} 3. Be4 Rb3+
-4. Kc2 Raa3 0-1
+4. Kc2 Raa3 {Siyah terk etti.}
 </pgn>
 {% endraw %}
 
 SOCAR adına Giri’nin galibiyeti ise sonucu değiştirememişti.
 
-Siyahın rok yaparak gelişimini tamamlaması için bir hamleye ihtiyacı var. Beyazın ise basit bir şekilde bunu önlemesi mümkün değil. Örneğin; 1.Re1 O-O 2.Rxe7 bxc4 3.Qb7 Nbd7 yüzünden etkisiz. Giri bu yüzden şahı merkezde tutmanın tek yolunu buluyor.
+Sonra göreceğimiz konum, tipik bir merkezde kalmış şah temasını içeriyor. Siyahın rok yaparak gelişimini tamamlaması için bir hamleye ihtiyacı var. Beyazın ise basit bir şekilde bunu önlemesi mümkün değil. Örneğin; 1.Re1 O-O 2.Rxe7 bxc4 3.Qb7 Nbd7 yüzünden etkisiz. Giri bu yüzden şahı merkezde tutmanın tek yolunu buluyor.
 
 {% raw %}
 <pgn>
