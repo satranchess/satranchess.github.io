@@ -228,23 +228,7 @@ Beyazın 19.Bb2 hamlesinden sonraki konumdayız. Siyahlar açılışta verdiği 
 [SetUp "1"]
 [FEN "r1r3k1/p2n1pbp/1q3np1/3P4/b1P5/Pp1BPN2/1B3PPP/RN1QK2R b KQ - 0 19"]
 
-19... Nxd5 20. Qd2 $4 {20.Bxg7’den sonra direnç göstermek mümkün olabilir.} 20... Bxb2 21. Qxb2 *
-</pgn>
-{% endraw %}
-
-Beyazın büyük hatasından sonra, siyahın inisiyatifi merkezde kalmış şaha karşı atağa dönüşüyor.
-
-{% raw %}
-<pgn>
-[White "Lindgren"]
-[Black "Giri"]
-[WhiteElo "2278"]
-[BlackElo "2749"]
-[Result "0-1"]
-[SetUp "1"]
-[FEN "r1r3k1/p2n1p1p/1q4p1/3n4/b1P5/Pp1BPN2/1Q3PPP/RN2K2R b KQ - 0 21"]
-
-21... Nxe3 $1 22. fxe3 Qxe3+ 23. Be2 Rxc4 {Tehdit Rc2.} 24. Nbd2 Nc5 $1 25. Kf1 Rc2 26. Qf6 Ne4 0-1
+19... Nxd5 20. Qd2 $4 {20.Bxg7’den sonra direnç göstermek mümkün olabilir.} 20... Bxb2 21. Qxb2 Nxe3 $1 22. fxe3 Qxe3+ 23. Be2 Rxc4 {Tehdit Rc2.} 24. Nbd2 Nc5 $1 25. Kf1 Rc2 26. Qf6 Ne4 0-1
 </pgn>
 {% endraw %}
 
