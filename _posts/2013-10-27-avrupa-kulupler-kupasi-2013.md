@@ -473,7 +473,7 @@ zamanı!} 3. Qf5 $1 Nbd7 4. Bxf7 $1 {Basit ve etkili. Bu hamle olmasaydı, belki
 </pgn>
 {% endraw %}
 
-Beyaz üstün, fakat kazanca giden ve zorunlu hamlelerden oluşan yol öğretici.
+Beyaz taşlarla oynayan Motylev yanda gördüğümüz konumda kazanca giden ve zorunlu hamlelerden oluşan yol öğretici yolu gösteriyor.
 
 {% raw %}
 <pgn>
@@ -489,31 +489,6 @@ Beyaz üstün, fakat kazanca giden ve zorunlu hamlelerden oluşan yol öğretici
 </pgn>
 {% endraw %}
 
-29\. Avrupa Kulüpler Kupası Final Sıralaması (ilk 20)
 
-<table>
-<tbody>
-<tr><td>1</td><td>5</td><td>CZE</td><td></td><td>[G-Team Novy Bor](http://chess-results.com/tnr110527.aspx?lan=1&amp;ad=no&amp;art=20&amp;turdet=YES&amp;flag=30&amp;wi=984&amp;snr=5)</td><td>7</td><td>6</td><td>1</td><td>0</td><td>13</td><td>236.0</td><td>28.5</td><td>181.0</td><td>165.00</td></tr>
-<tr><td>2</td><td>2</td><td>RUS</td><td></td><td>[Malachite](http://chess-results.com/tnr110527.aspx?lan=1&amp;ad=no&amp;art=20&amp;turdet=YES&amp;flag=30&amp;wi=984&amp;snr=2)</td><td>7</td><td>5</td><td>2</td><td>0</td><td>12</td><td>211.0</td><td>32.0</td><td>152.0</td><td>125.00</td></tr>
-<tr><td>3</td><td>1</td><td>AZE</td><td></td><td>[SOCAR](http://chess-results.com/tnr110527.aspx?lan=1&amp;ad=no&amp;art=20&amp;turdet=YES&amp;flag=30&amp;wi=984&amp;snr=1)</td><td>7</td><td>5</td><td>1</td><td>1</td><td>11</td><td>244.0</td><td>29.0</td><td>180.0</td><td>137.00</td></tr>
-<tr><td>4</td><td>9</td><td>FRA</td><td></td><td>[Clichy Echecs 92](http://chess-results.com/tnr110527.aspx?lan=1&amp;ad=no&amp;art=20&amp;turdet=YES&amp;flag=30&amp;wi=984&amp;snr=9)</td><td>7</td><td>5</td><td>1</td><td>1</td><td>11</td><td>206.0</td><td>29.0</td><td>168.5</td><td>126.75</td></tr>
-<tr><td>5</td><td>3</td><td>RUS</td><td></td><td>[Saint-Petersburg](http://chess-results.com/tnr110527.aspx?lan=1&amp;ad=no&amp;art=20&amp;turdet=YES&amp;flag=30&amp;wi=984&amp;snr=3)</td><td>7</td><td>5</td><td>1</td><td>1</td><td>11</td><td>199.5</td><td>29.0</td><td>166.0</td><td>123.00</td></tr>
-<tr><td>6</td><td>4</td><td>RUS</td><td></td><td>[Ugra](http://chess-results.com/tnr110527.aspx?lan=1&amp;ad=no&amp;art=20&amp;turdet=YES&amp;flag=30&amp;wi=984&amp;snr=4)</td><td>7</td><td>5</td><td>0</td><td>2</td><td>10</td><td>204.0</td><td>28.5</td><td>175.0</td><td>118.00</td></tr>
-<tr><td>7</td><td>6</td><td>RUS</td><td></td><td>[PGMB-Rostov](http://chess-results.com/tnr110527.aspx?lan=1&amp;ad=no&amp;art=20&amp;turdet=YES&amp;flag=30&amp;wi=984&amp;snr=6)</td><td>7</td><td>5</td><td>0</td><td>2</td><td>10</td><td>195.5</td><td>28.0</td><td>168.5</td><td>108.00</td></tr>
-<tr><td>8</td><td>10</td><td>BLR</td><td></td><td>[Minsk](http://chess-results.com/tnr110527.aspx?lan=1&amp;ad=no&amp;art=20&amp;turdet=YES&amp;flag=30&amp;wi=984&amp;snr=10)</td><td>7</td><td>5</td><td>0</td><td>2</td><td>10</td><td>187.0</td><td>27.5</td><td>150.5</td><td>96.50</td></tr>
-<tr><td>9</td><td>17</td><td>SUI</td><td></td><td>[Reichenstein SSB](http://chess-results.com/tnr110527.aspx?lan=1&amp;ad=no&amp;art=20&amp;turdet=YES&amp;flag=30&amp;wi=984&amp;snr=17)</td><td>7</td><td>5</td><td>0</td><td>2</td><td>10</td><td>174.5</td><td>29.0</td><td>134.5</td><td>84.00</td></tr>
-<tr><td>10</td><td>7</td><td>ITA</td><td></td><td>[O.R. Padova](http://chess-results.com/tnr110527.aspx?lan=1&amp;ad=no&amp;art=20&amp;turdet=YES&amp;flag=30&amp;wi=984&amp;snr=7)</td><td>7</td><td>5</td><td>0</td><td>2</td><td>10</td><td>168.0</td><td>23.5</td><td>183.0</td><td>125.00</td></tr>
-<tr><td>11</td><td>12</td><td>BEL</td><td></td><td>[Amay Chess Club](http://chess-results.com/tnr110527.aspx?lan=1&amp;ad=no&amp;art=20&amp;turdet=YES&amp;flag=30&amp;wi=984&amp;snr=12)</td><td>7</td><td>4</td><td>1</td><td>2</td><td>9</td><td>155.5</td><td>24.0</td><td>156.5</td><td>92.50</td></tr>
-<tr><td>12</td><td>24</td><td>SWE</td><td></td><td>[Limhamns SK](http://chess-results.com/tnr110527.aspx?lan=1&amp;ad=no&amp;art=20&amp;turdet=YES&amp;flag=30&amp;wi=984&amp;snr=24)</td><td>7</td><td>4</td><td>1</td><td>2</td><td>9</td><td>138.0</td><td>21.5</td><td>171.0</td><td>100.50</td></tr>
-<tr><td>13</td><td>19</td><td>ITA</td><td></td><td>[A.S.I. Bologna](http://chess-results.com/tnr110527.aspx?lan=1&amp;ad=no&amp;art=20&amp;turdet=YES&amp;flag=30&amp;wi=984&amp;snr=19)</td><td>7</td><td>4</td><td>1</td><td>2</td><td>9</td><td>133.0</td><td>23.0</td><td>145.0</td><td>83.75</td></tr>
-<tr><td>14</td><td>8</td><td>AZE</td><td></td><td>[Odlar Yurdu](http://chess-results.com/tnr110527.aspx?lan=1&amp;ad=no&amp;art=20&amp;turdet=YES&amp;flag=30&amp;wi=984&amp;snr=8)</td><td>7</td><td>3</td><td>2</td><td>2</td><td>8</td><td>185.5</td><td>25.5</td><td>177.5</td><td>89.50</td></tr>
-<tr><td>15</td><td>25</td><td>NOR</td><td></td><td>[Asker](http://chess-results.com/tnr110527.aspx?lan=1&amp;ad=no&amp;art=20&amp;turdet=YES&amp;flag=30&amp;wi=984&amp;snr=25)</td><td>7</td><td>4</td><td>0</td><td>3</td><td>8</td><td>156.0</td><td>28.0</td><td>128.0</td><td>62.50</td></tr>
-<tr><td>16</td><td>11</td><td>GRE</td><td></td><td>[Peristeri](http://chess-results.com/tnr110527.aspx?lan=1&amp;ad=no&amp;art=20&amp;turdet=YES&amp;flag=30&amp;wi=984&amp;snr=11)</td><td>7</td><td>4</td><td>0</td><td>3</td><td>8</td><td>153.5</td><td>25.5</td><td>150.5</td><td>76.00</td></tr>
-<tr><td>17</td><td>20</td><td>TUR</td><td></td><td>[Beşiktaş JK](http://chess-results.com/tnr110527.aspx?lan=1&amp;ad=no&amp;art=20&amp;turdet=YES&amp;flag=30&amp;wi=984&amp;snr=20)</td><td>7</td><td>4</td><td>0</td><td>3</td><td>8</td><td>133.5</td><td>26.0</td><td>129.5</td><td>61.00</td></tr>
-<tr><td>18</td><td>15</td><td>BEL</td><td></td><td>[S.F. Wirtzfeld](http://chess-results.com/tnr110527.aspx?lan=1&amp;ad=no&amp;art=20&amp;turdet=YES&amp;flag=30&amp;wi=984&amp;snr=15)</td><td>6</td><td>4</td><td>0</td><td>2</td><td>8</td><td>126.5</td><td>21.0</td><td>143.0</td><td>82.50</td></tr>
-<tr><td>19</td><td>16</td><td>HUN</td><td></td><td>[Haladas VSE, Szombathely](http://chess-results.com/tnr110527.aspx?lan=1&amp;ad=no&amp;art=20&amp;turdet=YES&amp;flag=30&amp;wi=984&amp;snr=16)</td><td>7</td><td>3</td><td>2</td><td>2</td><td>8</td><td>126.0</td><td>25.0</td><td>122.0</td><td>66.75</td></tr>
-<tr><td>20</td><td>14</td><td>BEL</td><td></td><td>[SK 47 Eynatten](http://chess-results.com/tnr110527.aspx?lan=1&amp;ad=no&amp;art=20&amp;turdet=YES&amp;flag=30&amp;wi=984&amp;snr=14)</td><td>7</td><td>4</td><td>0</td><td>3</td><td>8</td><td>124.0</td><td>22.5</td><td>131.0</td><td>70.00</td></tr>
-</tbody>
-</table>
 
 Turnuva sayfası: [http://euro2013.chessdom.com/](http://euro2013.chessdom.com/)
