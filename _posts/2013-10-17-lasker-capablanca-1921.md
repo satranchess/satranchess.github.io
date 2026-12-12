@@ -34,11 +34,7 @@ Jose Raul Capablanca ve Emmanuel Lasker arasındaki ünvan maçı, 1921 yılınd
 1. d4 d5 2. Nf3 e6 3. c4 Nf6 4. Bg5 Be7 5. e3 Nbd7 6. Nc3 O-O 7. Rc1 {[D] O zamanların açılış bilgisine göre bu konumlar, günümüzde oynandığından daha fazla rağbet görüyordu. Oyuncular doğal olarak daha “modern” denebilecek açılışları sıklıkla kullanmıyor ve genelde 1.d4 d5 ya da 1.e4 e5 hamleleriyle oyuna başlıyorlardı. Lasker ve Capablanca Dünya Şampiyonluğu maçında oynanan 14 oyunun hiçbirinde bu durumun değişmemesi söylediklerme delil olarak kullanılabilir!}
 7... b6 (7... c6 {Capablanca varyantı olarak biliniyor.} 8. Bd3 dxc4 9. Bxc4 Nd5 10. Bxe7 Qxe7 11. O-O Nxc3 12. Rxc3 e5 (12... b6 {Modern ana varyant.}) 13. dxe5 {Eski ana varyant.} (13. Bb3 exd4 14. exd4 Nf6 15. Re1 Qd6 16. Ne5 Nd5 {İlginç bir şekilde siyah piyon h6’da olduğunda bu konum Lasker varyantına dönüşüyor. Bununla ilgili olara 1989 Adaylar Turnuvası’nın ünlü ve öğretici Karpov – Yusupov [partisi](https://www.satranchess.com/ozel/PWTigWhy/) hatırlanmalı.}) 13... Nxe5 14.Nxe5 Qxe5 15.f4 Qe7?! 16. f5! {Bilinen çok eski bir numara; beyaza güzel bir hücum verir.})
 {Kasparov 7…b6 hamlesini “?!” ile işaretliyor ve 7…c6’nın doğru olduğunu söylüyor.}
-
-8. Bd3 dxc4 9. Bxc4 Nd5 10. Bxe7 Qxe7 11. O-O Nxc3 12. Rxc3 e5 (12... b6 {* Modern ana varyant.*}) 13. dxe5 {Eski ana varyant.} (13. Bb3 exd4 14. exd4 Nf6 15. Re1 Qd6 (15... Qe4)
-16. Ne5 Nd5 {*. Siyah piyon h6’da olduğunda bu Lasker varyantı. Bu konumla ilgili, 1989 Adaylar Turnuvası’nın
-ünlü ve öğretici Karpov – Yusupov maçı hatırlanmalı.*}) 13... Nxe5 14. Nxe5 Qxe5 15. f4 Qe7 $6 16. f5 $1
-{Bilinen çok eski bir numara; beyaza güzel bir hücum verir.}) 8. cxd5 exd5 9. Bb5 $5 {Capablanca’nın fikri}
+8. cxd5 exd5 9. Bb5 $5 {Capablanca’nın fikri}
 9... Bb7 10. Qa4 $6 {Kasparov bu hamle yerine Capa’nın neden Teichmann’a karşı oynadığı gibi O-O hamlesini
 tercih etmediğini soruyor. Capablanca,J-Teichmann,R/Berlin 1913.} (10. O-O a6 11. Ba4 Rc8 12. Qe2 c5 13. dxc5)
 10... a6 11. Bxd7 Nxd7 12. Bxe7 Qxe7 13. Qb3 {Oyunun ilk kritik konumu. [D] Bir değerlendirme yapmak
