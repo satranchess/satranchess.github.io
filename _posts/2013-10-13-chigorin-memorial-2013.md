@@ -188,7 +188,7 @@ sürprizi oyunu bitiriyor. Oyundaki hamlenin ardından Beyaz terk etti.})
 [SetUp "1"]
 [FEN "8/r5k1/3pP1p1/p1pP1pP1/2P5/1P6/1K6/R7 w - - 10 57"]
 
-1.b4 $1 {Siyah terk etti.}
+57. b4 $1 {Siyah terk etti.}
 </pgn>
 {% endraw %}
 
