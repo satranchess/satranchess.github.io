@@ -85,10 +85,10 @@ Beyazın 30.Bd4?? hamlesinden sonra oluşan konumda Fransız Büyükusta oyunu �
 
 {Bu hamleyle siyah, fili ve oyunu kazanıyor.}
 
-31. Bxg7 {31.Bxc5 Re1+ 32.Kh2 Qb5! ve siyah Rh1 ile Qxc5 tehditleri sayesinde kazanır.} 31... Re1+ 32. Kh2 Ne3
-32. Qb3+ Kxg7 33. Qb8 {Siyahın iki hamlede matı kaçırsa da kazancı kaçırmadığını belirtmeliyiz. 35…Qxh3!!
-hamlesiyle beyaz iki hamlede mat olurdu.,} 33... Rh1+ {35 Kxh1.Qd1+ 36.Kh2 Nf1+ 37.Kh1 Nxg3+ 38.Kh2 Qh1+
-39.Kxg3 Qg2+ 40.Kf4 Qh2} 0-1
+31. Bxg7 (31.Bxc5 Re1+ 32.Kh2 Qb5!) {ve siyah Rh1 ile Qxc5 tehditleri sayesinde kazanır.} 31... Re1+ 32. Kh2 Ne3
+33. Qb3+ Kxg7 34. Qb8 {Siyahın iki hamlede matı kaçırsa da kazancı kaçırmadığını belirtmeliyiz. 34…Qxh3!!
+hamlesiyle beyaz iki hamlede mat olurdu.} 34... Rh1+ (35 Kxh1.Qd1+ 36.Kh2 Nf1+ 37.Kh1 Nxg3+ 38.Kh2 Qh1+
+39.Kxg3 Qg2+ 40.Kf4 Qh2) 0-1
 </pgn>
 {% endraw %}
 
