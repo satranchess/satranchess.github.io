@@ -131,12 +131,12 @@ Beşinci turu oynanacak olan Chigorin Memorial’da 4/4 puan ile zirvede bulunan
 [SetUp "1"]
 [FEN "4r1k1/pp3ppp/1b6/3q1r2/1P1B4/P2Q1NP1/3P2KP/R6R b - - 0 1"]
 
-{Açılışta beyazın işleri hiç iyi gitmedi ve eğer bir şans yakalayabilirse kalelerini oyuna getirerek durumu eşitlemeye çalışacak.
-
-SİYAH OYNAR KAZANIR!}
-
 </pgn>
 {% endraw %}
+
+Açılışta beyazın işleri hiç iyi gitmedi ve eğer bir şans yakalayabilirse kalelerini oyuna getirerek durumu eşitlemeye çalışacak.
+
+SİYAH OYNAR KAZANIR!
 
 
 
