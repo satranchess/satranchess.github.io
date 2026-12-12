@@ -301,8 +301,8 @@ Beyaz kazanç durumda,
 [SetUp "1"]
 [FEN "1r2n1k1/5pbp/3Q2p1/2p1P2q/2B5/2P4P/P4BP1/3R2K1 w - - 0 1"]
 
-(1. Qxb8 Qxd1+ 2. Kh2 {yeterli görünüyor. Fakat Karjakin daha güçlü bir hamleyle bitiriyor.}) 
-1.Bxf7+! {Siyah terk etti.} 1… Kxf7 (1… Kh8 2.Qxb8 şimdi daha da etkili) 2.Qd5+ ve ardından Bc5 ile birkaç hamle sonra mat.
+{1. Qxb8 Qxd1+ 2. Kh2 {yeterli görünüyor, Fakat Karjakin daha güçlü bir hamleyle bitiriyor.} 
+1.Bxf7+! {Siyah terk etti, çünkü} 1… Kxf7 (1… Kh8 2.Qxb8 şimdi daha da etkili olurdu.) 2.Qd5+ {ve ardından Bxc5 ile birkaç hamle sonra mat.}
 
 </pgn>
 {% endraw %}
