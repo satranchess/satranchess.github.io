@@ -75,10 +75,10 @@ Sıradaki örnekte Kamsky a8-h1 çaprazında fena açmaza yakalanmış siyahın 
 [SetUp "1"]
 [FEN "8/7p/4p1p1/pprn4/4k3/P1P3PP/4KP2/1R1N4 b - - 0 35"]
 
-{[D] 35.Ke2? hamlesi siyahın işini kolaylaştırıyor.}
-
 </pgn>
 {% endraw %}
+
+35.Ke2? hamlesi siyahın işini kolaylaştırıyor.
 
 
 
