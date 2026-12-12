@@ -103,7 +103,7 @@ günümüzde 5. Bg5 ya 5. Bf4 daha etkili kabul ediliyor. Ayrıca bugün, Siyah 
 hamlede gerçekleştirmesinin önemli olduğunu biliyoruz.} 5... Be7 6. Bd3 (6.c5 {Fil f4 karesinde iken daha
 etkili olduğu düşünülen bu hamle beyaza avantaj vermiyor. Fakat Steinitz tarafından başarıyla kullanıldı.} 6... c6 7.b4 O-O 8.Bb2 Qc7 9.Be2 Ne8?! {Bugün Nimzowitsch’in piyon zincirini yıkma fikriyle, Siyahın 9…e5! hamlesini yapması gerektiğini biliyoruz. Siyah yavaş f5-Nf6-Ne4 planını uygulayarak beyaza vezir kanadında hız kazanma fırsatı verdi. Steinitz – Chigorin, 1892 Havana World Championship 1–0.}) 6... O-O 7. O-O dxc4 8. Bxc4 c5 {Siyah bir hamlede …c5 sürdü ve eşitliğe
 çok yakın.} 9. Qe2 {Teorik olarak Furman varyantı olarak bilinen sistemi bir hamle geriden takip ediyor beyaz.
-Bu sebeple üstünlük elde edememesi şaşırtıcı değil. Furman Varyantı’na 1.d4 d5 2.c4 dxc4 e6 5.Bxc4 6.O-O 7.Qe2
+Bu sebeple üstünlük elde edememesi şaşırtıcı değil. Furman Varyantı’na 1.d4 d5 2.c4 dxc4 3.e3 Af6 4.Af3 e6 5.Fxc4 a6 6.0–0 c5 7.Ve2
 hamlelerinden sonra ulaşılıyor.} 9... a6 10. Rd1 b5 11. Bd3 Bb7 12. e4 cxd4 13. Nxd4 Ne5 14. Nb3 Nxd3 15. Rxd3
 Qc7 16. e5 {Beyaz şah kanadından saldırıyı başlatıyor. Bu hamle oynanmazsa fil çiftine ve taş gelişimi
 avantajına sahip olan siyah üstünlüğü ele alacak.} 16... Nd5 17. Rg3 Nxc3 18. Rxc3 Qd7 19. Rg3 Rfd8
