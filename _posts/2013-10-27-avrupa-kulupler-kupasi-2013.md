@@ -469,7 +469,7 @@ Sonra göreceğimiz konum, tipik bir merkezde kalmış şah temasını içeriyor
 
 1. d6 $1 Bxd6 2. Re1+ Kf8 {Siyah şah merkezde kaldı, şimdi siyahın gelişmesine müsaade etmeden saldırma
 zamanı!} 3. Qf5 $1 Nbd7 4. Bxf7 $1 {Basit ve etkili. Bu hamle olmasaydı, belki de siyah toparlanabilirdi.
-Şimdiyse şahın konumu ciddi bir şekilde sarsılıyor.} 4... Ne5 5. Rxe5 Bxe5 6. Bb3 Re8 7. Be3 b4 8. Bf4 $1 1-0
+Şimdiyse şahın konumu ciddi bir şekilde sarsılıyor.} 4... Ne5 5. Rxe5 Bxe5 6. Bb3 Re8 7. Be3 b4 8. Bf4 $1 {1-0}
 </pgn>
 {% endraw %}
 
@@ -485,10 +485,8 @@ Beyaz taşlarla oynayan Motylev yanda gördüğümüz konumda kazanca giden ve z
 [SetUp "1"]
 [FEN "6k1/5p1p/1P1p2pb/2pNp3/4P3/prPP4/5PPP/R4K2 w - - 0 1"]
 
-1. Rxa3 $1 Rxa3 2. b7 Rb3 3. Nb4 cxb4 4. b8=Q+ Kg7 5. cxb4 1-0
+1. Rxa3 $1 Rxa3 2. b7 Rb3 3. Nb4 cxb4 4. b8=Q+ Kg7 5. cxb4 {Siyah terk etti.}
 </pgn>
 {% endraw %}
 
 
-
-Turnuva sayfası: [http://euro2013.chessdom.com/](http://euro2013.chessdom.com/)
