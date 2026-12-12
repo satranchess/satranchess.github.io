@@ -149,12 +149,10 @@ SİYAH OYNAR KAZANIR!
 [SetUp "1"]
 [FEN "r2q1rk1/1p1bbppp/4p3/pP1n4/P1R5/3B1Q2/1B1N1PPP/5RK1 w - - 0 1"]
 
-{Klasikleri iyi incelemenin meyveleri. Beyaz taşların hepsi şah kanadına yönlenmiş ve bitirici vuruşa hazır halde bekliyorlar. Kazanca giden fikir, ilk kez Nimzowitsch – Tarrasch, St. Petersburg 1914 maçında Tarrasch tarafından uygulandı!}
-
 </pgn>
 {% endraw %}
 
-
+Klasikleri iyi incelemenin meyveleri. Beyaz taşların hepsi şah kanadına yönlenmiş ve bitirici vuruşa hazır halde bekliyorlar. Kazanca giden fikir, ilk kez Nimzowitsch – Tarrasch, St. Petersburg 1914 maçında Tarrasch tarafından uygulandı!
 
 BEYAZ OYNAR KAZANIR!
 
