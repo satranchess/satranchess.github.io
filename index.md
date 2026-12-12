@@ -2,6 +2,10 @@
 layout: base
 ---
 
+## Yazılar
+
+{% include posts.html %}
+
 ## Yayınlar
 
 
@@ -11,11 +15,6 @@ layout: base
   *Satranç vs.*, yayın yönetmenliğini yürüttüğüm dijital satranç dergisi. Dergiye göz atmak için tıklayın.
 - [{% include icon.html name="lichess" %}Lichess Blog Yazıları](https://lichess.org/@/NaSil/blog)
   Blog yazılarını Lichess üzerinde sürdürüyorum. Türkçe ve İngilizce blog yazılarıma buradan göz atabilirsiniz.
-
-
-## Yazılar
-
-{% include posts.html %}
 
 ## Videolar
 
