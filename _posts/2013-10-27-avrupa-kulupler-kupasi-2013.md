@@ -365,7 +365,7 @@ Siyah a2-g8 çaprazında tehlikeli açmaza yakalanmış durumda. Beyaz beklenmed
 </pgn>
 {% endraw %}
 
-Siyah için açılış çok kötü gitti. 15 hamle sonra oluşan konumda hala şah kanadı taşlarını çıkamıyor ve …g6-Bg7 ile iki hamleye ihtiyacı var. Zhigalko kendi gelişimine 16.Nd2 ile devam etmek yerine “merkezde kalmış şaha karşı hücum”un temel kuralını uyguluyor: Merkez hatları açmak!
+Sıradaki örnekte Siyah için açılış çok kötü gitti. 15 hamle sonra oluşan konumda hala şah kanadı taşlarını çıkamıyor ve …g6-Bg7 ile iki hamleye ihtiyacı var. Zhigalko kendi gelişimine 16.Nd2 ile devam etmek yerine “merkezde kalmış şaha karşı hücum”un temel kuralını uyguluyor: Merkez hatları açmak!
 
 {% raw %}
 <pgn>
@@ -374,14 +374,14 @@ Siyah için açılış çok kötü gitti. 15 hamle sonra oluşan konumda hala ş
 [WhiteElo "2683"]
 [BlackElo "2666"]
 [SetUp "1"]
-[FEN "r2qkb1r/1p3ppp/p1n1p3/2Pp4/1P6/2P1P1Q1/P1B3PP/RN3RK1 w kq - 0 15"]
+[FEN "r2qkb1r/1p3ppp/p1n1p3/2Pp4/1P6/2P1P1Q1/P1B3PP/RN3RK1 w kq - 1 16"]
 
-15. e4 $1 {Bu hamle sayesinde beyaz, siyah şaha zaman vermeden ulaşmaya çalışıyor.} 15... g6 16. exd5 exd5 17.
-Na3 Be7 {19.Rad1…} *
+16. e4 $1 {Bu hamle sayesinde beyaz, siyah şaha zaman vermeden ulaşmaya çalışıyor.} 16... g6 17. exd5 exd5 18. Na3 Be7 19.Rad1 {Beyaz konumdaki üstünlüğünü oyunun sonuna kadar sürdürdü. Siyah 38. hamlede oyunu terk etti.}
+
 </pgn>
 {% endraw %}
 
-Beyaz konumdaki üstünlüğünü oyunun sonuna kadar sürdürdü. Siyah 38. hamlede oyunu terk etti.
+
 
 Dördüncü turdan iki oyunla devam:
 
