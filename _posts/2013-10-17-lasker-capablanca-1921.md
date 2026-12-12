@@ -112,7 +112,7 @@ oyun Lasker’in saldırısından daha etkili olacakmış gibi duruyor.} 20. Bh6
 Qxb7 24. Bh6 Qd5 25. b3 Qd4 26. Rf1 Rd5 27. Re3 Ba3 {[D] Ancak siyah c ve d hattında tam bir kontrol
 sağlamasını rağmen beyazın savunma duvarını aşamıyor.} 28. g3 Qb2 29. Re1 Rc2 30. Qf3 Be7 31. R3e2 Rxe2 32.
 Rxe2 Qb1+ 33. Kg2 Bf8 34. Bf4 h6 35. h4 b4 36. Qe4 Qxe4+ 37. Rxe4 Kg7 38. Rc4 Bc5 39. Kf3 g5 40. hxg5 hxg5 41.
-Bxg5 ½-½
+Bxg5 {Taraflar beraberlikte anlaştılar.} 
 </pgn>
 {% endraw %}
 
