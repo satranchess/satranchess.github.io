@@ -145,12 +145,8 @@ Dünya Şampiyonluğu mücadelesinin üçüncü maçı nispeten uzun, fakat iki 
 [Result "½-½"]
 
 1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bb5 d6 5. d4 Bd7 6. O-O Be7 {[D] Oynandığı zamanın tabya konumlarından.} 7.
-Re1 {En popüler hamle. Fikrim sorulacak olursa,} (7. Bxc6 Bxc6 8. Re1 exd4 9. Nxd4 {daha pratik görünüyor.
-İlginç olan, siyahın fil çiftine karşı beyazın elde ettiği duble piyonun bu konumda olmaması. Fakat yarı açık
-b-hattının olmayışı ve merkez kontrolünün daha zayıf oluşu yüzünden siyahın konumu sanıyorum daha pasif.})
-7... exd4 8. Nxd4 O-O {9…Bxb5 10.Nxb5 O-O 11.Qc3 Capablanca’nın fikri, devamında Nd4-f5.
-
-Bu konumların o zamanlarda fazlasıyla oynanmış olması, bu tarz tipik pozisyonlar için günümüze akılda kalıcı
+Re1 {En popüler hamle.} 7... exd4 8. Nxd4 O-O (8... Bxb5 9.Nxb5 O-O 10.Qc3 {Capablanca’nın fikri, devamında Nd4-f5.})
+{Bu konumların o zamanlarda fazlasıyla oynanmış olması, bu tarz tipik pozisyonlar için günümüze akılda kalıcı
 fikirler bırakmıştır.} (8... Nxd4 9. Bxd7+ Qxd7 10. Qxd4 O-O 11. b3 {Siegbert Tarrasch’ın fikri.}) 9. Bxc6
 bxc6 10. Bg5 {10.b3 ile Tarrasch’ın fili uzun çaprazdan geliştirme planı şimdi yavaş kalıyor. Örnek olarak:}
 (10. b3 c5 11. Nf5 (11. Nf3 Ng4 12. Bb2 Bf6) 11... Bxf5 12. exf5 d5 {vs.}) 10... h6 11. Bh4 Re8 12. Qd3 Nh7
