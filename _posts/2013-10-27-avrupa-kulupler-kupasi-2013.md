@@ -48,6 +48,7 @@ Sözü fazla uzatmadan oyunlara geçelim. Diagramlarda seçtiğim kritik konumla
 </pgn>
 {% endraw %}
 
+Şıradaki örnekte Kamsky a8-h1 çaprazında fena açmaza yakalanmış siyahın durumundan ince bir taktikle yararlanıyor.
 
 {% raw %}
 <pgn>
@@ -56,13 +57,14 @@ Sözü fazla uzatmadan oyunlara geçelim. Diagramlarda seçtiğim kritik konumla
 [WhiteElo "2725"]
 [BlackElo "2327"]
 [SetUp "1"]
-[FEN "rn3r1k/pq4pp/1p2pp2/2b1N3/4bB2/4PBQ1/PP3PPP/R2R2K1 w - - 0 1"]
+[FEN "rn3r1k/pq4pp/1p2pp2/2b1N3/4bB2/4PBQ1/PP3PPP/R2R2K1 w - - 2 19"]
 
-*
+ 19. Ng6+ Kg8 20. Bxe4 Qxe4 21. Nxf8 e5 22. Ne6 1-0
+
 </pgn>
 {% endraw %}
 
-Kamsky a8-h1 çaprazında fena açmaza yakalanmış siyahın durumundan ince bir taktikle yararlanıyor.
+
 
 {% raw %}
 <pgn>
