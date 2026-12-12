@@ -188,13 +188,9 @@ sürprizi oyunu bitiriyor. Oyundaki hamlenin ardından Beyaz terk etti.})
 [SetUp "1"]
 [FEN "8/r5k1/3pP1p1/p1pP1pP1/2P5/1P6/1K6/R7 w - - 10 57"]
 
-*
+1.b4 $1 {Siyah terk etti.}
 </pgn>
 {% endraw %}
-
-Oyunsonunda taktik. Beyazın üstünlüğü tartışılmaz, fakat en hızlı kazandıran devamyolu bulunmalı.
-
-BEYAZ OYNAR KAZANIR!
 
 Beyazın taşları çok aktif görünüyor. d6 piyonu tahtayı ikiye ayırıyor ve yalnızca siyahın alanını daraltmakla kalmıyor, beyaza merkezde rahatsızlık duymadan şah kanadında atak fırsatı veriyor. 15… Rb8 hamlesiyle siyahlar, a1’deki kaleyi almaktan vazgeçti. Beyazların saldırısının başarısı için şahı savunan taşların azaltılması çok önemli.
 
