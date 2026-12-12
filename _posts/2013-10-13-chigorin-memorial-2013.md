@@ -207,22 +207,11 @@ Beyazın taşları çok aktif görünüyor. d6 piyonu tahtayı ikiye ayırıyor 
 19. g4 $1 Nd4 {Siyah …Ne2-f4 ile şah kanadına yardım getirmeye çalışıyor.} 20. f4 $1 Bb7 21. gxh5 Bxe4 $2
 {Savunma yapmak çok güç. Houdini 21…Kg7 ve ardından Rh8 ile savunma olanaklarına dikkat çekiyor.} 22. Bxe4 Kg7
 23. hxg6 Rh8 24. Qg4 fxg6 {Beyaz üstünlüğünü kazanca dönüştürmek için yavaşlamamalı, rakibine konumu toparlayacak fırsat vermemeli. Siyahın vezir kanadındaki taşlarının (Rb8, Na4) oyuna nasıl seyirci kaldığı dikkate değer.}
-25. f5 Qf6 26. fxg6 Qxd6 27. Rf7+ Kg8 28. Nh7 $1 Rxh7 29. gxh7+ Kxf7 30. Rf1+ Ke7 31. Qg5+ {1-0}
+25. f5 Qf6 26. fxg6 Qxd6 27. Rf7+ Kg8 28. Nh7 $1 Rxh7 29. gxh7+ Kxf7 30. Rf1+ Ke7 31. Qg5+ {1-0 Rus büyükustadan enerjik bir oyun!} 
 
 </pgn>
 {% endraw %}
 
-
-
-
-
-
-
-
-</pgn>
-{% endraw %}
-
-Rus büyükustadan enerjik bir oyun!
 
 ## Chigorin Memorial’da sona doğru
 {: #sona-dogru}
