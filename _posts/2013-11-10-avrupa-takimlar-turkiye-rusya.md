@@ -80,6 +80,7 @@ Beyazın 30.Bd4?? hamlesinden sonra oluşan konumda Fransız Büyükusta oyunu �
 [Result "0-1"]
 [SetUp "1"]
 [FEN "4r1k1/p2q2p1/2p4p/3n4/3B3R/2P2pPP/P1Q2P2/6K1 b - - 0 30"]
+
 30...c5!!
 
 {Bu hamleyle siyah, fili ve oyunu kazanıyor.}
