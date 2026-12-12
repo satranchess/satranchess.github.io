@@ -70,9 +70,6 @@ tartışılmaz.} 28. Nxd5 cxd5 29. Qd2 Qg4 30. Re1 Qf3+ 31. Kh2 Kh7 32. Qe2 Kg6 
 
 Beyazın 30.Bd4?? hamlesinden sonra oluşan konumda Fransız Büyükusta oyunu şık bir şekilde bitiriyor ve takımına maçı kazandıran tek puanı getiriyor.
 
-30...c5!!
-
-Bu hamleyle siyah, fili ve oyunu kazanıyor.
 
 {% raw %}
 <pgn>
@@ -82,9 +79,12 @@ Bu hamleyle siyah, fili ve oyunu kazanıyor.
 [BlackElo "2657"]
 [Result "0-1"]
 [SetUp "1"]
-[FEN "4r1k1/p2q2p1/2p4p/3n4/3B3R/2P2pPP/P1Q2P2/6K1 w - - 0 30"]
+[FEN "4r1k1/p2q2p1/2p4p/3n4/3B3R/2P2pPP/P1Q2P2/6K1 b - - 0 30"]
+30...c5!!
 
-30. Bxg7 {31.Bxc5 Re1+ 32.Kh2 Qb5! ve siyah Rh1 ile Qxc5 tehditleri sayesinde kazanır.} 30... Re1+ 31. Kh2 Ne3
+{Bu hamleyle siyah, fili ve oyunu kazanıyor.}
+
+31. Bxg7 {31.Bxc5 Re1+ 32.Kh2 Qb5! ve siyah Rh1 ile Qxc5 tehditleri sayesinde kazanır.} 31... Re1+ 32. Kh2 Ne3
 32. Qb3+ Kxg7 33. Qb8 {Siyahın iki hamlede matı kaçırsa da kazancı kaçırmadığını belirtmeliyiz. 35…Qxh3!!
 hamlesiyle beyaz iki hamlede mat olurdu.,} 33... Rh1+ {35 Kxh1.Qd1+ 36.Kh2 Nf1+ 37.Kh1 Nxg3+ 38.Kh2 Qh1+
 39.Kxg3 Qg2+ 40.Kf4 Qh2} 0-1
