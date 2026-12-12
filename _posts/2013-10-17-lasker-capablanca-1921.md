@@ -49,7 +49,7 @@ olduğu her an …c5 piyon sürüşünü kollayacaktır.}
 (13... c5 14.dxc5 Nxc5 {Beyazın roku yok ve konum açılıyor.} 15.Qc2 d4! {Aksi takdirde beyaz rok atacak ve siyah zayıf
 d5 piyonuyla kalacaktı. Rakip rok atmamışken nasıl oynanması gerektiğine çok öğretici bir örnek oluşturuyor.})
 
-13... c5 14.O-O {Bu tarz bir durumda siyah izole piyon veya piyonlarla oynamaktansa vezir kanadında piyon çoğunluğunu
+(13... c5 14.O-O {Bu tarz bir durumda siyah izole piyon veya piyonlarla oynamaktansa vezir kanadında piyon çoğunluğunu
 harekete geçirmeli. 14…c4 Ardından b5-a5-b4 fikirleriyle.})
 
 {“Siyah …c5 oynayabilirdi. Bu hamleden sonra ortaya çıkan bütün karışıklıklardan sonra, bence, siyahın işleri
