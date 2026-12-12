@@ -40,7 +40,7 @@ Dragan Solak, ünlü rakibi Alexander Grischuk ‘u yenmeyi başarırken geri ka
 beyaza kazanma şansı veren hatayı yapıyor. Houdini’ye göre 33…Re7, 33…Rf5 gibi hamlelerden sonra konum
 belirsizliğini korurdu. Ancak şimdi beyaz oyunu bitiriyor!} 34. Nxe5 $1 {Bu hamleden sonra siyahın yapacak
 hiçbir şeyi kalmıyor. Ayrıca Houdini’ye göre 34.Qxa7 daha da etkilidir.} 34... Kh7 35. Nhg4 Bxf3 36. Rxg7+ $1
-Kxg7 37. Qxa7+ 1-0
+Kxg7 37. Qxa7+ {Siyah terk etti.}1-0
 </pgn>
 {% endraw %}
 
@@ -85,10 +85,9 @@ Beyazın 30.Bd4?? hamlesinden sonra oluşan konumda Fransız Büyükusta oyunu �
 
 {Bu hamleyle siyah, fili ve oyunu kazanıyor.}
 
-31. Bxg7 (31.Bxc5 Re1+ 32.Kh2 Qb5!) {ve siyah Rh1 ile Qxc5 tehditleri sayesinde kazanır.} 31... Re1+ 32. Kh2 Ne3
+31. Bxg7 (31.Bxc5 Re1+ 32.Kh2 Qb5!{Siyahın 30. hamlesi ardındaki fikir: Rh1 ile Qxc5 tehditleri sayesinde kazanır.}) 31... Re1+ 32. Kh2 Ne3
 33. Qb3+ Kxg7 34. Qb8 {Siyahın iki hamlede matı kaçırsa da kazancı kaçırmadığını belirtmeliyiz. 34…Qxh3!!
-hamlesiyle beyaz iki hamlede mat olurdu.} 34... Rh1+ (35 Kxh1.Qd1+ 36.Kh2 Nf1+ 37.Kh1 Nxg3+ 38.Kh2 Qh1+
-39.Kxg3 Qg2+ 40.Kf4 Qh2) 0-1
+hamlesiyle beyaz iki hamlede mat olurdu.} 34... Rh1+  {Siyah terk etti, çünkü} (34... Rh1+ 35 Kxh1 Qd1+ 36.Kh2 Nf1+ 37.Kh1 Nxg3+ 38.Kh2 Qh1+ 39.Kxg3 Qg2+ 40.Kf4 Qh2) 0-1
 </pgn>
 {% endraw %}
 
