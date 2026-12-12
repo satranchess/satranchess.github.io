@@ -58,15 +58,11 @@ yolunda olurdu.” (Capablanca)} 13... Qd6 14. O-O Rfd8 15. Rfd1 Rab8 16. Ne1 (1
 sürüşüyle dinamik bir konum elde ederek oyundaki şanslarını eşitliyor.} 18. dxc5 bxc5 19. Ne2 Ne4 20. Qa3 Rbc8
 21. Ng3 Nxg3 22. hxg3 Qb6 23. Rcd2 h6 24. Nf3 d4 25. exd4 Bxf3 26. Qxf3 Rxd4 27. Rc2 Rxd1+ 28. Qxd1 Rd8 29.
 Qe2 Qd6 30. Kh2 Qd5 31. b3 Qf5 32. g4 Qg5 33. g3 Rd6 34. Kg2 g6 35. Qc4 Re6 36. Qxc5 Qxg4 37. f3 Qg5 38. Qxg5
-hxg5 39. Kf2 Rd6 40. Ke3 Re6+ 41. Kd4 Rd6+ {Benim için kritik ve öğretici son konum. Bir hayli ilginç
-görünüyor. [D] 42.Ke3 Capa bu hamleyle beraberliği kabul ediyor bir anlamda. “43.Kc5 çok riskliydi. Kazanca
+hxg5 39. Kf2 Rd6 40. Ke3 Re6+ 41. Kd4 Rd6+ {Benim için kritik ve öğretici son konum.} [D] 42.Ke3 {Capa bu hamleyle beraberliği kabul ediyor bir anlamda. “43.Kc5 çok riskliydi. Kazanca
 giden yolun belli olmaması bir yana, bu hamleyle birlikte belki de oyunu siyahlar kazanabilir.” (Capablanca).
-Fakat biz analiz edeceğiz.} 42. Kc5 Rd3 (42... Rf6 {hemen kaybeder*. *} 43. Rc3 Kf8 44. Re3) 43. Kb6 Rxf3 44.
-Kxa6 Rxg3 45. b4 Ra3+ {Tek hamle.} 46. Kb5 {[D] 51.Rg2 Kg7 52.Kb6 Rxb7+ 53.Kxb7 Kf6 54.a4 Kf5 55.a5 Kg4 56.a6
-f3 Galiba berabere oluyor.)} (46. Kb7 g4 47. b5 f5 48. b6 f4 49. Kc7 g3 50. b7 Ra7 {Çok ilginç durumlar
-oluşuyor. Capablanca’nın kastettiği bu gibi şeyler olsa gerek. Bu analizlerden çok sonra, Lasker’in de
-analizlerinde buna çok benzer konumları incelemiş olduğunu fark ettim kitabında.}) 46... f5 47. Kc5 f4 48. Kd4
-g4 49. Ke4 g5 50. Kf5 g3 51. Kg4 Kf7 {Gerçekten çok ilginç.} 1-0
+Fakat biz analiz edeceğiz.} (42. Kc5 Rd3 (42... Rf6 {hemen kaybeder.} 43. Rc3 Kf8 44. Re3) 43. Kb6 Rxf3 44.
+Kxa6 Rxg3 45. b4 Ra3+ {Tek hamle.} 46. Kb5 (46.Kb7 g4 47.b5 f5 48.b6 f4 49.Kc7 g3 50.b7 Ra7 {[D]} {Çok ilginç durumlar oluşuyor. Capablanca’nın kastettiği bu gibi şeyler olsa gerek. Bu analizlerden çok sonra, Lasker’in de analizlerinde buna çok benzer konumları incelemiş olduğunu fark ettim kitabında.} 51.Rg2 Kg7 52.Kb6 Rxb7+ 53.Kxb7 Kf6 54.a4 Kf5 55.a5 Kg4 56.a6
+f3 Berabere oluyor.)} 46... f5 47. Kc5 f4 48. Kd4 g4 49. Ke4 g5 50. Kf5 g3 51. Kg4 Kf7 {Gerçekten çok ilginç bir kale finali.} 
 </pgn>
 {% endraw %}
 
