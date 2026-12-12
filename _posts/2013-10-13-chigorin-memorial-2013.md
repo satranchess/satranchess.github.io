@@ -174,12 +174,10 @@ Büyükusta şahının konumunu önemsemeden g4 oynadı. Şimdiyse dikkatsiz 20.
 [SetUp "1"]
 [FEN "5rk1/p3n1pp/1pp3b1/3p2n1/1PP2qP1/4B3/P3BP1P/2RQ1RK1 b - - 0 20"]
 
-20... Qe5 21. Bxg5 Qxg5 22. cxd5 {cevabını bekliyor olmalı. Ancak kendisinden düşük ratingli rakibinin acı bir
-sürprizi var.} *
+20... Bxe4 $1 (20... Qe5 21. Bxg5 Qxg5 22. cxd5 {cevabını bekliyor olmalıydı. Ancak kendisinden düşük ratingli rakibinin acı bir
+sürprizi oyunu bitiriyor. Oyundaki hamlenin ardından Beyaz terk etti.})
 </pgn>
 {% endraw %}
-
-SİYAH OYNAR KAZANIR!
 
 {% raw %}
 <pgn>
