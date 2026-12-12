@@ -40,7 +40,9 @@ Sözü fazla uzatmadan oyunlara geçelim. Diagramlarda seçtiğim kritik konumla
 [SetUp "1"]
 [FEN "2r1rbk1/1b1q1p1p/p5p1/1p1p3n/1P3P2/PNNPB3/2R2QPP/2R4K b - - 0 1"]
 
-*
+24... d4 25. Nxd4 Rcd8 26. Ne4 Bxe4 27. dxe4 Rxe4 28. Nb3 Qe6 29. Rc3 Re8 30. Bd2 Nxf4 31. Nd4 Rxd4 32. Bxf4 Rxf4 33. Qxf4 Bh6 34. Qxh6 Qe1+ 35. Rxe1 Rxe1# 0-1
+
+
 </pgn>
 {% endraw %}
 
