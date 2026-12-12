@@ -152,7 +152,7 @@ SİYAH OYNAR KAZANIR!
 </pgn>
 {% endraw %}
 
-Klasikleri iyi incelemenin meyveleri. Beyaz taşların hepsi şah kanadına yönlenmiş ve bitirici vuruşa hazır halde bekliyorlar. Kazanca giden fikir, ilk kez Nimzowitsch – Tarrasch, St. Petersburg 1914 maçında Tarrasch tarafından uygulandı!
+Klasikleri iyi incelemenin meyveleri. Beyaz taşların hepsi şah kanadına yönlenmiş ve bitirici vuruşa hazır halde bekliyorlar. Kazanca giden fikir, ilk kez Nimzowitsch – Tarrasch, St. Petersburg 1914 partisinde Tarrasch tarafından uygulandı!
 
 BEYAZ OYNAR KAZANIR!
 
