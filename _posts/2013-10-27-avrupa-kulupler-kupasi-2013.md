@@ -446,7 +446,7 @@ Anand’ın sekundantlarından biri olan Wojtaszek a-hattında yarattığı inis
 [BlackElo "2698"]
 [Result "0-1"]
 [SetUp "1"]
-[FEN "r7/1n1n1pk1/1p1p2p1/3P4/1PP2q1p/r1NB1P2/1K1R1QPP/7R b - - 0 1"]
+[FEN "r7/1n1n1pk1/1p1p2p1/3Pp3/1PP2q1p/r1NB1P2/1K1R1QPP/7R b - - 4 49"]
 
 1... Nbc5 $3 2. bxc5 Nxc5 {Atın c5’deki konumu sayesinde, kalelerin istilası kaçınılmaz oluyor.} 3. Be4 Rb3+
 4. Kc2 Raa3 {Siyah terk etti.}
