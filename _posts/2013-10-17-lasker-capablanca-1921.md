@@ -63,10 +63,11 @@ giden yolun belli olmaması bir yana, bu hamleyle birlikte belki de oyunu siyahl
 Fakat biz analiz edeceğiz.} (42. Kc5 Rd3 (42... Rf6 {hemen kaybeder.} 43. Rc3 Kf8 44. Re3) 43. Kb6 Rxf3 44.
 Kxa6 Rxg3 45. b4 Ra3+ {Tek hamle.} 46. Kb5 (46.Kb7 g4 47.b5 f5 48.b6 f4 49.Kc7 g3 50.b7 Ra7 {[D]} {Çok ilginç durumlar oluşuyor. Capablanca’nın kastettiği bu gibi şeyler olsa gerek. Bu analizlerden çok sonra, Lasker’in de analizlerinde buna çok benzer konumları incelemiş olduğunu fark ettim kitabında.} 51.Rg2 Kg7 52.Kb6 Rxb7+ 53.Kxb7 Kf6 54.a4 Kf5 55.a5 Kg4 56.a6 f3 {Berabere oluyor.}) 46... f5 47. Kc5 f4 48. Kd4 g4 49. Ke4 g5 50. Kf5 g3 51. Kg4 Kf7 {Gerçekten çok ilginç bir kale finali.}) 
 42... Re6+ 43.Kf2 Rd6 44.g4 Rd1 45.Ke2 Ra1 46.Kd3 Kg7 47.b4 Rf1 48.Ke3 Rb1 49.Rc6 Rxb4 50.Rxa6 Rb2 ½–½
+{Bu analizleri yaptıktan sonra, Lasker’in Capa ile mücadelesini anlattığı kitabında bu konumun derinlemesine analizi yapılmış ve Lasker de 42.Kc5’ten sonra siyahın dengeyi koruyabileceğini anlatmış.}
 </pgn>
 {% endraw %}
 
-{Bu analizleri yaptıktan sonra, Lasker’in Capa ile mücadelesini anlattığı kitabında bu konumun derinlemesine analizi yapılmış ve Lasker de 42.Kc5’ten sonra siyahın dengeyi koruyabileceğini anlatmış.}
+
 
 
 
