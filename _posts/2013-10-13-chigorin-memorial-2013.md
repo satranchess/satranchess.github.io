@@ -201,56 +201,24 @@ Beyazın taşları çok aktif görünüyor. d6 piyonu tahtayı ikiye ayırıyor 
 [WhiteElo "2618"]
 [BlackElo "2455"]
 [SetUp "1"]
-[FEN "1rbq1rk1/p2p1ppp/2nP1b2/1pp2Q2/n3NB2/5NP1/P4PBP/R4RK1 b - - 0 18"]
+[FEN "1rbq1rk1/p2p1ppp/2nP1b2/1pp2Q2/n3NB2/5NP1/P4PBP/R4RK1 w - - 4 16"]
 
-16.Bg5! Bxg5 17.Nfxg5 g6 18.Qh3
-
-</pgn>
-{% endraw %}
-
-{% raw %}
-<pgn>
-[White "Belous"]
-[Black "Matlakov"]
-[WhiteElo "2554"]
-[BlackElo "2682"]
-[SetUp "1"]
-[FEN "r3r3/p5k1/3p2pp/Nb1P4/2p1p3/4R1PP/Pb3P2/4RBK1 b - - 0 15"]
-
-15... h5 *
-</pgn>
-{% endraw %}
-
-Her zamanki gibi, şahı koruyan piyonların sürülmesi büyük zayıflıklar yaratıyor.
-
-{% raw %}
-<pgn>
-[White "Belous"]
-[Black "Matlakov"]
-[WhiteElo "2554"]
-[BlackElo "2682"]
-[SetUp "1"]
-[FEN "1rbq1rk1/p2p1p2/2nP2p1/1pp3Np/n3N3/6PQ/P4PBP/R4RK1 w - - 0 19"]
-
+16.Bg5! Bxg5 17.Nfxg5 g6 18.Qh3 h5 {Her zamanki gibi, şahı koruyan piyonların sürülmesi büyük zayıflıklar yaratıyor.}
 19. g4 $1 Nd4 {Siyah …Ne2-f4 ile şah kanadına yardım getirmeye çalışıyor.} 20. f4 $1 Bb7 21. gxh5 Bxe4 $2
 {Savunma yapmak çok güç. Houdini 21…Kg7 ve ardından Rh8 ile savunma olanaklarına dikkat çekiyor.} 22. Bxe4 Kg7
-23. hxg6 Rh8 24. Qg4 fxg6 *
+23. hxg6 Rh8 24. Qg4 fxg6 {Beyaz üstünlüğünü kazanca dönüştürmek için yavaşlamamalı, rakibine konumu toparlayacak fırsat vermemeli. Siyahın vezir kanadındaki taşlarının (Rb8, Na4) oyuna nasıl seyirci kaldığı dikkate değer.}
+25. f5 Qf6 26. fxg6 Qxd6 27. Rf7+ Kg8 28. Nh7 $1 Rxh7 29. gxh7+ Kxf7 30. Rf1+ Ke7 31. Qg5+ {1-0}
+
 </pgn>
 {% endraw %}
 
-Beyaz üstünlüğünü kazanca dönüştürmek için yavaşlamamalı, rakibine konumu toparlayacak fırsat vermemeli. Siyahın vezir kanadındaki taşlarının (Rb8, Na4) oyuna nasıl seyirci kaldığı dikkate değer.
 
-{% raw %}
-<pgn>
-[White "Belous"]
-[Black "Matlakov"]
-[WhiteElo "2554"]
-[BlackElo "2682"]
-[Result "1-0"]
-[SetUp "1"]
-[FEN "1r1q3r/p2p2k1/3P2p1/1pp3N1/n2nBPQ1/8/P6P/R4RK1 w - - 0 25"]
 
-25. f5 Qf6 26. fxg6 Qxd6 27. Rf7+ Kg8 28. Nh7 $1 Rxh7 29. gxh7+ Kxf7 30. Rf1+ Ke7 31. Qg5+ 1-0
+
+
+
+
+
 </pgn>
 {% endraw %}
 
