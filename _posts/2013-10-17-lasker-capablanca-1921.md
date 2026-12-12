@@ -149,15 +149,11 @@ Re1 {En popüler hamle.} 7... exd4 8. Nxd4 O-O (8... Bxb5 9.Nxb5 O-O 10.Qc3 {Cap
 {Bu konumların o zamanlarda fazlasıyla oynanmış olması, bu tarz tipik pozisyonlar için günümüze akılda kalıcı
 fikirler bırakmıştır.} (8... Nxd4 9. Bxd7+ Qxd7 10. Qxd4 O-O 11. b3 {Siegbert Tarrasch’ın fikri.}) 9. Bxc6
 bxc6 10. Bg5 {10.b3 ile Tarrasch’ın fili uzun çaprazdan geliştirme planı şimdi yavaş kalıyor. Örnek olarak:}
-(10. b3 c5 11. Nf5 (11. Nf3 Ng4 12. Bb2 Bf6) 11... Bxf5 12. exf5 d5 {vs.}) 10... h6 11. Bh4 Re8 12. Qd3 Nh7
+(10. b3 c5 11. Nf5 (11. Nf3 Ng4 12. Bb2 Bf6) 11... Bxf5 12. exf5 d5 {Siyahın sorunu yoktur.}) 10... h6 11. Bh4 Re8 12. Qd3 Nh7
 13. Bxe7 {[D] Burada oyuna devam etmeden önce, siz olsaydınız hangi taşla alırdınız, düşünmenizi öneririm.
 
 Siyah, o zaman için bile neredeyse standart bir fikri hazırlıyor.} 13... Rxe7 $1 {Öte yandan, 11…Re8 hamlesi
-daha iyi anlaşılıyor şimdi.} (13... Qxe7 $6 14. Qa6 c5 15. Nd5 Qd8 16. Nc6 Bxc6 17. Qxc6 {zaten kötü.
-Siyahın}) 14. Re3 {[D] Yine devam etmeden önce, siyahın planını tahmin etmenizi öneririm.
-
-Şimdi daha önce bahsedilen “standart” fikri uygulama zamanı. Siyah taşları için etkili yerler bulamaz ve karşı
-oyunu yakalayamazsa beyaz alan üstünlüğünden faydalanarak merkezde ve şah kanadında üstünlüğünü arttırmak için
+daha iyi anlaşılıyor şimdi.} (13... Qxe7 $6 14. Qa6 c5 15. Nd5 Qd8 16. Nc6 Bxc6 17. Qxc6 {zaten kötü.}) 14. Re3 {[D] Yine devam etmeden önce, siyahın planını tahmin etmenizi öneririm. Şimdi daha önce bahsedilen “standart” fikri uygulama zamanı. Siyah taşları için etkili yerler bulamaz ve karşı  oyunu yakalayamazsa beyaz alan üstünlüğünden faydalanarak merkezde ve şah kanadında üstünlüğünü arttırmak için
 zaman bulacak.} 14... Qb8 $1 {Bu tarz konumlar için önemli bir hamle, siyah vezirine uygun yer bulunca karşı
 oyunu ve eşitliği yakalama olanağı buluyor. Bu fikrin benzer şekilde fakat daha görkemli uygulanışını David
 Janowski – Akiba Rubinstein, Karlsbad 1907 mücadelesinden Qd8-b8-a7-c5 manevrasından görmek de öğretici.
@@ -169,7 +165,7 @@ Rae1 Rae8 17. Nf3 Qa5 18. Qd2 Ng5 19. Nxg5 hxg5 20. h3 Re5 21. Rd1 Bc8 22. Rd3 Q
 süredir denge bozulmuyor ve iki taraf da çok istemesine karşın birbirlerinin savunma duvarlarını aşamıyorlar.}
 41... Bd7 42. Nd5 Rb7 43. Kg3 Rh4 44. Rd3 Be6 45. c4 Rh8 46. Rc1 Ke8 47. Ne3 Kd7 48. Ng2 Rbb8 49. Re1 Kc6 50.
 Ne3 Rbe8 51. Rb1 Rh7 52. Rd2 Rb8 53. Rd3 Rbh8 54. Rh1 Kb6 55. Rh2 Kc6 56. Rh1 Rb8 57. Rh2 Rf8 58. Rh1 Kd7 59.
-Rh2 Bf7 60. Nf5 Rfh8 61. Ne3 Ke6 62. Nd5 Rc8 63. Ne3 ½-½
+Rh2 Bf7 60. Nf5 Rfh8 61. Ne3 Ke6 62. Nd5 Rc8 63. Ne3 {½-½}
 </pgn>
 {% endraw %}
 
@@ -190,11 +186,8 @@ c6 {[D] Yedinci ve onuncu oyunlarda denendiği gibi, 7… c5!? daha aktiftir ve 
 kabul görüyor.} 8... dxc4 9. Bxc4 Nd5 10. Bxe7 Qxe7 11. O-O Nxc3 12. bxc3 b6 13. Bd3 g6 14. a4 Bb7 15. a5 c5
 {[D] Lasker’in yine açılış mücadelesinde Capa’ya sorun çıkaramadığını görüyoruz. Bu durum, oynanan 14 maçta da
 değişiklik göstermiyor. Kasparov’un yorumuna göre; Lasker iki renkle de beraberliğe razı bir oyun tarzı
-benimsiyor.} 16. Nd2 e5 {Aceleci görünen} (16... cxd4 {hamlesi kötü değil. Örneğin:} 17. cxd4 Rfc8 18. Qb2
-(18. Qb3 e5) 18... e5 19. Be4 Bxe4 20. Nxe4 exd4 21. Qxd4 Qe5 {Siyah dengeyi korurdu.}) 17. Be4 Bxe4 18. Qxe4
-Rae8 19. axb6 axb6 20. Ra7 exd4 21. Qc6 Rd8 22. cxd4 cxd4 {[D]} 23. exd4 {23.Ne4 Tehlikeli görünüyor. Tehdit
-Rxd7 ve Nf6. Fakat, siyahın endişelenmesine gerek yok.} 23... Qf6 (23... Kg7 24. Rd1 Nb8 $1 {vs.}) 24. Qxf6
-Nxf6 25. Nf3 Nd5 26. Rb1 f6 27. Kf1 Rf7 28. Rba1 Rdd7 29. Rxd7 Rxd7 30. g3 *
+benimsiyor.} 16. Nd2 e5 {Aceleci görünen} (16... cxd4 {hamlesi kötü değil. Örneğin:} 17. cxd4 Rfc8 18. Qb2 e5 19. Be4 Bxe4 20. Nxe4 exd4 21. Qxd4 Qe5 {Siyah dengeyi korurdu.}) 17. Be4 Bxe4 18. Qxe4 Rae8 19. axb6 axb6 20. Ra7 exd4 21. Qc6 Rd8 22. cxd4 cxd4 {[D]} 23. exd4 {23.Ne4 Tehlikeli görünüyor. Tehdit Rxd7 ve Nf6. Fakat, siyahın endişelenmesine gerek yok.} (23. Ne4 Kg7 24. Rd1 Nb8 $1) 23... Qf6 24. Qxf6
+Nxf6 25. Nf3 Nd5 26. Rb1 f6 27. Kf1 Rf7 28. Rba1 Rdd7 29. Rxd7 Rxd7 30. g3 {Taraflar beraberlikte anlaştılar.}
 </pgn>
 {% endraw %}
 
