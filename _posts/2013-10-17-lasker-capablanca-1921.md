@@ -95,18 +95,13 @@ Yine heyecanlı geçen ikinci partiye gidiyoruz.
 [Black "Jose Raul Capablanca"]
 [Result "½-½"]
 
-1. d4 d5 2. c4 e6 3. Nc3 (3. e3 Nf6 4. Nf3 {…} 4... a6 5. c5) 3... Nf6 4. Nf3 Nbd7 5. e3 {[D] Belki şimdiden
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 Nbd7 5. e3 {[D] Belki şimdiden
 bir geri adım?! Belki o sıralar ismini kazanmamış Meran Varyantı’na gitmek istiyor. Steinitz bu hamleyi erken
 c5 sürmek fikriyle Chigorin’e karşı oynamıştı. Daha sonralarda ise bu fikir, fili f4 karesine getirerek
 uygulanmaya çalışıldı. Zira hiç değilse c1’deki fil piyon zincirinin arkasında sıkışıp kalmıyordu. Bu sebeple
-günümüzde 5. Bg5 ya 5. Bf4 daha etkili kabul ediliyor. Ayrıca bugün, siyahlar …c6 sürmediği için …c5′i bir
-hamlede gerçekleştirmesinin önemli olduğunu biliyoruz.} 5... Be7 6. Bd3 {6.c5 Fil f4 karesinde iken daha
-etkili olduğu düşünülen bu hamle beyaza avantaj vermiyor. Fakat Steinitz tarafından başarıyla kullanıldı. [D]
-s
-
-Bugün Nimzowitsch’in piyon zincirini yıkma fikriyle, siyahın
-
-9…Ne8?! Siyahlar yavaş f5-Nf6-Ne4 planını uygulayarak beyaza vezir kanadında hız kazanma fırsatı verdi.
+günümüzde 5. Bg5 ya 5. Bf4 daha etkili kabul ediliyor. Ayrıca bugün, Siyah …c6 sürmediği için …c5′i bir
+hamlede gerçekleştirmesinin önemli olduğunu biliyoruz.} 5... Be7 6. Bd3 (6.c5 {Fil f4 karesinde iken daha
+etkili olduğu düşünülen bu hamle beyaza avantaj vermiyor. Fakat Steinitz tarafından başarıyla kullanıldı.} 6... c6 7.b4 O-O 8.Bb2 Qc7 9.Be2 Ne8?!) {Bugün Nimzowitsch’in piyon zincirini yıkma fikriyle, Siyahın 9…e5! hamlesini yapması gerektiğini biliyoruz. Siyah yavaş f5-Nf6-Ne4 planını uygulayarak beyaza vezir kanadında hız kazanma fırsatı verdi.
 Steinitz – Chigorin, 1892 Havana World Championship 1–0.} 6... O-O (6... c6 7. b4 O-O 8. Bb2 Qc7 9. Be2 e5 $1
 {hamlesini yapması gerektiğini biliyoruz.}) 7. O-O dxc4 8. Bxc4 c5 {Siyah bir hamlede …c5 sürdü ve eşitliğe
 çok yakın.} 9. Qe2 {Teorik olarak Furman varyantı olarak bilinen sistemi bir hamle geriden takip ediyor beyaz.
