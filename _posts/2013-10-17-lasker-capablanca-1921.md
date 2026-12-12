@@ -34,29 +34,25 @@ Jose Raul Capablanca ve Emmanuel Lasker arasındaki ünvan maçı, 1921 yılınd
 1. d4 d5 2. Nf3 e6 3. c4 Nf6 4. Bg5 Be7 5. e3 Nbd7 6. Nc3 O-O 7. Rc1 {[D] O zamanların açılış bilgisine göre bu konumlar, günümüzde oynandığından daha fazla rağbet görüyordu. Oyuncular doğal olarak daha “modern” denebilecek açılışları sıklıkla kullanmıyor ve genelde 1.d4 d5 ya da 1.e4 e5 hamleleriyle oyuna başlıyorlardı. Lasker ve Capablanca Dünya Şampiyonluğu maçında oynanan 14 oyunun hiçbirinde bu durumun değişmemesi söylediklerme delil olarak kullanılabilir!}
 7... b6 (7... c6 {Capablanca varyantı olarak biliniyor.} 8. Bd3 dxc4 9. Bxc4 Nd5 10. Bxe7 Qxe7 11. O-O Nxc3 12. Rxc3 e5 (12... b6 {Modern ana varyant.}) 13. dxe5 {Eski ana varyant.} (13. Bb3 exd4 14. exd4 Nf6 15. Re1 Qd6 16. Ne5 Nd5 {İlginç bir şekilde siyah piyon h6’da olduğunda bu konum Lasker varyantına dönüşüyor. Bununla ilgili olara 1989 Adaylar Turnuvası’nın ünlü ve öğretici Karpov – Yusupov [partisi](https://www.satranchess.com/ozel/PWTigWhy/) hatırlanmalı.}) 13... Nxe5 14.Nxe5 Qxe5 15.f4 Qe7?! 16. f5! {Bilinen çok eski bir numara; beyaza güzel bir hücum verir.})
 {Kasparov 7…b6 hamlesini “?!” ile işaretliyor ve 7…c6’nın doğru olduğunu söylüyor.}
-8. cxd5 exd5 9. Bb5 $5 {Capablanca’nın fikri}
+8. cxd5 exd5 9. Bb5 $5 {Capablanca ait bir fikir.}
 9... Bb7 10. Qa4 $6 {Kasparov bu hamle yerine Capa’nın neden Teichmann’a karşı oynadığı gibi O-O hamlesini
-tercih etmediğini soruyor. Capablanca,J-Teichmann,R/Berlin 1913.} (10. O-O a6 11. Ba4 Rc8 12. Qe2 c5 13. dxc5)
+tercih etmediğini soruyor.} (10. O-O a6 11. Ba4 Rc8 12. Qe2 c5 13. dxc5 {Capablanca,J-Teichmann,R/Berlin 1913})
 10... a6 11. Bxd7 Nxd7 12. Bxe7 Qxe7 13. Qb3 {Oyunun ilk kritik konumu. [D] Bir değerlendirme yapmak
-gerekiyor. Ancak ondan önce bir parantez açmak ve açılış hakkındaki birikimimizi kullanmalı. Vezir Gambiti’nde
-siyahın en büyük sorunu beyaz kareli fili olarak bilinir (şu anda b7’den gelişmiştir). Bana kalırsa bir diğer
-bir diğer sorunu ise merkeze müdahale etmeden oynayamamasıdır (Carlsbad yapısını kategori dışında tutuyorum).
+gerekiyor. Ancak ondan önce kısa bir parantez açalım. Vezir Gambiti’nde siyahın en büyük sorunu beyaz kareli fili olarak bilinir (şu anda b7’den gelişmiştir). Bana kalırsa bir diğer sorunu ise merkeze müdahale etmeden oynayamamasıdır (Carlsbad yapısını kategori dışında tutuyorum).
 Bu sorunlarını çözdüğü zaman, yani beyaz kareli filini canlandırabildiğinde ve merkezde …e5 veya …c5
 sürüşlerini gerçekleştirdiğinde siyah açılışta eşitliği yakalayacak, belki de avantaj elde etmek için mücadele
 edebilecektir. Zira siyahın Vezir Gambiti konumlarıyla ilgili başka bir sorunu yoktur. Bu sebeple siyah uygun
-olduğu her an …c5 piyon sürüşünü kollayacaktır.
+olduğu her an …c5 piyon sürüşünü kollayacaktır.}
 
-13…c5
+(13... c5 14.Nxd5?! Qd6 15.Nc3 Bxf3 16.gxf3 cxd4 {Siyah karışıklıklardan üstün çıkar.})
 
-a) 14.Nxd5?! 14…Qd6 15.Nc3 Bxf3 16.gxf3 cxd4 Siyah karışıklıklardan üstün çıkar.
+(13... c5 14.dxc5 Nxc5 {Beyazın roku yok ve konum açılıyor.} 15.Qc2 d4! {Aksi takdirde beyaz rok atacak ve siyah zayıf
+d5 piyonuyla kalacaktı. Rakip rok atmamışken nasıl oynanması gerektiğine çok öğretici bir örnek oluşturuyor.})
 
-b) 14.dxc5 Nxc5 Beyazın roku yok ve konum açılıyor. 15.Qc2 d4! Aksi takdirde beyaz rok atacak ve siyah zayıf
-d5 piyonuyla kalacaktı. Rakip rok atmamışken nasıl oynanması gerektiğine çok öğretici bir örnek oluşturuyor.
+13... c5 14.O-O {Bu tarz bir durumda siyah izole piyon veya piyonlarla oynamaktansa vezir kanadında piyon çoğunluğunu
+harekete geçirmeli. 14…c4 Ardından b5-a5-b4 fikirleriyle.})
 
-c) 14.O-O Bu tarz bir durumda siyah izole piyon veya piyonlarla oynamaktansa vezir kanadında piyon çoğunluğunu
-harekete geçirmeli. 14…c4 Ardından b5-a5-b4 fikirleriyle.
-
-“Siyah …c5 oynayabilirdi. Bu hamleden sonra ortaya çıkan bütün karışıklıklardan sonra, bence, siyahın işleri
+{“Siyah …c5 oynayabilirdi. Bu hamleden sonra ortaya çıkan bütün karışıklıklardan sonra, bence, siyahın işleri
 yolunda olurdu.” (Capablanca)} 13... Qd6 14. O-O Rfd8 15. Rfd1 Rab8 16. Ne1 {Bu hamle yerine beyazın bekleme
 politikası yürütmesi ve 16.Qc2 oynaması düşünülebilir gibi geliyor. Siyahın hamlesini görmek ilginç
 olabilirdi. Merkeze …c5 ile müdahale etmek 16.dxc5 bxc5 17.Ne4! gibi hamlelerden ötürü iyi olmayabilir. 16…Nf6
