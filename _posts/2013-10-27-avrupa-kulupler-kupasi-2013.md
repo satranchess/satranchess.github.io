@@ -30,9 +30,6 @@ summary: "Rodos'ta oynanan 2013 Avrupa Satranç Kulüpler Kupası'nın turlarla 
 
 Sözü fazla uzatmadan oyunlara geçelim. Diagramlarda seçtiğim kritik konumlarda “Ne Oynardınız?”.
 
-(Turnuva sayfası: [http://euro2013.chessdom.com/](http://euro2013.chessdom.com/))
-
-(1. turda oynanan oyunları [http://euro2013.chessdom.com/results/results-and-pairings-r1-open/](http://euro2013.chessdom.com/results/results-and-pairings-r1-open/) üzerinden indirebilirsiniz.)
 
 {% raw %}
 <pgn>
