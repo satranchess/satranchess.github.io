@@ -53,10 +53,10 @@ d5 piyonuyla kalacaktı. Rakip rok atmamışken nasıl oynanması gerektiğine �
 harekete geçirmeli. 14…c4 Ardından b5-a5-b4 fikirleriyle.})
 
 {“Siyah …c5 oynayabilirdi. Bu hamleden sonra ortaya çıkan bütün karışıklıklardan sonra, bence, siyahın işleri
-yolunda olurdu.” (Capablanca)} 13... Qd6 14. O-O Rfd8 15. Rfd1 Rab8 16. Ne1 {Bu hamle yerine beyazın bekleme
-politikası yürütmesi ve 16.Qc2 oynaması düşünülebilir gibi geliyor. Siyahın hamlesini görmek ilginç
-olabilirdi. Merkeze …c5 ile müdahale etmek 16.dxc5 bxc5 17.Ne4! gibi hamlelerden ötürü iyi olmayabilir. 16…Nf6
-17.Qf5 gibi tahrik edici bir hamleyle karşılanabilir.} 16... Nf6 17. Rc2 c5 {Siyahlar acele etmeden …c5 piyon
+yolunda olurdu.” (Capablanca)} 13... Qd6 14. O-O Rfd8 15. Rfd1 Rab8 16. Ne1 ({Bu hamle yerine beyazın bekleme
+politikası yürütmesi ve} 16.Qc2 {oynaması düşünülebilir gibi geliyor. Siyahın hamlesini görmek ilginç
+olabilirdi. Merkeze} 16... c5 {ile müdahale etmek} 16.dxc5 (16... Nf6
+17.Qf5 {gibi tahrik edici bir hamleyle karşılanabilir.}) 16... bxc5 17.Ne4! {hamlesinden ötürü iyi olmayabilir.}) 16... Nf6 17. Rc2 c5 {Siyahlar acele etmeden …c5 piyon 
 sürüşüyle dinamik bir konum elde ederek oyundaki şanslarını eşitliyor.} 18. dxc5 bxc5 19. Ne2 Ne4 20. Qa3 Rbc8
 21. Ng3 Nxg3 22. hxg3 Qb6 23. Rcd2 h6 24. Nf3 d4 25. exd4 Bxf3 26. Qxf3 Rxd4 27. Rc2 Rxd1+ 28. Qxd1 Rd8 29.
 Qe2 Qd6 30. Kh2 Qd5 31. b3 Qf5 32. g4 Qg5 33. g3 Rd6 34. Kg2 g6 35. Qc4 Re6 36. Qxc5 Qxg4 37. f3 Qg5 38. Qxg5
