@@ -186,7 +186,7 @@ c6 {[D] Yedinci ve onuncu oyunlarda denendiği gibi, 7… c5!? daha aktiftir ve 
 kabul görüyor.} 8... dxc4 9. Bxc4 Nd5 10. Bxe7 Qxe7 11. O-O Nxc3 12. bxc3 b6 13. Bd3 g6 14. a4 Bb7 15. a5 c5
 {[D] Lasker’in yine açılış mücadelesinde Capa’ya sorun çıkaramadığını görüyoruz. Bu durum, oynanan 14 maçta da
 değişiklik göstermiyor. Kasparov’un yorumuna göre; Lasker iki renkle de beraberliğe razı bir oyun tarzı
-benimsiyor.} 16. Nd2 e5 {Aceleci görünen} (16... cxd4 {hamlesi kötü değil. Örneğin:} 17. cxd4 Rfc8 18. Qb2 e5 19. Be4 Bxe4 20. Nxe4 exd4 21. Qxd4 Qe5 {Siyah dengeyi korurdu.}) 17. Be4 Bxe4 18. Qxe4 Rae8 19. axb6 axb6 20. Ra7 exd4 21. Qc6 Rd8 22. cxd4 cxd4 {[D]} 23. exd4 {23.Ne4 Tehlikeli görünüyor. Tehdit Rxd7 ve Nf6. Fakat, siyahın endişelenmesine gerek yok.} (23. Ne4 Kg7 24. Rd1 Nb8 $1) 23... Qf6 24. Qxf6
+benimsiyor.} 16. Nd2 e5 {Aceleci görünen} (16... cxd4 {hamlesi kötü değil. Örneğin:} 17. cxd4 Rfc8 18. Qb2 e5 19. Be4 Bxe4 20. Nxe4 exd4 21. Qxd4 Qe5 {Siyah dengeyi korurdu.}) 17. Be4 Bxe4 18. Qxe4 Rae8 19. axb6 axb6 20. Ra7 exd4 21. Qc6 Rd8 22. cxd4 cxd4 {[D]} 23. exd4 {23.Ne4 Tehlikeli görünüyor. Tehdit Rxd7 ve Nf6. Fakat, siyahın endişelenmesine gerek yok.} (23. Ne4 Kg7 24. Rd1 Nb8 $1 {Siyahın sorunu yok.}) 23... Qf6 24. Qxf6
 Nxf6 25. Nf3 Nd5 26. Rb1 f6 27. Kf1 Rf7 28. Rba1 Rdd7 29. Rxd7 Rxd7 30. g3 {Taraflar beraberlikte anlaştılar.}
 </pgn>
 {% endraw %}
