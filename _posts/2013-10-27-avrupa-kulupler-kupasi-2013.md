@@ -245,7 +245,7 @@ Beyazın 19.Bb2 hamlesinden sonraki konumdayız. Siyahlar açılışta verdiği 
 [FEN "rn1qk2r/p3b1pp/bp1ppn2/2p5/2P1P3/5NP1/PPQ2P1P/RNB1KB1R w KQkq - 0 8"]
 
 8. Ng5 Bc8 {Şimdi a8-h1, b1-h7 çaprazlarının açılması gerekiyor.} 9. e5 $1 Nd5 $4 {10… Ng4’den sonra konum
-tutulabilir. (Houdini)} 10. Nxh7 Nb4 11. Qg6+ Kd7 12. exd6 Bf6 13. Qf7+ Kxd6 14. Bf4+ e5 15. Na3 1-0
+tutulabilir. (Houdini)} 10. Nxh7 Nb4 11. Qg6+ Kd7 12. exd6 Bf6 13. Qf7+ Kxd6 14. Bf4+ e5 15. Na3 {Siyah terk etti.} 1-0
 </pgn>
 {% endraw %}
 
