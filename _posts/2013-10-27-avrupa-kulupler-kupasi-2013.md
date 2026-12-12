@@ -357,10 +357,10 @@ Siyah a2-g8 çaprazında tehlikeli açmaza yakalanmış durumda. Beyaz beklenmed
 [BlackElo "2394"]
 [Result "1-0"]
 [SetUp "1"]
-[FEN "1r6/R1p4k/1nQpq2p/3n2p1/1P1Pp3/1B2P3/3B2P1/5RK1 w - - 0 29"]
+[FEN "1r6/R1p1r2k/1nQpq2p/1P1n2p1/1P1Pp3/1B2P2P/3B2P1/5RK1 w - - 0 29"]
 
 29. Ra6 $1 {Siyahın Rxb6 ve Qxd5 tehdidi karşısında yapabilecek bir şeyi yok.} 29... g4 30. Rxb6 Rxb6 31. Qxd5
-{Qxd5 32.Bxd5 gxh3 33.Rf4 Rxb5 34.Bxe4+} 31... Kg8 {35.gxh3 Rg5+ 36.Kf2} 32. Rf7 {37.Rxf7} 32... Kxf7 {38.Bf3}
+31... Qxd5 32.Bxd5 gxh3 33.Rf4 Rxb5 34.Bxe4+ Kg8 35.gxh3 Rg5+ 36.Kf2 Rf7 37.Rxf7 Kxf7 38.Bf3 {Siyah terk etti.}
 1-0
 </pgn>
 {% endraw %}
