@@ -403,6 +403,8 @@ Dördüncü turdan iki oyunla devam:
 </pgn>
 {% endraw %}
 
+Sonraki konumda ise tipik bir taktik görüyoruz: Beyaz oynar kazanır!
+
 {% raw %}
 <pgn>
 [White "Kanmazalp"]
@@ -412,29 +414,12 @@ Dördüncü turdan iki oyunla devam:
 [SetUp "1"]
 [FEN "r1bqr1k1/pppnbppp/3p1n2/4p3/2BPP3/2N2N2/PPP2PPP/R1BQR1K1 w - - 0 1"]
 
-*
 </pgn>
 {% endraw %}
 
-BEYAZ OYNAR KAZANIR!
+
 
 Dört turun ardından ilk on şu şekilde:
-
-<table>
-<tbody>
-<tr><td>Rk.</td><td>SNo</td><td>FED</td><td>Team</td><td>Games</td><td>+</td><td>=</td><td>–</td><td>TB1</td><td>TB2</td><td>TB3</td><td>TB4</td><td>TB5</td></tr>
-<tr><td>1</td><td>1</td><td>AZE</td><td>[SOCAR](http://www.chess-results.com/tnr110527.aspx?lan=1&amp;art=20&amp;turdet=NO&amp;flag=NO&amp;wi=984&amp;snr=1)</td><td>4</td><td>4</td><td>0</td><td>0</td><td>8</td><td>74.5</td><td>19.5</td><td>51.0</td><td>51.00</td></tr>
-<tr><td>2</td><td>4</td><td>RUS</td><td>[Ugra](http://www.chess-results.com/tnr110527.aspx?lan=1&amp;art=20&amp;turdet=NO&amp;flag=NO&amp;wi=984&amp;snr=4)</td><td>4</td><td>4</td><td>0</td><td>0</td><td>8</td><td>71.0</td><td>19.0</td><td>55.0</td><td>55.00</td></tr>
-<tr><td>3</td><td>5</td><td>CZE</td><td>[G-Team Novy Bor](http://www.chess-results.com/tnr110527.aspx?lan=1&amp;art=20&amp;turdet=NO&amp;flag=NO&amp;wi=984&amp;snr=5)</td><td>4</td><td>3</td><td>1</td><td>0</td><td>7</td><td>72.0</td><td>16.0</td><td>65.0</td><td>54.50</td></tr>
-<tr><td>4</td><td>8</td><td>AZE</td><td>[Odlar Yurdu](http://www.chess-results.com/tnr110527.aspx?lan=1&amp;art=20&amp;turdet=NO&amp;flag=NO&amp;wi=984&amp;snr=8)</td><td>4</td><td>3</td><td>1</td><td>0</td><td>7</td><td>69.5</td><td>19.0</td><td>51.0</td><td>43.75</td></tr>
-<tr><td>5</td><td>2</td><td>RUS</td><td>[Malachite](http://www.chess-results.com/tnr110527.aspx?lan=1&amp;art=20&amp;turdet=NO&amp;flag=NO&amp;wi=984&amp;snr=2)</td><td>4</td><td>3</td><td>1</td><td>0</td><td>7</td><td>69.0</td><td>21.0</td><td>40.5</td><td>32.50</td></tr>
-<tr><td>6</td><td>3</td><td>RUS</td><td>[Saint-Petersburg](http://www.chess-results.com/tnr110527.aspx?lan=1&amp;art=20&amp;turdet=NO&amp;flag=NO&amp;wi=984&amp;snr=3)</td><td>4</td><td>3</td><td>0</td><td>1</td><td>6</td><td>66.0</td><td>19.0</td><td>49.0</td><td>30.00</td></tr>
-<tr><td>7</td><td>10</td><td>BLR</td><td>[Minsk](http://www.chess-results.com/tnr110527.aspx?lan=1&amp;art=20&amp;turdet=NO&amp;flag=NO&amp;wi=984&amp;snr=10)</td><td>4</td><td>3</td><td>0</td><td>1</td><td>6</td><td>66.0</td><td>18.5</td><td>40.5</td><td>28.50</td></tr>
-<tr><td>8</td><td>6</td><td>RUS</td><td>[PGMB-Rostov](http://www.chess-results.com/tnr110527.aspx?lan=1&amp;art=20&amp;turdet=NO&amp;flag=NO&amp;wi=984&amp;snr=6)</td><td>4</td><td>3</td><td>0</td><td>1</td><td>6</td><td>62.0</td><td>18.5</td><td>45.0</td><td>29.00</td></tr>
-<tr><td>9</td><td>15</td><td>BEL</td><td>[S.F. Wirtzfeld](http://www.chess-results.com/tnr110527.aspx?lan=1&amp;art=20&amp;turdet=NO&amp;flag=NO&amp;wi=984&amp;snr=15)</td><td>4</td><td>3</td><td>0</td><td>1</td><td>6</td><td>50.5</td><td>15.5</td><td>47.5</td><td>31.50</td></tr>
-<tr><td>10</td><td>12</td><td>BEL</td><td>[Amay Chess Club](http://www.chess-results.com/tnr110527.aspx?lan=1&amp;art=20&amp;turdet=NO&amp;flag=NO&amp;wi=984&amp;snr=12)</td><td>4</td><td>3</td><td>0</td><td>1</td><td>6</td><td>48.5</td><td>15.0</td><td>52.5</td><td>33.50</td></tr>
-</tbody>
-</table>
 
 Turnuva sayfası: [http://euro2013.chessdom.com](http://euro2013.chessdom.com/)
 
