@@ -336,11 +336,11 @@ Kd8 Kf7 5. Kd7 {ve beyaz şah opozisyon yardımıyla oyunu kazanır.}) 2. Bxg6 K
 [FEN "r4r2/p4pkp/2p2qn1/1pNp1b1P/3P4/4P1Q1/PP3PP1/2KR3R w - - 0 26"]
 
 26. Rh2 $1 {Beyaz açık hattı ele geçirmenin tipik bir örneğini sunuyor ve atağını güçlendiriyor. 1.hxg6
-verimsiz olurdu.} 26... Kh8 27. hxg6 fxg6 28. Rdh1 Rf7 29. Rh6 Rg8 30. Kd2 Re8 {31.Qh2!… 1-0.} *
+verimsiz olurdu.} 26... Kh8 27. hxg6 fxg6 28. Rdh1 Rf7 29. Rh6 Rg8 30. Kd2 Re8 31.Qh2 $1 {Beyaz uzun bir mücadele sonunda partiyi kazandı.}
 </pgn>
 {% endraw %}
 
-Beyazlar zaman sıkışmasında yaşanan karşılıklı hatalardan sonra, uzun bir mücadele sonunda partiyi kazandılar.
+
 
 Siyah a2-g8 çaprazında tehlikeli açmaza yakalanmış durumda. Beyaz beklenmedik şekilde oyunu kazanıyor.
 
