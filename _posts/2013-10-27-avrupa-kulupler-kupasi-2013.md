@@ -228,19 +228,11 @@ Beyazın 19.Bb2 hamlesinden sonraki konumdayız. Siyahlar açılışta verdiği 
 [SetUp "1"]
 [FEN "r1r3k1/p2n1pbp/1q3np1/3P4/b1P5/Pp1BPN2/1B3PPP/RN1QK2R b KQ - 0 19"]
 
-19... Nxd5 20. Qd2 $4 {20.Bxg7’den sonra direnç göstermek mümkün olabilir.} 20... Bxb2 21. Qxb2 Nxe3 $1 22. fxe3 Qxe3+ 23. Be2 Rxc4 {Tehdit Rc2.} 24. Nbd2 Nc5 $1 25. Kf1 Rc2 26. Qf6 Ne4 0-1
+19... Nxd5 20. Qd2 $4 {20.Bxg7’den sonra direnç göstermek mümkün olabilir.} 20... Bxb2 21. Qxb2 Nxe3 $1 22. fxe3 Qxe3+ 23. Be2 Rxc4 {Tehdit Rc2.} 24. Nbd2 Nc5 $1 25. Kf1 Rc2 26. Qf6 Ne4 {Beyaz terk etti.} 0-1
 </pgn>
 {% endraw %}
 
-2.masada Malachite rakibini 6-0’la geçiyor.
-
-<table>
-<tbody>
-<tr><td>Malachite</td><td>2</td><td>6</td><td>:</td><td>0</td><td>2</td><td>Nordea Skanderborg</td></tr>
-</tbody>
-</table>
-
-Bir süredir 2700’lerin arasında, sahalarda göremediğimiz Shirov’dan hızlı bir bitiriş geliyor. Henüz 8 hamle sonra oluşan konumdayız. Shirov inisiyatifi ele almak için beklemiyor.
+2.masada Malachite rakibini 6-0’la geçerken, bir süredir 2700’lerin arasında, sahalarda göremediğimiz Shirov’dan hızlı bir bitiriş geliyor. Henüz 8 hamle sonra oluşan konumdayız. Shirov inisiyatifi ele almak için beklemiyor.
 
 {% raw %}
 <pgn>
