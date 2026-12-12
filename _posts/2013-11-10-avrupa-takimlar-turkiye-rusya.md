@@ -91,7 +91,7 @@ hamlesiyle beyaz iki hamlede mat olurdu.} 34... Rh1+  {Siyah terk etti, çünkü
 </pgn>
 {% endraw %}
 
-Polgar için oynaması en eğlenceli bir konum olsa gerek.
+Sıradaki Polgar için oynaması en eğlenceli bir konum olsa gerek.
 
 {% raw %}
 <pgn>
@@ -104,7 +104,7 @@ Polgar için oynaması en eğlenceli bir konum olsa gerek.
 [FEN "4rqk1/p7/1pn4p/3p1ppP/3P1Q2/P4NR1/1P3PP1/6K1 w - - 0 32"]
 
 32. Nxg5 $1 hxg5 33. Rxg5+ Kh7 34. Rxf5 Re1+ 35. Kh2 Qb8 36. Rf7+ Kg8 37. Rc7 $1 {Beyazın 5 hamle öncesinde
-görmesi gereken bu hamle ona oyunu kazandırıyor.} 37... Ne7 38. h6 Re6 39. Qg3+ Rg6 40. h7+ 1-0
+görmesi gereken bu hamle ona oyunu kazandırıyor.} 37... Ne7 38. h6 Re6 39. Qg3+ Rg6 40. h7+ (40. h7+ Kh8 41. Qe5+ Rg7 42. Rxe7 {Varyantı nedeniyle Siyah terk etti.}) 1-0
 </pgn>
 {% endraw %}
 
