@@ -7,7 +7,7 @@ summary: "Yıl içerisinde oynanan en önemli organizasyonlardan birisi olan 202
 
 ## 2022 Avrupa Bireysel’den Seçmeler
 
-En üst düzey sporcuları buluşturan organizasyonlar her zaman ilgi çekici oluyor. Yüksek seviyede oynayan sporcuların yerine kendimizi koyup düşünmek ise en güzel antrenman yöntemlerinden birisi. Aşağıdaki konumları bu gözle inceleyebilir, tahtalardaki oyunları oynatıp varyantları adım adım izleyerek kendinizi sınamaya devam edebilirsiniz. **2022 Avrupa Şampiyonası**‘nın ilk 3 turu geride kaldı, turnuva verilerine ulaşmak için [bu bağlantıyı](https://chess-results.com/tnr607286.aspx?lan=1) kullanabilirsiniz. Aşağıdaki oyunları Lichess üzerinden de [inceleyebilirsiniz](https://lichess.org/study/KojudVFP/3qPDC99a).
+En üst düzey sporcuları buluşturan organizasyonlar her zaman ilgi çekici oluyor. Yüksek seviyede oynayan sporcuların yerine kendimizi koyup düşünmek ise en güzel antrenman yöntemlerinden birisi. Aşağıdaki konumları bu gözle inceleyebilir, tahtalardaki oyunları oynatıp varyantları adım adım izleyerek kendinizi sınamaya devam edebilirsiniz. **2022 Avrupa Şampiyonası**‘nın turnuva verilerine ulaşmak için [bu bağlantıyı](https://chess-results.com/tnr607286.aspx?lan=1) kullanabilirsiniz. Aşağıdaki oyunları Lichess üzerinden de [inceleyebilirsiniz](https://lichess.org/study/KojudVFP/3qPDC99a).
 
 ### 3. Turda Emre Can Şov
 
