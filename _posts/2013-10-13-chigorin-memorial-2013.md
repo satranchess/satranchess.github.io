@@ -196,15 +196,7 @@ Oyunsonunda taktik. Beyazın üstünlüğü tartışılmaz, fakat en hızlı kaz
 
 BEYAZ OYNAR KAZANIR!
 
-Uzun süredir oyunu yeniden dengelemeyi amaçlayan beyazlar, fırsatı yakalamış gibi duruyor. Hem c4, hem de e4 tehdit altında.
-
-SİYAHLARA MATERYAL KAZANDIRAN DEVAMYOLUNU BULUNUZ!
-
-Ponkratov 2618 – Chekhov 2455
-
 Beyazın taşları çok aktif görünüyor. d6 piyonu tahtayı ikiye ayırıyor ve yalnızca siyahın alanını daraltmakla kalmıyor, beyaza merkezde rahatsızlık duymadan şah kanadında atak fırsatı veriyor. 15… Rb8 hamlesiyle siyahlar, a1’deki kaleyi almaktan vazgeçti. Beyazların saldırısının başarısı için şahı savunan taşların azaltılması çok önemli.
-
-16.Bg5! Bxg5 17.Nfxg5 g6 18.Qh3
 
 {% raw %}
 <pgn>
@@ -215,7 +207,8 @@ Beyazın taşları çok aktif görünüyor. d6 piyonu tahtayı ikiye ayırıyor 
 [SetUp "1"]
 [FEN "1rbq1rk1/p2p1ppp/2nP1b2/1pp2Q2/n3NB2/5NP1/P4PBP/R4RK1 b - - 0 18"]
 
-*
+16.Bg5! Bxg5 17.Nfxg5 g6 18.Qh3
+
 </pgn>
 {% endraw %}
 
