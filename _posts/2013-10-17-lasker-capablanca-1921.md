@@ -32,12 +32,10 @@ Jose Raul Capablanca ve Emmanuel Lasker arasındaki ünvan maçı, 1921 yılınd
 [Result "1-0"]
 
 1. d4 d5 2. Nf3 e6 3. c4 Nf6 4. Bg5 Be7 5. e3 Nbd7 6. Nc3 O-O 7. Rc1 {[D] O zamanların açılış bilgisine göre bu konumlar, günümüzde oynandığından daha fazla rağbet görüyordu. Oyuncular doğal olarak daha “modern” denebilecek açılışları sıklıkla kullanmıyor ve genelde 1.d4 d5 ya da 1.e4 e5 hamleleriyle oyuna başlıyorlardı. Lasker ve Capablanca Dünya Şampiyonluğu maçında oynanan 14 oyunun hiçbirinde bu durumun değişmemesi söylediklerme delil olarak kullanılabilir!
+7... b6 (7…c6 {Capablanca varyantı olarak biliniyor.} 8.Fd3 dxc4 9.Fxc4 Ad5 10.Fxe7 Vxe7 11.0–0 Axc3 12.Kxc3 e5 {(12…b6 Modern ana varyant.)} 13.dxe5 {Eski ana varyant.} (13.Fb3 exd4 14.exd4 Af6 15.Ke1 Vd6 16.Ae5 Ad5. {Siyah piyon h6’da oldugunda bu Lasker varyantı. Bu konumla ilgili, 1989 Adaylar Turnuvası’nın ünlü ve öğretici Karpov – Yusupov partisi hatırlanmalı.)} 13…Axe5 14.Axe5 Vxe5 15.f4 Ve7?! (15…Ve4) 16.f5! {Bilinen çok eski bir numara; beyaza güzel bir hücum verir.})
+{Kasparov 7…b6 hamlesini “?!” ile işaretliyor ve 7…c6’nın doğru olduğunu söylüyor.}
 
-(7…c6 {Capablanca varyantı olarak biliniyor.} 8.Fd3 dxc4 9.Fxc4 Ad5 10.Fxe7 Vxe7 11.0–0 Axc3 12.Kxc3 e5 {(12…b6 Modern ana varyant.)} 13.dxe5 {Eski ana varyant.} (13.Fb3 exd4 14.exd4 Af6 15.Ke1 Vd6 16.Ae5 Ad5. {Siyah piyon h6’da oldugunda bu Lasker varyantı. Bu konumla ilgili, 1989 Adaylar Turnuvası’nın ünlü ve öğretici Karpov – Yusupov partisi hatırlanmalı.)} 13…Axe5 14.Axe5 Vxe5 15.f4 Ve7?! (15…Ve4) 16.f5! {Bilinen çok eski bir numara; beyaza güzel bir hücum verir.}
-
-Kasparov 7…b6 hamlesini “?!” ile işaretliyor ve 7…c6’nın doğru olduğunu söylüyor.} 7... b6 (7... c6
-{Capablanca varyantı olarak biliniyor.} 8. Bd3 dxc4 9. Bxc4 Nd5 10. Bxe7 Qxe7 11. O-O Nxc3 12. Rxc3 e5 (12...
-b6 {* Modern ana varyant.*}) 13. dxe5 {Eski ana varyant.} (13. Bb3 exd4 14. exd4 Nf6 15. Re1 Qd6 (15... Qe4)
+8. Bd3 dxc4 9. Bxc4 Nd5 10. Bxe7 Qxe7 11. O-O Nxc3 12. Rxc3 e5 (12... b6 {* Modern ana varyant.*}) 13. dxe5 {Eski ana varyant.} (13. Bb3 exd4 14. exd4 Nf6 15. Re1 Qd6 (15... Qe4)
 16. Ne5 Nd5 {*. Siyah piyon h6’da olduğunda bu Lasker varyantı. Bu konumla ilgili, 1989 Adaylar Turnuvası’nın
 ünlü ve öğretici Karpov – Yusupov maçı hatırlanmalı.*}) 13... Nxe5 14. Nxe5 Qxe5 15. f4 Qe7 $6 16. f5 $1
 {Bilinen çok eski bir numara; beyaza güzel bir hücum verir.}) 8. cxd5 exd5 9. Bb5 $5 {Capablanca’nın fikri}
