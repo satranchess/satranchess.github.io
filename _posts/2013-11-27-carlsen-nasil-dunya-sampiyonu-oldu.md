@@ -182,7 +182,7 @@ uygulayabilirdim, şimdiyse konum berabere.”*} 44... gxh5 45. Rd5 Kg6 46. Kg3 
 {İşleri zorlaştırıyor. “51. b3 Re3+ 52. Kh2 Rxc3 53. bxc4 Rxc4 54. Rb8” Hikaru Nakamura’nın Twitter’dan
 yaptığı yorum.} 51... h4 52. Rg8+ Kh5 53. Rf8 Rf4 54. Rc8 Rg4 55. Rf8 Rg3+ 56. Kh2 Kg5 {[D]} 57. Rg8+ {“Burada
 şah çektim ve Rg4 ile devam edeceğini düşündüm ve (Ş)f4 konusunda yanıldım. 57.Rc8 ile hemen berabere olur.” –
-Anand} (57. Rg8+) 57... Kf4 58. Rc8 Ke3 59. Rxc4 f4 {[D]} 60. Ra4 $2 {Büyükustalar 60.b4 “Geçer piyon
+Anand} 57... Kf4 58. Rc8 Ke3 59. Rxc4 f4 {[D]} 60. Ra4 $2 {Büyükustalar 60.b4 “Geçer piyon
 sürülmeli!” öğüdünün burada geçerli olduğunu hatırlatıyor ve Anand’ın çok önemli bir tempo kaybettiğini
 belirtiyorlar.} 60... h3 61. gxh3 Rg6 62. c4 f3 63. Ra3+ Ke2 64. b4 f2 65. Ra2+ Kf3 66. Ra3+ Kf4 67. Ra8 Rg1
 0-1
