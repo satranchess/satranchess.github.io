@@ -145,7 +145,7 @@ kaybediyorum.” – Carlsen}) 42... Kd6 43. Rh5 Rd1 44. e5+ Kd5 45. Bh7 {[D]} 4
 üzerinden, 45…Rc1?? diyor ve} (45... Ra1 $1 46. Bg8+ (46. Rg5 Rxa3 47. Bg8+ Ke4 48. Bxb3 Kf4 49. Rh5 Rxb3+ 50.
 Kc4 Kg4 51. Rh7 Kf5 {=}) 46... Kc6 47. Bxb3 Rxa3 $1 {Fikir bu!} 48. Kc4 Rxb3 49. Rh6+ Kd7 50. Kxc5 Rb2 {=})
 46. Kb2 Rg1 47. Bg8+ Kc6 48. Rh6+ Kd7 49. Bxb3 axb3 50. Kxb3 Rxg2 51. Rxh4 Ke6 $4 {Burada Nakamura “ben olsam
-51... Ke6 ve 51... Re2 arasında 10 dakika düşünürdüm” diyor ve 51.. Ke6’nın kaybettiğini belirtiyor.
+51... Ke6 ve 51... Re2 arasında 10 dakika düşünürdüm” diyor ve 51.. Ke6’nın kaybettiğini belirtiyor.}
 (51... Re2! 52. a4 Rxe5 53. Kc4 Kc6 54. Rh6+ Kb7 55.a5 Ke4+ 56.Kb5 Rb4+ 57.Kxc5 Rf4 {ve bu konum Analysing The Endgame isminde bir kitabı da bulunan Büyükusta Jonathan Speelman‘a göre berabere. Siyahın savunma fikri; kalenin h-piyonunu kontrol etmesi ve beyaz şahın gizlenecek yeri olmamasından faydalanarak sürekli şah çekmesi. Gerçekten de bilgisayarlar hiç anlamamasına rağmen -çünkü makineler beyazlara büyük bir üstünlük veriyor- bu değerlendirme doğru görünüyor. Meraklısı için konumu veriyorum.}
  {[D]} 58.a6 Rf5+ 59.Kd4 Rf4+ 60.Ke5 Ra4 61.h5 Ra5+ 62.Kd4 Ra4+ 63.Kc5 Ra5+ 64.Kc4 Rf5 65.Kb4 Rg5 66.Kc3 Ra5) 
 52. a4 Kxe5 53. a5 Kd6 54. Rh7 Kd5 55. a6 c4+ 56. Kc3 Ra2 57. a7 Kc5 58. h4 1-0
