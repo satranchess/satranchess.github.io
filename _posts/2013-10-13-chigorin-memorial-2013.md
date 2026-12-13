@@ -306,53 +306,7 @@ Beyazların 22.Bb5? hamlesinden sonraki konum. Beyaz filiyle kaleyi tehdit ediyo
 [SetUp "1"]
 [FEN "2q1r1k1/Qpr2pp1/4b2p/1B1pn3/1B6/4P3/P4PPP/R4RK1 b - - 0 22"]
 
-22... Bh3 $3 {Tehdit; bitiri Qg4 hamlesidir.
-
-23. Qd4} 23. gxh3 Qxh3 24. f4 Rc2 {vs.} *
+22... Bh3 $3 {Tehdit; bitirici Qg4 hamlesidir.} 23. Qd4 ({Bu hamleye bakılırsa, siyahın tehdidi boşa düşmektedir. Fakat Eljanov her şeyi hesaplamıştır.} 23. gxh3 Qxh3 24. f4 Rc2) 23... Nf3+ $3 {Bu daha başlangıç.} 24. gxf3 Re4 $3 25. Qxd5 Rxb5 26.Rfd1 Rxb5! 27.Qxb5 Rc5 28.Rd8+ Qxd8 29.Qxc5 Qf6 $1 {Nefis bir bitiriş, Beyaz sonunda terk etti.}
 </pgn>
 {% endraw %}
 
-Bu hamleye bakılırsa, siyahın tehdidi boşa düşmektedir. Fakat Eljanov her şeyi hesaplamıştır.
-
-{% raw %}
-<pgn>
-[White "Matlakov"]
-[Black "Eljanov"]
-[WhiteElo "2682"]
-[BlackElo "2729"]
-[SetUp "1"]
-[FEN "2q1r1k1/1pr2pp1/7p/1B1pn3/1B1Q4/4P2b/P4PPP/R4RK1 b - - 0 23"]
-
-23... Nf3+ $3 {Bu daha başlangıç.} 24. gxf3 {24.gxh3 Qxh3 ve ardından Nf3 var.} 24... Re4 $3 *
-</pgn>
-{% endraw %}
-
-Bitiriyor…
-
-{% raw %}
-<pgn>
-[White "Matlakov"]
-[Black "Eljanov"]
-[WhiteElo "2682"]
-[BlackElo "2729"]
-[SetUp "1"]
-[FEN "2q3k1/1pr2pp1/7p/1B1p4/1B1Qr3/4PP1b/P4P1P/R4RK1 w - - 0 5"]
-
-5. Qxd5 {Rxb5 26.Rfd1 Rxb5! 27.Qxb5} 5... Rc5 {28.Rd8+ Qxd8 29.Qxc5} *
-</pgn>
-{% endraw %}
-
-{% raw %}
-<pgn>
-[White "Matlakov"]
-[Black "Eljanov"]
-[WhiteElo "2682"]
-[BlackElo "2729"]
-[SetUp "1"]
-[FEN "3q2k1/1p3pp1/7p/2Q5/8/4PP1b/P4P1P/R5K1 b - - 0 29"]
-
-29... Qf6 $1 *
-</pgn>
-{% endraw %}
-
-ve Beyaz terk etti. 22…Bh3’den sonra Eljanov’un bütün karışıklıkları iyi değerlendirdiği anlaşılıyor.
