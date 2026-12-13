@@ -306,7 +306,7 @@ Beyazların 22.Bb5? hamlesinden sonraki konum. Beyaz filiyle kaleyi tehdit ediyo
 [SetUp "1"]
 [FEN "2q1r1k1/Qpr2pp1/4b2p/1B1pn3/1B6/4P3/P4PPP/R4RK1 b - - 0 22"]
 
-22... Bh3 $3 {Tehdit; bitirici Qg4 hamlesidir.} 23. Qd4 ({Bu hamleye bakılırsa, siyahın tehdidi boşa düşmektedir. Fakat Eljanov her şeyi hesaplamıştır.} 23. gxh3 Qxh3 24. f4 Rc2) 23... Nf3+ $3 {Bu daha başlangıç.} 24. gxf3 Re4 $3 25. Qxd5 Rxb5 26.Rfd1 Rxb5! 27.Qxb5 Rc5 28.Rd8+ Qxd8 29.Qxc5 Qf6 $1 {Nefis bir bitiriş, Beyaz sonunda terk etti.}
+22... Bh3 $3 {Tehdit; bitirici Qg4 hamlesidir.} 23. Qd4 ({Bu hamleye bakılırsa, siyahın tehdidi boşa düşmektedir. Fakat Eljanov her şeyi hesaplamıştır.} 23. gxh3 Qxh3 24. f4 Rc2) 23... Nf3+ $3 {Bu daha başlangıç.} 24. gxf3 Re4 $3 25. Qxd5 Rxb4 26.Rfd1 Rxb5! 27.Qxb5 Rc5 28.Rd8+ Qxd8 29.Qxc5 Qf6 $1 {Nefis bir bitiriş, Beyaz sonunda terk etti.}
 </pgn>
 {% endraw %}
 
