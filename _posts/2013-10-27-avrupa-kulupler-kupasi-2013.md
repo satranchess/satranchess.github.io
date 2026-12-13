@@ -140,7 +140,7 @@ Beyazın 36.h3?? hamlesi Ukraynalı büyükustaya uzun süredir beklediği fırs
 </pgn>
 {% endraw %}
 
-Saniyelik taktiklere devam!
+Saniyelik taktiklere devam, Siyah oynar kazanır! 
 
 {% raw %}
 <pgn>
@@ -404,7 +404,6 @@ Dördüncü turdan iki oyunla devam:
 </pgn>
 {% endraw %}
 
-Sonraki konumda ise tipik bir taktik görüyoruz: Beyaz oynar kazanır!
 
 {% raw %}
 <pgn>
@@ -415,14 +414,14 @@ Sonraki konumda ise tipik bir taktik görüyoruz: Beyaz oynar kazanır!
 [SetUp "1"]
 [FEN "r1bqr1k1/pppnbppp/3p1n2/4p3/2BPP3/2N2N2/PPP2PPP/R1BQR1K1 w - - 0 1"]
 
+1.Bxf7! $18
+
 </pgn>
 {% endraw %}
 
 
 
 Dört turun ardından ilk on şu şekilde:
-
-Turnuva sayfası: [http://euro2013.chessdom.com](http://euro2013.chessdom.com/)
 
 ## Avrupa Kulüpler Kupası Sona Erdi
 {: #sonuc}
