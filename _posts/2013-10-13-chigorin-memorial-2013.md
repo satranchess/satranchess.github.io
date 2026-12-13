@@ -192,7 +192,7 @@ sürprizi oyunu bitiriyor. Oyundaki hamlenin ardından Beyaz terk etti.})
 </pgn>
 {% endraw %}
 
-Beyazın taşları çok aktif görünüyor. d6 piyonu tahtayı ikiye ayırıyor ve yalnızca siyahın alanını daraltmakla kalmıyor, beyaza merkezde rahatsızlık duymadan şah kanadında atak fırsatı veriyor. 15… Rb8 hamlesiyle siyahlar, a1’deki kaleyi almaktan vazgeçti. Beyazların saldırısının başarısı için şahı savunan taşların azaltılması çok önemli.
+Sıradaki konumda Beyazın taşları çok aktif görünüyor. d6 piyonu tahtayı ikiye ayırıyor ve yalnızca siyahın alanını daraltmakla kalmıyor, beyaza merkezde rahatsızlık duymadan şah kanadında saldırı fırsatı veriyor. 15… Rb8 hamlesiyle siyahlar, a1’deki kaleyi almaktan vazgeçti. Beyazların saldırısının başarısı için şahı savunan taşların azaltılması çok önemli.
 
 {% raw %}
 <pgn>
