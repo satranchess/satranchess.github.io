@@ -4,7 +4,7 @@ layout: base
 
 
 
-### Yayınlar
+## Yayınlar
 
 
 - [{% include icon.html name="youtube" %}YouTube Canlı Yayınları](https://www.youtube.com/@SatranChess/streams)
@@ -14,11 +14,11 @@ layout: base
 - [{% include icon.html name="lichess" %}Lichess Blog Yazıları](https://lichess.org/@/NaSil/blog)
   Blog yazılarını Lichess üzerinde sürdürüyorum. Türkçe ve İngilizce blog yazılarıma buradan göz atabilirsiniz.
 
-### Yazılar
+## Yazılar
 
 {% include posts.html %}
 
-### Videolar
+## Videolar
 
 {% if site.data.videos.size > 0 -%}
 {% include video.html %}
