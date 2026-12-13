@@ -195,7 +195,7 @@ belirtiyorlar.} 60... h3 61. gxh3 Rg6 62. c4 f3 63. Ra3+ Ke2 64. b4 f2 65. Ra2+ 
 
 Turnuva sayfası: [http://chennai2013.fide.com/](http://chennai2013.fide.com/)
 
-Diğer kaynaklar;
+Artık çoğu çalışmıyor olsa da faydalandığım kaynaklar;
 
 [http://en.chessbase.com/](http://en.chessbase.com/)
 
