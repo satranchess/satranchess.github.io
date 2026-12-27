@@ -245,7 +245,7 @@ html { scroll-behavior: smooth; }
   :where(.site:not(.site-single), .brand-clone) .site-board { --board-size: min(100%, calc(100cqh - 6px)); display: flex; justify-content: flex-end; }
   :where(.site:not(.site-single), .brand-clone) .site-board-box { margin-inline: 0; }
     .site-right { display: block; grid-column: 2; grid-row: 1; min-height: 0; }
-  :where(.site:not(.site-single), .brand-clone) .site-scroll { margin-left: -.75rem; padding: var(--site-pad) .5rem var(--site-pad) .75rem; }
+  :where(.site:not(.site-single), .brand-clone) .site-scroll { margin-left: -.75rem; padding: var(--site-pad) .5rem 50vh .75rem; }
   .list { border-top: 0; }
   /* the baseline of the right column's first line is aligned to the left "Chess" line by game.js */
   /* when scrolled: brand becomes one small line, the name goes away, the board grows */
