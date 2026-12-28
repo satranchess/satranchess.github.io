@@ -193,7 +193,7 @@ a.morebtn .ic { width: 1.1em; height: 1.1em; vertical-align: -.19em; fill: curre
 .move-line .mv { font-weight: 600; }
 
 /* Links share one transition for opacity/colour changes */
-a, .morebtn, .mv, .board-reset, .theme-toggle { transition: opacity .15s ease, background-color .15s ease, color .15s ease; }
+a, .morebtn, .mv, .board-reset, .game-controls button, .theme-toggle { transition: opacity .15s ease, background-color .15s ease, color .15s ease; }
 
 /* Thin, faint rule under the last visible post and under the video title */
 .list li.last-visible { border-bottom: 1px solid var(--rule); }
@@ -218,6 +218,11 @@ a, .morebtn, .mv, .board-reset, .theme-toggle { transition: opacity .15s ease, b
 .site-board-box { position: relative; width: var(--board-size); margin-inline: auto; touch-action: none; }
 #home-board { width: 100%; }
 .board-reset { position: absolute; right: 0; top: 100%; margin-top: .2rem; padding: 0; border: 0; background: none; color: var(--muted); font: inherit; font-size: .75rem; line-height: 1; cursor: pointer; }
+.game-controls { position: absolute; top: calc(100% + .4rem); left: 0; display: flex; justify-content: center; gap: .4rem; width: 100%; touch-action: manipulation; }
+.game-controls button { display: grid; place-items: center; width: 2rem; height: 2rem; padding: 0; border: 0; border-radius: var(--pill-radius); background: none; color: var(--muted); cursor: pointer; }
+.game-controls svg { width: 1.1rem; height: 1.1rem; fill: currentColor; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.game-controls button:hover:not(:disabled), .game-controls button:focus-visible { background: var(--fg); color: var(--bg); outline: none; }
+.game-controls button:disabled { opacity: .35; cursor: default; }
 
 html { scroll-behavior: smooth; }
 .site-home h2 { scroll-margin-top: 1.5rem; }
@@ -243,6 +248,7 @@ html { scroll-behavior: smooth; }
   :where(.site:not(.site-single), .brand-clone) .mark .lt { margin-left: -.03em; }
   :where(.site:not(.site-single), .brand-clone) .site-board-wrap, :where(.site:not(.site-single), .brand-clone) .board-empty, :where(.site:not(.site-single), .brand-clone) .board-home { position: relative; container-type: size; min-height: 0; padding: 0; margin: 0 0 1.25rem; background: none; }
   :where(.site:not(.site-single), .brand-clone) .site-board { --board-size: min(100%, calc(100cqh - 6px)); display: flex; justify-content: flex-end; }
+  :where(.site:not(.site-single)) .site-board-wrap:has(.game-controls) .site-board { --board-size: min(100%, calc(100cqh - 50px)); }
   :where(.site:not(.site-single), .brand-clone) .site-board-box { margin-inline: 0; }
     .site-right { display: block; grid-column: 2; grid-row: 1; min-height: 0; }
   :where(.site:not(.site-single), .brand-clone) .site-scroll { margin-left: -.75rem; padding: var(--site-pad) .5rem 50vh .75rem; }

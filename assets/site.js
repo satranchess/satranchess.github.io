@@ -202,6 +202,16 @@
   var state = { line: null, idx: -1 };
   var lineNo = 0;
   var mainLine = null;
+  var controls = root.querySelector('.game-controls');
+
+  function syncControls() {
+    if (!controls) return;
+    var arr = state.line === null ? null : lines[state.line];
+    controls.querySelector('[data-action="first"]').disabled = !arr || state.idx < 0;
+    controls.querySelector('[data-action="previous"]').disabled = !arr || state.idx < 0;
+    controls.querySelector('[data-action="next"]').disabled = !arr || state.idx >= arr.length - 1;
+    controls.querySelector('[data-action="last"]').disabled = !arr || state.idx >= arr.length - 1;
+  }
 
   function esc(s) {
     return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -372,6 +382,7 @@
     if (cur) cur.classList.remove('on');
     if (document.activeElement && document.activeElement.classList.contains('mv')) document.activeElement.blur(); // a clicked move must not stay highlighted by focus
     state = { line: line, idx: idx };
+    syncControls();
     if (idx < 0) {
       setBoard(arr[0].getAttribute('data-pfen'));
       return;
@@ -387,6 +398,7 @@
     if (cur) cur.classList.remove('on');
     if (document.activeElement && document.activeElement.classList.contains('mv')) document.activeElement.blur();
     state = { line: mainLine, idx: -1 };
+    syncControls();
     setBoard(startFen);
   }
   function step(d) {
@@ -395,6 +407,17 @@
     if (n < -1 || n >= lines[state.line].length) return;
     go(state.line, n);
   }
+
+  if (controls) controls.addEventListener('click', function (e) {
+    var button = e.target.closest('button[data-action]');
+    if (!button || button.disabled || state.line === null) return;
+    var arr = lines[state.line];
+    if (!arr) return;
+    if (button.dataset.action === 'first') go(state.line, -1);
+    else if (button.dataset.action === 'previous') step(-1);
+    else if (button.dataset.action === 'next') step(1);
+    else if (button.dataset.action === 'last') go(state.line, arr.length - 1);
+  });
 
   root.addEventListener('click', function (e) {
     var b = e.target.closest('.mv');
@@ -599,6 +622,7 @@
     // on first load "forward" follows the main line of the (first) game
     if (mainLine) state = { line: String(mainLine), idx: -1 };
   }
+  syncControls();
 
   // Scrolling an article with games: the board follows the main line of the game being read. The last main-line move that has reached the
   // middle of the board (the line the board is level with; on phones the middle of the screen below the board) is shown on the board; before the first move of a game the board shows its
@@ -626,6 +650,7 @@
       var cur = root.querySelector('.mv.on');
       if (cur) cur.classList.remove('on');
       state = { line: String(el._main), idx: hit };
+      syncControls();
       if (hit < 0) { if (el._fen) setBoard(el._fen); return; }
       var b = arr[hit];
       b.classList.add('on');

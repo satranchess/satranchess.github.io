@@ -59,7 +59,14 @@
       <p class="who">{{ who | replace: " ", "&nbsp;" }}</p>
     </div></div>
 {%- if has_game %}
-    <div class="site-board-wrap"><div class="site-board"><div class="site-board-box"><div id="site-board-host"></div></div></div></div>
+    <div class="site-board-wrap"><div class="site-board"><div class="site-board-box"><div id="site-board-host"></div>
+      <div class="game-controls" role="group" aria-label="Oyun oynatıcı">
+        <button type="button" data-action="first" aria-label="Başa git" title="Başa git"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14M19 6l-9 6 9 6V6z"/></svg></button>
+        <button type="button" data-action="previous" aria-label="Önceki hamle" title="Önceki hamle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m11 6-8 6 8 6V6zm10 0-8 6 8 6V6z"/></svg></button>
+        <button type="button" data-action="next" aria-label="Sonraki hamle" title="Sonraki hamle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m13 6 8 6-8 6V6zM3 6l8 6-8 6V6z"/></svg></button>
+        <button type="button" data-action="last" aria-label="Son hamleye git" title="Son hamleye git"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 5v14M5 6l9 6-9 6V6z"/></svg></button>
+      </div>
+    </div></div></div>
 {%- elsif is_home %}
     <div class="site-board-wrap board-home" role="group" aria-label="Oynanabilir satranç tahtası"><div class="site-board"><div class="site-board-box"><div id="home-board" data-pieces="{{ '/assets/chesspublica/pieces/' | relative_url }}"></div><a class="board-link" id="board-link" target="_blank" rel="noopener" hidden><span class="bl-title"></span><span class="bl-text"></span></a></div></div><button type="button" class="board-reset" id="board-reset" hidden>↺ Başa dön</button></div>
 {%- elsif page.private %}
