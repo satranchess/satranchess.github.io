@@ -137,31 +137,56 @@
   // Shared by all boards: a faint grey arrow showing the last move (box: .site-board-box, host: the chessboard.js container)
   window.__siteArrow = {
     clear: function (box) { var e = box.querySelector('.site-arrow'); if (e) e.parentNode.removeChild(e); },
-    draw: function (box, host, from, to) {
+    draw: function (box, host, from, to, arrows, squareMarks) {
       window.__siteArrow.clear(box);
-      if (!from || !to) return;
-      var a = host.querySelector('.square-' + from), b = host.querySelector('.square-' + to);
-      if (!a || !b) return;
-      // layout metrics (not getBoundingClientRect): they ignore the scale/translate transform that runs on the box while it resizes
-      var k = { width: box.offsetWidth, height: box.offsetHeight }, s = a.offsetWidth;
-      var ax = a.offsetLeft + s / 2, ay = a.offsetTop + s / 2, bx = b.offsetLeft + s / 2, by = b.offsetTop + s / 2;
-      var dx = bx - ax, dy = by - ay, L = Math.sqrt(dx * dx + dy * dy);
-      if (!L) return;
-      var ux = dx / L, uy = dy / L, px = -uy, py = ux, headLen = s * .5, shaft = s * .12, tip = s * .38;
-      bx -= ux * s * .08; by -= uy * s * .08;
-      var P = function (x, y) { return x.toFixed(1) + ',' + y.toFixed(1); };
-      var pts = [
-        P(ax + px * shaft, ay + py * shaft), P(bx - ux * headLen + px * shaft, by - uy * headLen + py * shaft), P(bx - ux * headLen + px * tip, by - uy * headLen + py * tip),
-        P(bx, by),
-        P(bx - ux * headLen - px * tip, by - uy * headLen - py * tip), P(bx - ux * headLen - px * shaft, by - uy * headLen - py * shaft), P(ax - px * shaft, ay - py * shaft)
-      ].join(' ');
+      var valid = function (square) { return /^[a-h][1-8]$/.test(square || ''); };
+      var colors = { G: '#168f39', R: '#d83b3b', Y: '#d6a600', B: '#2875c7' };
+      var arrows = arrows || [], squareMarks = squareMarks || [];
+      if ((!from || !to) && !arrows.length && !squareMarks.length) return;
       var ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg');
       svg.setAttribute('class', 'site-arrow');
-      svg.setAttribute('width', k.width); svg.setAttribute('height', k.height);
+      svg.setAttribute('width', box.offsetWidth); svg.setAttribute('height', box.offsetHeight);
       svg.setAttribute('aria-hidden', 'true');
-      var poly = document.createElementNS(ns, 'polygon');
-      poly.setAttribute('points', pts);
-      svg.appendChild(poly);
+      function color(code) { return colors[code] || '#777777'; }
+      function addArrow(start, end, className, markColor) {
+        if (!valid(start) || !valid(end)) return;
+        var a = host.querySelector('.square-' + start), b = host.querySelector('.square-' + end);
+        if (!a || !b) return;
+        // Layout offsets ignore the scale/translate transform applied while the board resizes.
+        var s = a.offsetWidth, ax = a.offsetLeft + s / 2, ay = a.offsetTop + s / 2;
+        var bx = b.offsetLeft + s / 2, by = b.offsetTop + s / 2;
+        var dx = bx - ax, dy = by - ay, L = Math.sqrt(dx * dx + dy * dy);
+        if (!L) return;
+        var ux = dx / L, uy = dy / L, px = -uy, py = ux, headLen = s * .5, shaft = s * .12, tip = s * .38;
+        bx -= ux * s * .08; by -= uy * s * .08;
+        var P = function (x, y) { return x.toFixed(1) + ',' + y.toFixed(1); };
+        var poly = document.createElementNS(ns, 'polygon');
+        poly.setAttribute('class', className);
+        if (markColor) poly.style.setProperty('--pgn-mark-color', markColor);
+        poly.setAttribute('points', [
+          P(ax + px * shaft, ay + py * shaft), P(bx - ux * headLen + px * shaft, by - uy * headLen + py * shaft), P(bx - ux * headLen + px * tip, by - uy * headLen + py * tip),
+          P(bx, by),
+          P(bx - ux * headLen - px * tip, by - uy * headLen - py * tip), P(bx - ux * headLen - px * shaft, by - uy * headLen - py * shaft), P(ax - px * shaft, ay - py * shaft)
+        ].join(' '));
+        svg.appendChild(poly);
+      }
+      squareMarks.forEach(function (mark) {
+        if (!mark || !valid(mark.square)) return;
+        var square = host.querySelector('.square-' + mark.square);
+        if (!square) return;
+        var rect = document.createElementNS(ns, 'rect');
+        rect.setAttribute('class', 'pgn-square');
+        rect.style.setProperty('--pgn-mark-color', color(mark.color));
+        rect.setAttribute('x', square.offsetLeft);
+        rect.setAttribute('y', square.offsetTop);
+        rect.setAttribute('width', square.offsetWidth);
+        rect.setAttribute('height', square.offsetHeight);
+        svg.appendChild(rect);
+      });
+      if (from && to) addArrow(from, to, 'last-move-arrow');
+      arrows.forEach(function (arrow) {
+        if (arrow) addArrow(arrow.from, arrow.to, 'pgn-arrow', color(arrow.color));
+      });
       box.appendChild(svg);
     }
   };
@@ -219,7 +244,7 @@
   function fig(san) { try { return CP.toFigurine(san); } catch (e) { return san; } }
 
   /* ---- Board: our own chessboard.js instance; clicking a move animates the pieces ---- */
-  var board = null, curArrow = null, arrowTimer = 0;
+  var board = null, curArrow = null, curArrows = [], curSquareMarks = [], arrowTimer = 0;
   var boardEl = document.getElementById('site-board-host');
   if (!interactive && boardEl && window.Chessboard) {
     board = window.Chessboard(boardEl, {
@@ -246,10 +271,16 @@
   }
 
   function clearArrow() { clearTimeout(arrowTimer); window.__siteArrow.clear(boxEl); }
-  function drawArrow() { if (curArrow && boardEl) window.__siteArrow.draw(boxEl, boardEl, curArrow[0], curArrow[1]); else clearArrow(); }
+  function drawArrow() {
+    if ((curArrow || curArrows.length || curSquareMarks.length) && boardEl) {
+      window.__siteArrow.draw(boxEl, boardEl, curArrow && curArrow[0], curArrow && curArrow[1], curArrows, curSquareMarks);
+    } else clearArrow();
+  }
 
-  function setBoard(fen, from, to) {
+  function setBoard(fen, from, to, arrows, squareMarks) {
     curArrow = from && to ? [from, to] : null;
+    curArrows = arrows || [];
+    curSquareMarks = squareMarks || [];
     if (!board) return;
     clearArrow();
     board.position(fen, true);              // the pieces slide to the new position
@@ -257,13 +288,13 @@
   }
 
   /* ---- Move buttons ---- */
-  function moveBtn(label, san, fen, pfen, from, to, line, idx, nags) {
+  function moveBtn(label, san, fen, pfen, from, to, line, idx, nags, arrows, squareMarks) {
     // Move-quality NAGs ($1–$9: ! ? !! ?? !? ?!) stick to the move; position-evaluation NAGs ($10 and up: = ± ∞ ...) get one space before them
     var q = [], ev = [];
     (nags || []).forEach(function (n) { (/^\$[1-9]$/.test(n) ? q : ev).push(nagText(n)); });
     var g = q.join('') + (ev.length ? NBSP + ev.join(' ') : '');
     return '<button type="button" class="mv" data-fen="' + esc(fen) + '" data-pfen="' + esc(pfen) + '" data-from="' + from + '" data-to="' + to +
-      '" data-line="' + line + '" data-i="' + idx + '">' + esc(label + fig(san) + g) + '</button>';
+      '" data-line="' + line + '" data-i="' + idx + '" data-arrows="' + esc(JSON.stringify(arrows || [])) + '" data-squares="' + esc(JSON.stringify(squareMarks || [])) + '">' + esc(label + fig(san) + g) + '</button>';
   }
   function label(n, forceNum) {
     if (n.color === 'w') return n.moveNumber + '.' + NBSP;
@@ -322,7 +353,7 @@
       if (para) { html += '<p class="' + (nested ? 'line-var' : 'line-main') + '">' + para + '</p>'; para = ''; }
     }
     while (n) {
-      para += (para ? ' ' : '') + moveBtn(label(n, force), n.san, n.fen, prev, n.from, n.to, id, idx++, n.nags);
+      para += (para ? ' ' : '') + moveBtn(label(n, force), n.san, n.fen, prev, n.from, n.to, id, idx++, n.nags, n.arrows, n.squareMarks);
       force = false;
       var cm = commentText(n), vars = n.variations || [];
       if (cm || vars.length) {
@@ -389,7 +420,8 @@
     }
     var b = arr[Math.min(idx, arr.length - 1)];
     b.classList.add('on');
-    setBoard(b.getAttribute('data-fen'), b.getAttribute('data-from'), b.getAttribute('data-to'));
+    setBoard(b.getAttribute('data-fen'), b.getAttribute('data-from'), b.getAttribute('data-to'),
+      JSON.parse(b.getAttribute('data-arrows') || '[]'), JSON.parse(b.getAttribute('data-squares') || '[]'));
     var r = b.getBoundingClientRect();
     if (r.top < 80 || r.bottom > window.innerHeight - 40) b.scrollIntoView({ block: 'center', behavior: 'smooth' });
   }
@@ -654,7 +686,8 @@
       if (hit < 0) { if (el._fen) setBoard(el._fen); return; }
       var b = arr[hit];
       b.classList.add('on');
-      setBoard(b.getAttribute('data-fen'), b.getAttribute('data-from'), b.getAttribute('data-to'));
+      setBoard(b.getAttribute('data-fen'), b.getAttribute('data-from'), b.getAttribute('data-to'),
+        JSON.parse(b.getAttribute('data-arrows') || '[]'), JSON.parse(b.getAttribute('data-squares') || '[]'));
     };
     var scheduleFollow = function () { if (!followRaf) followRaf = requestAnimationFrame(follow); };
     window.addEventListener('scroll', scheduleFollow, { passive: true });

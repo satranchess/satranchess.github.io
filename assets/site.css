@@ -310,7 +310,9 @@ body > img.piece-417db { z-index: 9999; pointer-events: none; }
 
 /* Arrow over the board (last move) */
 .site-arrow { position: absolute; left: 0; top: 0; pointer-events: none; }
-.site-arrow polygon { fill: rgba(110, 110, 110, .5); }
+.site-arrow .last-move-arrow { fill: rgba(110, 110, 110, .5); }
+.site-arrow .pgn-square { fill: var(--pgn-mark-color); fill-opacity: .34; stroke: var(--pgn-mark-color); stroke-opacity: .8; stroke-width: 2px; vector-effect: non-scaling-stroke; }
+.site-arrow .pgn-arrow { fill: var(--pgn-mark-color); fill-opacity: .82; stroke: var(--bg); stroke-opacity: .65; stroke-width: 1px; vector-effect: non-scaling-stroke; }
 
 /* ChessPublica link in the footer */
 .foot-copy a, .site-home > p:last-child a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
