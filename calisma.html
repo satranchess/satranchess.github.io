@@ -1,0 +1,36 @@
+---
+layout: base
+permalink: /calisma/
+private: true
+practice: true
+title: Arka sıra matı
+---
+<section class="practice-app" aria-labelledby="practice-title">
+  <header class="practice-header">
+    <p class="practice-kicker">SatranChess · Alıştırma</p>
+    <h1 id="practice-title">Arka sıra matı</h1>
+    <p>FEN’den sonraki son hamle tahtada otomatik oynatılır. Ardından kazandıran devam yolunu bulun.</p>
+  </header>
+
+  <div class="practice-setup" id="practice-setup">
+    <p class="practice-note"><strong>Başlamadan önce hazır olduğunuzdan emin olun.</strong> Başlayınca hamleleriniz ve düşündüğünüz süre ölçülür. Seansı istediğiniz zaman bitirip sonuçları CSV olarak indirebilirsiniz. Sayfayı kapatırsanız kayıtlar silinir.</p>
+    <button class="practice-button" id="practice-start" type="button">Alıştırmaya başla</button>
+  </div>
+
+  <div class="practice-session" id="practice-session" hidden>
+    <div class="practice-session-status">
+      <p class="practice-progress" id="practice-progress" aria-live="polite"></p>
+      <p class="practice-timer">Seans süresi <time id="practice-timer" role="timer" aria-label="Geçen aktif süre">00:00</time></p>
+    </div>
+    <div class="practice-board-wrap">
+      <div class="practice-board" id="practice-board" aria-label="Satranç tahtası"></div>
+    </div>
+    <p class="practice-message" id="practice-message" role="status" aria-live="polite"></p>
+    <div class="practice-actions">
+      <button class="practice-button" id="practice-next" type="button" hidden>Sonraki soru</button>
+      <button class="practice-button practice-button-secondary" id="practice-end" type="button">Seansı bitir</button>
+      <button class="practice-button practice-button-secondary" id="practice-download" type="button" hidden>Sonuçları CSV indir</button>
+    </div>
+  </div>
+  <p class="practice-error" id="practice-error" role="alert" hidden></p>
+</section>

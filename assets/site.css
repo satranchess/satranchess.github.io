@@ -226,6 +226,34 @@ a, .morebtn, .mv, .board-reset, .game-controls button, .theme-toggle { transitio
 @media (max-width: 63.999rem) {
   .site-board-wrap:has(.game-controls) { padding-bottom: 2.5rem; }
 }
+.site-single:has(.practice-app) { max-width: 44rem; }
+.practice-app { width: 100%; max-width: 44rem; margin-inline: auto; }
+.practice-app [hidden] { display: none !important; }
+.practice-header { margin-bottom: 1.5rem; }
+.practice-kicker { margin: 0 0 .4rem; color: var(--muted); font-size: .8rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+.practice-header h1 { margin: 0 0 .6rem; font-family: var(--display); font-size: clamp(2rem, 8vw, 3rem); line-height: 1; letter-spacing: -.04em; }
+.practice-header > p:last-child, .practice-note { color: var(--muted); }
+.practice-setup { display: grid; gap: .7rem; max-width: 24rem; }
+.practice-setup label { font-weight: 600; }
+.practice-setup input { width: 100%; padding: .65rem .75rem; border: 1px solid var(--rule); border-radius: .35rem; background: var(--bg); color: var(--fg); font: inherit; }
+.practice-button { min-height: 2.7rem; padding: .55rem 1rem; border: 1px solid var(--fg); border-radius: .35rem; background: var(--fg); color: var(--bg); font: inherit; font-weight: 600; cursor: pointer; }
+.practice-button:disabled { opacity: .5; cursor: wait; }
+.practice-button:focus-visible, .practice-setup input:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }
+.practice-note { margin: .25rem 0 0; font-size: .85rem; }
+.practice-session { max-width: 36rem; }
+.practice-session-status { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+.practice-progress { margin: 0 0 .7rem; color: var(--muted); font-size: .9rem; }
+.practice-timer { margin: 0 0 .7rem; color: var(--muted); font-size: .9rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.practice-timer time { color: var(--fg); font-weight: 600; }
+.practice-board-wrap { width: min(100%, 36rem); margin-inline: auto; }
+.practice-board { width: 100%; }
+.practice-message { min-height: 1.6em; margin: .8rem 0; font-weight: 600; }
+.practice-actions { display: flex; flex-wrap: wrap; gap: .65rem; }
+.practice-button-secondary { background: transparent; color: var(--fg); }
+.practice-error { padding: .8rem; border: 1px solid #c33; border-radius: .35rem; color: #c33; }
+@media (min-width: 48rem) {
+  .practice-board-wrap { width: min(100%, 36rem, calc(100vh - 22rem)); }
+}
 
 html { scroll-behavior: smooth; }
 .site-home h2 { scroll-margin-top: 1.5rem; }
