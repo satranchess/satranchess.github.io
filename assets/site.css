@@ -223,6 +223,9 @@ a, .morebtn, .mv, .board-reset, .game-controls button, .theme-toggle { transitio
 .game-controls svg { width: 1.1rem; height: 1.1rem; fill: currentColor; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 .game-controls button:hover:not(:disabled), .game-controls button:focus-visible { background: var(--fg); color: var(--bg); outline: none; }
 .game-controls button:disabled { opacity: .35; cursor: default; }
+@media (max-width: 63.999rem) {
+  .site-board-wrap:has(.game-controls) { padding-bottom: 2.5rem; }
+}
 
 html { scroll-behavior: smooth; }
 .site-home h2 { scroll-margin-top: 1.5rem; }
