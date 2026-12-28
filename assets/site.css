@@ -229,17 +229,16 @@ a, .morebtn, .mv, .board-reset, .game-controls button, .theme-toggle { transitio
 .site-single:has(.practice-app) { max-width: 44rem; }
 .practice-app { width: 100%; max-width: 44rem; margin-inline: auto; }
 .practice-app [hidden] { display: none !important; }
-.practice-header { margin-bottom: 1.5rem; }
-.practice-kicker { margin: 0 0 .4rem; color: var(--muted); font-size: .8rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
-.practice-header h1 { margin: 0 0 .6rem; font-family: var(--display); font-size: clamp(2rem, 8vw, 3rem); line-height: 1; letter-spacing: -.04em; }
-.practice-header > p:last-child, .practice-note { color: var(--muted); }
-.practice-setup { display: grid; gap: .7rem; max-width: 24rem; }
+.practice-note { color: var(--muted); }
+.practice-setup { display: grid; gap: .85rem; max-width: 36rem; }
+.practice-setup-title { margin: 0; font-family: var(--display); font-size: clamp(1.5rem, 5vw, 2rem); line-height: 1.1; letter-spacing: -.03em; }
+.practice-setup-instruction { margin: 0; font-size: 1.05rem; line-height: 1.45; }
 .practice-setup label { font-weight: 600; }
 .practice-setup input { width: 100%; padding: .65rem .75rem; border: 1px solid var(--rule); border-radius: .35rem; background: var(--bg); color: var(--fg); font: inherit; }
 .practice-button { min-height: 2.7rem; padding: .55rem 1rem; border: 1px solid var(--fg); border-radius: .35rem; background: var(--fg); color: var(--bg); font: inherit; font-weight: 600; cursor: pointer; }
 .practice-button:disabled { opacity: .5; cursor: wait; }
 .practice-button:focus-visible, .practice-setup input:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }
-.practice-note { margin: .25rem 0 0; font-size: .85rem; }
+.practice-note { margin: 0; font-size: .95rem; line-height: 1.5; }
 .practice-session { max-width: 36rem; }
 .practice-session-status { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
 .practice-progress { margin: 0 0 .7rem; color: var(--muted); font-size: .9rem; }

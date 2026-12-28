@@ -18,6 +18,7 @@
   var error = document.getElementById('practice-error');
   var boardEl = document.getElementById('practice-board');
   var title = document.getElementById('practice-title');
+  var setupTitle = document.getElementById('practice-setup-title');
   var setTitle = query.get('title');
   var puzzles = [];
   var results = [];
@@ -51,6 +52,7 @@
     setTitle = setTitle.trim();
   }
   title.textContent = setTitle;
+  setupTitle.textContent = setTitle;
   document.title = setTitle + ' – ' + document.title.split(' – ').pop();
 
   function gameTexts(text) {
@@ -87,7 +89,7 @@
   }
 
   function updateProgress() {
-    progress.textContent = 'Soru ' + (puzzleIndex + 1) + ' / ' + puzzles.length;
+    progress.textContent = 'Soru ' + (puzzleIndex + 1);
   }
 
   function getSessionElapsedMs() {
