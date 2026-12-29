@@ -7,7 +7,8 @@
 
   var defaultSet = 'back-rank-2000-2200';
   var query = new URLSearchParams(window.location.search);
-  var setSlug = (query.get('set') || defaultSet).toLowerCase();
+  var setSlug = query.get('set') || defaultSet;
+  var studyMode = /^Etud/i.test(setSlug);
   var startButton = document.getElementById('practice-start');
   var nextButton = document.getElementById('practice-next');
   var endButton = document.getElementById('practice-end');
@@ -39,7 +40,7 @@
   var inputEnabled = false;
   var replyTimer = 0;
 
-  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(setSlug)) {
+  if (!/^[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*$/.test(setSlug)) {
     startButton.disabled = true;
     error.hidden = false;
     error.textContent = 'Set bağlantısı geçersiz. Set adında yalnızca İngilizce harfler, rakamlar ve tire kullanın.';
@@ -192,7 +193,7 @@
     var puzzle = puzzles[index];
     chess = new window.Chess();
     if (!chess.load(puzzle.fen)) throw new Error('Başlangıç konumu yüklenemedi: ' + puzzle.id);
-    expected = puzzle.solution;
+    expected = studyMode ? puzzle.trigger : puzzle.solution;
     board.orientation(expected.color === 'b' ? 'black' : 'white');
     board.position(puzzle.fen, false);
     message.textContent = 'Son hamle oynatılıyor…';
@@ -201,9 +202,11 @@
     thinkingStartedAt = null;
     updateProgress();
 
-    var trigger = chess.move({ from: puzzle.trigger.from, to: puzzle.trigger.to, promotion: 'q' });
-    if (!trigger) throw new Error('Sorunun son hamlesi oynatılamadı: ' + puzzle.id);
-    board.position(chess.fen(), true);
+    if (!studyMode) {
+      var trigger = chess.move({ from: puzzle.trigger.from, to: puzzle.trigger.to, promotion: 'q' });
+      if (!trigger) throw new Error('Sorunun son hamlesi oynatılamadı: ' + puzzle.id);
+      board.position(chess.fen(), true);
+    }
     replyTimer = window.setTimeout(function () {
       if (sessionEnded) return;
       inputEnabled = true;
