@@ -1,0 +1,280 @@
+[Event "Lichess Puzzle wcXtW"]
+[Site "https://lichess.org/HhBd32yd/black#48"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[FEN "2rB2k1/1p1R2pp/3Npp2/8/8/1P6/1q4PP/5RK1 b - - 1 24"]
+[SetUp "1"]
+[LichessPuzzleRating "2029"]
+[LichessPuzzleTags "advantage, attraction, endgame, fork, long, sacrifice"]
+
+24... Rc2 25. Rxg7+ Kxg7 26. Bxf6+ Qxf6 27. Ne8+ *
+
+[Event "Lichess Puzzle wdDtI"]
+[Site "https://lichess.org/qvHoG0Xz/black#72"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[FEN "2r3k1/6r1/p4RP1/3p4/3p4/8/P1P5/2K4R b - - 2 36"]
+[SetUp "1"]
+[LichessPuzzleRating "2037"]
+[LichessPuzzleTags "attraction, crushing, deflection, endgame, exposedKing, long, rookEndgame"]
+
+36... Rf8 37. Rh8+ Kxh8 38. Rxf8+ Rg8 39. Rxg8+ *
+
+[Event "Lichess Puzzle wdweZ"]
+[Site "https://lichess.org/aZenWCmf/black#40"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[FEN "1rb3r1/p2pkp2/1p2pp1p/1N4q1/1b2P3/6P1/PPQ1BP1P/R2R2K1 b - - 5 20"]
+[SetUp "1"]
+[LichessPuzzleRating "2032"]
+[LichessPuzzleTags "attraction, crushing, interference, long, middlegame, sacrifice"]
+
+20... Bb7 21. Rxd7+ Kxd7 22. Qc7+ Ke8 23. Qxb8+ *
+
+[Event "Lichess Puzzle wgd3K"]
+[Site "https://lichess.org/RE9CQ4sm/black#44"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[FEN "r4r1k/pp3Pbp/2pp1B2/2n5/4PP1Q/1B5K/PpPq3P/4R3 b - - 6 22"]
+[SetUp "1"]
+[LichessPuzzleRating "2028"]
+[LichessPuzzleTags "attraction, kingsideAttack, long, mate, mateIn3, middlegame"]
+
+22... Qxe1 23. Bxg7+ Kxg7 24. Qg5+ Kh8 25. Qf6# *
+
+[Event "Lichess Puzzle whKc1"]
+[Site "https://lichess.org/M4Io7Mym#45"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[FEN "2r2rk1/1p1Q2p1/3P1p1p/3R4/8/1p4P1/qBP4P/2K4R w - - 1 23"]
+[SetUp "1"]
+[LichessPuzzleRating "2032"]
+[LichessPuzzleTags "advancedPawn, advantage, attraction, long, middlegame, queensideAttack"]
+
+23. Rd2 bxc2 24. Rxc2 Rxc2+ 25. Kxc2 Qc4+ *
+
+[Event "Lichess Puzzle wiEKs"]
+[Site "https://lichess.org/kw2n7qss/black#40"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[FEN "2r2rk1/pb1Rq1bp/1p2p1p1/n7/Q3P3/2N2P2/PP2NBP1/1K5R b - - 0 20"]
+[SetUp "1"]
+[LichessPuzzleRating "2025"]
+[LichessPuzzleTags "attraction, crushing, deflection, kingsideAttack, middlegame, sacrifice, veryLong"]
+
+20... Qg5 21. Rxg7+ Kxg7 22. Qd7+ Rf7 23. Rxh7+ Kxh7 24. Qxf7+ *
+
+[Event "Lichess Puzzle wiITH"]
+[Site "https://lichess.org/7OcJ6xk8/black#30"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[FEN "3rk2r/ppq2ppp/2p2nb1/2n1p3/2N1P1P1/2N1Q2P/PPP2PB1/R4RK1 b k - 1 15"]
+[SetUp "1"]
+[LichessPuzzleRating "2032"]
+[LichessPuzzleTags "attraction, crushing, fork, middlegame, sacrifice, veryLong"]
+
+15... Rd4 16. Nxe5 Qxe5 17. f4 Qd6 18. e5 Nxg4 19. hxg4 *
+
+[Event "Lichess Puzzle wjTO0"]
+[Site "https://lichess.org/DjeZ0dzz#63"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[FEN "5r1k/pp4b1/2n4p/2P1P2n/4Qp2/6pq/P2N1P1P/B3R1RK w - - 0 32"]
+[SetUp "1"]
+[LichessPuzzleRating "2017"]
+[LichessPuzzleTags "advantage, attraction, fork, middlegame, pin, veryLong"]
+
+32. fxg3 Nxg3+ 33. Rxg3 fxg3 34. Qg2 Qxg2+ 35. Kxg2 Rf2+ 36. Kxg3 Rxd2 *
+
+[Event "Lichess Puzzle wjWTp"]
+[Site "https://lichess.org/yKhkQI7f/black#48"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[FEN "r7/p4kpp/1p1qp3/5p2/1nBP4/1Q2PN2/5PPP/6K1 b - - 1 24"]
+[SetUp "1"]
+[LichessPuzzleRating "2020"]
+[LichessPuzzleTags "attraction, crushing, endgame, fork, long, sacrifice"]
+
+24... Rc8 25. Bxe6+ Qxe6 26. Ng5+ Kf8 27. Nxe6+ *
+
+[Event "Lichess Puzzle wjtYR"]
+[Site "https://lichess.org/fjre1Bqy/black#26"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[FEN "r3knnr/1pq2pb1/p2p3p/2pP1bp1/2P1N3/1Q2B1P1/PP2NPBP/R3K2R b KQkq - 1 13"]
+[SetUp "1"]
+[LichessPuzzleRating "2011"]
+[LichessPuzzleTags "attraction, crushing, deflection, fork, long, middlegame, sacrifice"]
+
+13... Ng6 14. Qxb7 Qxb7 15. Nxd6+ Kf8 16. Nxb7 *
+
+[Event "Lichess Puzzle wkEw8"]
+[Site "https://lichess.org/BJmy6Fnd#45"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[FEN "4r1k1/2R3pb/p4p2/3p3p/Pq1P3N/4P3/5PPP/1rQ2RK1 w - - 1 23"]
+[SetUp "1"]
+[LichessPuzzleRating "2012"]
+[LichessPuzzleTags "attraction, kingsideAttack, long, mate, mateIn3, middlegame"]
+
+23. Qc5 Rxf1+ 24. Kxf1 Bd3+ 25. Kg1 Qe1# *
+
+[Event "Lichess Puzzle wkMNV"]
+[Site "https://lichess.org/Ji4X0oi5/black#58"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[FEN "r4bkr/1p4P1/p2p1P2/q2Pn3/3p4/6R1/PPP2Q1P/R4K2 b - - 0 29"]
+[SetUp "1"]
+[LichessPuzzleRating "2040"]
+[LichessPuzzleTags "advancedPawn, attraction, crushing, exposedKing, kingsideAttack, long, middlegame, promotion"]
+
+29... Rh7 30. f7+ Nxf7 31. Qxf7+ Kxf7 32. g8=Q+ *
+
+[Event "Lichess Puzzle wl8RN"]
+[Site "https://lichess.org/3FUCxRUs/black#20"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[FEN "rnbk1bnr/pp2q1pp/8/3pB2Q/8/1PN1P3/P2P1PPP/R3KB1R b KQ - 1 10"]
+[SetUp "1"]
+[LichessPuzzleRating "2007"]
+[LichessPuzzleTags "advantage, attraction, exposedKing, fork, long, opening, sacrifice"]
+
+10... Nd7 11. Bc7+ Kxc7 12. Nxd5+ Kd8 13. Nxe7 *
+
+[Event "Lichess Puzzle wmaJ5"]
+[Site "https://lichess.org/bHkzEHl9#45"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[FEN "1n3r1k/r5pp/pp3n1q/3Np1N1/6Q1/8/PP3PPP/2R2RK1 w - - 3 23"]
+[SetUp "1"]
+[LichessPuzzleRating "2000"]
+[LichessPuzzleTags "advantage, attraction, kingsideAttack, long, middlegame"]
+
+23. Rc8 Qxh2+ 24. Kxh2 Nxg4+ 25. Kg3 Rxc8 *
+
+[Event "Lichess Puzzle woH1P"]
+[Site "https://lichess.org/b2VSDgxH/black#56"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[FEN "4r3/pp1Rn1pk/2p1pr1p/4Np2/4qP2/2P3QP/P1P3P1/3R3K b - - 2 28"]
+[SetUp "1"]
+[LichessPuzzleRating "2031"]
+[LichessPuzzleTags "attraction, crushing, deflection, middlegame, sacrifice, veryLong"]
+
+28... Ng6 29. Rxg7+ Kxg7 30. Rd7+ Kg8 31. Nxg6 Qe1+ 32. Qxe1 *
+
+[Event "Lichess Puzzle woKwG"]
+[Site "https://lichess.org/SUCXt7pA/black#50"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[FEN "r4k2/pp1b2Np/4p3/5p2/5q2/2B2P2/5PKP/3R2R1 b - - 3 25"]
+[SetUp "1"]
+[LichessPuzzleRating "2001"]
+[LichessPuzzleTags "advantage, attraction, middlegame, sacrifice, short"]
+
+25... Ke7 26. Bf6+ Kxf6 27. Nh5+ *
+
+[Event "Lichess Puzzle wpG6f"]
+[Site "https://lichess.org/wFDNHXF4/black#58"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[FEN "r7/p4Rkp/5qp1/2p5/1p5Q/8/1Pn2PPP/3R2K1 b - - 0 29"]
+[SetUp "1"]
+[LichessPuzzleRating "2033"]
+[LichessPuzzleTags "attraction, crushing, deflection, endgame, long"]
+
+29... Kxf7 30. Rd7+ Ke6 31. Rd6+ Kxd6 32. Qxf6+ *
+
+[Event "Lichess Puzzle wpS9X"]
+[Site "https://lichess.org/E7whypxy#75"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[FEN "8/5p1k/3p2pp/2p5/3bQ2P/3R2Pq/1r3P2/3R2K1 w - - 6 38"]
+[SetUp "1"]
+[LichessPuzzleRating "2026"]
+[LichessPuzzleTags "attraction, capturingDefender, crushing, deflection, endgame, intermezzo, long, pin, sacrifice"]
+
+38. Rf3 Rxf2 39. Rxf2 Qxg3+ 40. Qg2 Bxf2+ *
+
+[Event "Lichess Puzzle wpcJi"]
+[Site "https://lichess.org/K0GbDH2W/black#34"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[FEN "r1b2rk1/1p1p1p1p/p1q1pBp1/8/P2R3Q/2n3P1/2P2P1P/2K1R3 b - - 3 17"]
+[SetUp "1"]
+[LichessPuzzleRating "2039"]
+[LichessPuzzleTags "attraction, kingsideAttack, long, mate, mateIn3, middlegame, sacrifice"]
+
+17... Nd5 18. Qxh7+ Kxh7 19. Rh4+ Kg8 20. Rh8# *
+
+[Event "Lichess Puzzle wrBrT"]
+[Site "https://lichess.org/jUdvUesW/black#54"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[FEN "3q1rk1/1b4pp/1p2Np2/1Nn2Q2/2r5/3p4/5PPP/3RR1K1 b - - 1 27"]
+[SetUp "1"]
+[LichessPuzzleRating "2021"]
+[LichessPuzzleTags "advantage, attraction, fork, long, middlegame, sacrifice"]
+
+27... Qd7 28. Qxh7+ Kxh7 29. Nxf8+ Kg8 30. Nxd7 *
+
