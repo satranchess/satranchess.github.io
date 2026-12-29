@@ -1,0 +1,1152 @@
+[Event "Il Puttino#03"]
+[Date "1634.??.??"]
+[White "Venturi, D"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Venturi, D"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/ey2MXg8U"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "7k/p5p1/7p/PP4q1/2r2P1Q/7P/6PK/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. fxg5! Rxh4 2. g4 hxg5 3. b6 { 1-0 White wins. } 1-0
+
+
+[Event "Il Puttino#05"]
+[Date "1634.??.??"]
+[White "Salvio, A"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Salvio, A"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/dO4WgEom"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/8/8/2k5/2p5/1p6/pKp5/7R w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Ka3! Kd4 2. Rh4+ Kc3 3. Rh3+ Kd2 4. Rh2+ Kc1 (4... Ke3 5. Rh3+ Kf2 6. Rh1 Kg2 7. Rc1 Kf2 8. Kb2 Ke2 9. Kc3!) 5. Rh1+ { 1/2-1/2 The game is a draw. } 1/2-1/2
+
+
+[Event "Il Puttino"]
+[Date "1634.??.??"]
+[White "Salvio, A"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Salvio, A"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/HSolCkuC"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/8/8/8/3pk3/4p3/4Kp2/3R4 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Rh1! d3+ 2. Kf1 Kf3 3. Rh3+ Kf4 4. Rh8 { 1/2-1/2 The game is a draw. } 1/2-1/2
+
+
+[Event "Essai sur le Jeu des échecs#085"]
+[Date "1737.??.??"]
+[White "Stamma, P"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Stamma, P"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/bwhLCwo9"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/1p6/8/2P1B3/8/8/p2K4/1k6 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Ba1! Kxa1 (1... b5 2. c6 b4 3. c7 b3 4. c8=Q b2 5. Qf5+ Kxa1 6. Qe5 Kb1 7. Qe1#) 2. Kc2 b5 3. c6 b4 4. c7 b3+ 5. Kxb3 Kb1 6. c8=Q a1=Q 7. Qc2# { 1-0 White wins. } 1-0
+
+
+[Event "Essai sur le Jeu des échecs#075 (c)"]
+[Date "1737.??.??"]
+[White "Stamma, P"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Stamma, P"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/lLMXt45F"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/8/P7/4p3/k1K5/1p6/2p5/1r3R2 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+{ (c): Hornecker=S Internet 5-9-2005. } 1. Rc1! Rxc1 (1... b2 2. a7 bxc1=Q 3. a8=Q#) 2. a7 Ka3 3. Kc3 Ka4 4. a8=Q+ { 1-0 White wins. } 1-0
+
+
+[Event "Essai sur le Jeu des échecs#088"]
+[Date "1737.??.??"]
+[White "Stamma, P"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Stamma, P"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/euiDnvoR"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "4k3/8/5KP1/5p2/5P2/8/6p1/R6r w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Rg1! Rxg1 2. g7 Rf1 3. g8=Q+ { 1-0 White wins. } 1-0
+
+
+[Event "Essai sur le Jeu des échecs#075 (v)"]
+[Date "1737.??.??"]
+[White "Stamma, P"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Stamma, P"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/57TltMRE"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/8/P7/8/k1K5/1p6/2p5/1r3R2 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+{ (v): Stamma=P The Noble Game of Chess#075 1745. } 1. Rc1! Rxc1 (1... b2 2. a7 Ka5 3. a8=Q+ Kb6 4. Qb8+ Kc6 5. Rxc2) (1... Ka3 2. Kc3 Rxc1 3. a7 Ka4 (3... Ka2 4. a8=Q+ Kb1 5. Qa3) 4. a8=Q+ Kb5 5. Qb7+) 2. a7 Ka3 3. Kc3! Ka4 4. a8=Q+ Kb5 { <eg> } 5. Kxb3 Rb1+ 6. Kxc2 { 1-0 White wins. } 1-0
+
+
+[Event "Essai sur le Jeu des échecs#074"]
+[Date "1737.??.??"]
+[White "Stamma, P"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Stamma, P"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/nq0kjbI4"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/1P6/8/8/4k1np/8/1B1K2p1/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Bd4! Kxd4 (1... h3 2. b8=Q h2 3. Qa8+ Kxd4 4. Qxg2) 2. b8=Q g1=Q 3. Qa7+ (3. Qb6+ { <or> }) 3... Ke4 4. Qxg1 { 1-0 White wins. } 1-0
+
+
+[Event "Essai sur le Jeu des échecs#067"]
+[Date "1737.??.??"]
+[White "Stamma, P"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Stamma, P"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/hXFZxwpg"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "5R2/8/8/8/2p4R/3k2q1/3p4/3K4 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Rd8+! Kc3 (1... Ke3 2. Rh3 Qxh3 3. Rd3+ cxd3 (3... Kxd3)) 2. Rh3 Qxh3 3. Rd3+! Qxd3 { 1/2-1/2 The game is a draw. } (3... cxd3) (3... Kxd3) 1/2-1/2
+
+
+[Event "Essai sur le Jeu des échecs#090 (c)"]
+[Date "1737.??.??"]
+[White "Stamma, P"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Stamma, P"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/mhbqj1DL"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "N2k4/8/2PKb3/8/6P1/2p5/1p6/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+{ (c): Stamma=P The Noble Game of Chess#090 1745. } 1. c7+! Kc8 2. Nb6+ Kb7 3. Kxe6 b1=Q (3... Kxc7 4. Nd5+) 4. c8=Q+ Ka7 5. Qa8+ Kxb6 6. Qb8+ Ka6 7. Qxb1 { 1-0 White wins. } 1-0
+
+
+[Event "Essai sur le Jeu des échecs#059"]
+[Date "1737.??.??"]
+[White "Stamma, P"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Stamma, P"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/f3FABytd"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "5k2/7K/5NP1/4n1P1/2p5/3b4/8/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Nd7+! Nxd7 (1... Ke7 2. Nxe5) 2. Kh8 Bxg6 { 1/2-1/2 The game is a draw. } (2... Ke7 3. g7 Ne5 4. g8=Q Nf7+ 5. Kg7) (2... Nf6 3. g7+ Kf7 4. gxf6) 1/2-1/2
+
+
+[Event "Essai sur le Jeu des échecs#045 (v)"]
+[Date "1737.??.??"]
+[White "Stamma, P"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Stamma, P"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/11UbqRD4"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/6P1/1K3R2/1N6/7P/1p6/p7/k5r1 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+{ (v): Stamma=P The Noble Game of Chess#045 1777. } 1. Rf1+! Rxf1 2. g8=Q b2 3. Qg7 Rg1 (3... Rh1 4. Nd4 Rxh4 5. Nb3+ Kb1 6. Qg6+) (3... Kb1 4. Na3+ Ka1 5. Nc4 Rf2 6. Kb5 Rg2 7. Qd4 Rc2 8. Kb4 Kb1 9. Na3+ Kc1 10. Qg1+) 4. Qe5 Re1 5. Qxe1+ b1=Q 6. Qc3+ Qb2 7. Kc5 Kb1 8. Na3+ Ka1 9. Qe1+ { 1-0 White wins. } 1-0
+
+
+[Event "Questo Libro"]
+[Date "1512.??.??"]
+[White "Damiano, P"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Damiano, P"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/VXuCyrjI"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/8/8/P7/1K1k2p1/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. a6! g3 2. a7 g2 3. a8=Q g1=Q 4. Qa7+ { 1-0 White wins. } 1-0
+
+
+[Event "Questo Libro#12 (cr) (v)"]
+[Date "1512.??.??"]
+[White "Damiano, P"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Damiano, P"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/rHQKShIe"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "rk6/2p5/8/8/8/1q6/P5Q1/K7 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Qxa8+! Kxa8 2. axb3 { 1/2-1/2 The game is a draw. } 1/2-1/2
+
+
+[Event "L'Elegantia, sottilità, Professione de'"]
+[Date "1590.??.??"]
+[White "Polerio, G"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Polerio, G"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/NCLFXGvI"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/P7/1Pb5/1p6/8/6K1/k7/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Kf4! b4 2. Ke5 b3 3. Kd6 Bh1 4. Kc7 b2 5. b7 Bxb7 6. Kxb7 b1=Q+ 7. Kc8 { 1/2-1/2 The game is a draw. } (7. Ka8? Kb3 8. Kb8 Kc4+ 9. Kc8 Qh1 10. Kb8 Kb5 11. a8=Q Qh8+ 12. Kb7 (12. Ka7 Qd4+ 13. Kb8 Qd8+ 14. Kb7 Qd7+ 15. Kb8 Kb6) 12... Qg7+ 13. Kc8 Qf8+ 14. Kb7 Qe7+ 15. Kc8 Qe8+ 16. Kb7 Qd7+ 17. Kb8 Kb6) (7. Kc7 { <or> }) 1/2-1/2
+
+
+[Event "L'Elegantia, sottilità, Professione de'"]
+[Date "1590.??.??"]
+[White "Polerio, G"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Polerio, G"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/PCIEknYu"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/8/6p1/7p/7P/8/pk1K4/2R5 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Ra1! Kxa1 2. Kc2 g5 3. hxg5 h4 4. g6 h3 5. g7 h2 6. g8=Q h1=Q 7. Qg7# { 1-0 White wins. } 1-0
+
+
+[Event "Trattato dell'inventione#09"]
+[Date "1604.??.??"]
+[White "Salvio, A"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Salvio, A"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/F98z4LWh"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "4r3/6R1/8/8/6p1/7k/6p1/6K1 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Rh7+! Kg3 2. Re7! Rf8 (2... Rxe7) 3. Rf7 Ra8 4. Ra7 Rf8 5. Rf7 Rxf7 { 1/2-1/2 The game is a draw. } 1/2-1/2
+
+
+[Event "Trattato dell'inventione#10 (cr)"]
+[Date "1604.??.??"]
+[White "Salvio, A"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Salvio, A"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/z6SZ5Bkm"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "4N3/8/6p1/8/8/7p/5K1k/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Nf6! Kh1 (1... g5 2. Ng4+ Kh1 3. Kf1 h2 4. Nf2#) 2. Ng4 h2 (2... g5 3. Kf1 h2 4. Nf2#) 3. Kf1 g5 4. Nf2# { 1-0 White wins. } 1-0
+
+
+[Event "Il Gioco de gli Scacchi"]
+[Date "1617.??.??"]
+[White "Carrera, P"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Carrera, P"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/JGPY1DDs"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/kpK5/8/P1P5/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Kc8! Ka8 (1... Ka6 2. Kb8) 2. a6 bxa6 { <eg> } 3. c6 { 1-0 White wins. } 1-0
+
+
+[Event "Il Puttino"]
+[Date "1634.??.??"]
+[White "Salvio, A"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Salvio, A"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/DMxdYerl"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "4N3/8/6p1/8/8/7p/4K3/7k w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Kf1! (1. Kf2? g5! 2. Nf6 g4! 3. Ne4 g3+ 4. Nxg3+ Kh2 5. Nf1+ Kh1) 1... g5 2. Nf6! Kh2 3. Kf2! (3. Ne4? g4 4. Kf2 g3+ 5. Nxg3) 3... g4 4. Nxg4+ Kh1 5. Kf1 h2 6. Nf2# { 1-0 White wins. } 1-0
+
+
+[Event "Essai sur le Jeu des échecs#045 (v)"]
+[Date "1737.??.??"]
+[White "Stamma, P"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Stamma, P"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/Jr8D3C9u"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/6P1/1K3R2/1N6/7P/1p6/p7/k5r1 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+{ (v): Stamma=P The Noble Game of Chess#045 1777. } 1. Rf1+! Rxf1 2. g8=Q b2 3. Qg7 Rg1 (3... Rh1 4. Nd4 Rxh4 5. Nb3+ Kb1 6. Qg6+) (3... Kb1 4. Na3+ Ka1 5. Nc4 Rf2 6. Kb5 Rg2 7. Qd4 Rc2 8. Kb4 Kb1 9. Na3+ Kc1 10. Qg1+) 4. Qe5 Re1 5. Qxe1+ b1=Q 6. Qc3+ Qb2 7. Kc5 Kb1 8. Na3+ Ka1 9. Qe1+ { 1-0 White wins. } 1-0
+
+
+[Event "Essai sur le Jeu des échecs#053 (v)"]
+[Date "1737.??.??"]
+[White "Stamma, P"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Stamma, P"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/0Rcs4Enx"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/1r6/7p/6p1/5RP1/8/p1K5/k7 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+{ (v): Lewis=W. } 1. Rf1+! Rb1 2. Rc1! Rxc1+ 3. Kxc1 h5 4. gxh5 g4 5. h6 g3 6. h7 g2 7. h8=Q# { 1-0 White wins. } 1-0
+
+
+[Event "Essai sur le Jeu des echecs #045 (v)"]
+[Date "1737.??.??"]
+[White "Stamma, P"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Stamma, P"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/zscyHClL"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/6P1/1K3R2/1N6/7P/1p6/p7/k5r1 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+{ (v): Stamma=P The Noble Game of Chess #045 1777. } 1. Rf1+ Rxf1 2. g8=Q b2 3. Qg7 Rg1 (3... Rh1 4. Nd4 Rxh4 5. Nb3+ Kb1 6. Qg6+) (3... Kb1 4. Na3+ Ka1 5. Nc4 Rf2 6. Kb5 Rg2 7. Qd4 Rc2 8. Kb4 Kb1 9. Na3+ Kc1 10. Qg1+) 4. Qe5 Re1 5. Qxe1+ b1=Q 6. Qc3+ Qb2 7. Kc5 Kb1 8. Na3+ Ka1 9. Qe1+ { 1-0 White wins. } 1-0
+
+
+[Event "Essai sur le Jeu des echecs #053 (v)"]
+[Date "1737.??.??"]
+[White "Stamma, P"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Stamma, P"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/oaG29Rj9"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/1r6/7p/6p1/5RP1/8/p1K5/k7 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+{ (v): Lewis=W. } 1. Rf1+ Rb1 2. Rc1 Rxc1+ 3. Kxc1 h5 4. gxh5 g4 5. h6 g3 6. h7 g2 7. h8=Q# { 1-0 White wins. } 1-0
+
+
+[Event "Essai sur le Jeu des echecs #090 (c)"]
+[Date "1737.??.??"]
+[White "Stamma, P"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Stamma, P"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/Q3nsC3K5"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "N2k4/8/2PKb3/8/4P3/2p5/1p6/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+{ (c): Keith=D Estudios Artisticos de Ajedrez - XV-18 2015. } 1. c7+ Kc8 2. Nb6+ Kb7 3. Kxe6 b1=Q (3... Kxc7 4. Nd5+ Kd8 5. Nxc3) 4. c8=Q+ Ka7 5. Qa8+ Kxb6 6. Qb8+ Ka6 7. Qxb1 { 1-0 White wins. } 1-0
+
+
+[Event "Essai sur le Jeu des echecs #067 (v)"]
+[Date "1737.??.??"]
+[White "Stamma, P"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Stamma, P"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/lM3itGYE"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "4R3/8/8/8/2p4R/3k2q1/3p4/3K4 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+{ (v): Stamma=P The Noble Game of Chess #067 1745. } 1. Rd8+ Kc3 2. Rh3 Qxh3 3. Rd3+ Kxd3 { 1/2-1/2 The game is a draw. } (3... cxd3) (3... Qxd3) 1/2-1/2
+
+
+[Event "Essai sur le Jeu des echecs #080 (v)"]
+[Date "1737.??.??"]
+[White "Stamma, P"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Stamma, P"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/4e6MnMUe"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/8/8/2k5/P1P4p/4K3/8/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+{ (v): Stamma=P The Noble Game of Chess #080 1745. } 1. a5 h3 2. Kf3 Kc6 3. Kg3 Kb7 4. c5 Ka6 5. c6 Ka7 6. Kxh3 Kb8 7. a6 { 1-0 White wins. } 1-0
+
+
+[Event "Essai sur le Jeu des echecs #053"]
+[Date "1737.??.??"]
+[White "Stamma, P"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Stamma, P"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/c0nP35pc"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/8/1r5p/6p1/4R1P1/8/p1K5/k7 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Re1+ Rb1 2. Rc1 Rxc1+ 3. Kxc1 h5 4. gxh5 g4 5. h6 g3 6. h7 g2 7. h8=Q# { 1-0 White wins. } 1-0
+
+
+[Event "Sopra il Giuoco degli Scacchi"]
+[Date "1750.??.??"]
+[White "Del Rio, E"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Del Rio, E"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/VURExTK9"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/8/3p4/4p2B/4P3/8/4K1kp/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Bf3+ Kg1 2. Bh1 Kxh1 3. Kf1 d5 4. exd5 e4 5. d6 e3 6. d7 e2+ 7. Kxe2 Kg1 (7... Kg2 8. d8=Q h1=Q 9. Qg5+ Kh3 10. Qh5+ Kg2 11. Qg4+ Kh2 12. Kf2) 8. d8=Q h1=Q 9. Qd4+ Kh2 10. Qh4+ Kg2 11. Qg4+ Kh2 12. Kf2 { 1-0 White wins. } 1-0
+
+
+[Event "Sopra il Giuoco degli Scacchi"]
+[Date "1750.??.??"]
+[White "Del Rio, E"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Del Rio, E"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/iWXzumJf"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/8/4n3/8/8/p7/2K5/k7 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Kb3 a2 2. Kc2 { 1/2-1/2 The game is a draw. } 1/2-1/2
+
+
+[Event "Sopra il Giuoco degli Scacchi #33 (v)"]
+[Date "1750.??.??"]
+[White "Del Rio, E"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Del Rio, E"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/wi4aQCAU"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "k7/1pp1Q3/8/5q2/2P5/1p4p1/r5P1/3R3K w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Rd8+ Ka7 2. Qc5+ Qxc5 3. Ra8+ Kb6 4. Ra6+ Kxa6 { 1/2-1/2 The game is a draw. } (4... bxa6) (4... Rxa6) 1/2-1/2
+
+
+[Event "Osservazioni Teorico-Pratiche"]
+[Date "1763.??.??"]
+[White "Lolli, G"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Lolli, G"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/lYlprr4U"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "1k6/7p/Kp6/6p1/1P6/6P1/8/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. g4 Kc7 2. b5 h5 3. gxh5 g4 4. h6 g3 5. h7 g2 6. h8=Q g1=Q 7. Qe5+ { 1-0 White wins. } 1-0
+
+
+[Event "Osservazioni Teorico-Pratiche (v)"]
+[Date "1763.??.??"]
+[White "Lolli, G"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Lolli, G"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/BSEqCKab"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/8/2kP2K1/4r3/8/3p4/8/4R3 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Rxe5! d2 2. Rd5 Kxd5 3. d7 d1=Q 4. d8=Q+ { 1-0 White wins. } 1-0
+
+
+[Event "Il Giuoco degli Scacchi#175 (cr)"]
+[Date "1763.??.??"]
+[White "Cozio, C"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Cozio, C"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/PBX8v4IV"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/5P2/4n3/4P2p/p5pP/1k2B1P1/1p6/1K6 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Bd4! a3 2. Bxb2 axb2 3. f8=Q Nxf8 4. e6 Ng6 (4... Nxe6) 5. e7 Nxe7 { 1/2-1/2 The game is a draw. } 1/2-1/2
+
+
+[Event "Osservazioni Teorico-Pratiche"]
+[Date "1763.??.??"]
+[White "Lolli, G"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Lolli, G"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/VQtglHpZ"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/8/kP6/2R1K3/8/8/1p6/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Rb5! Kxb5 2. b7 b1=Q 3. b8=Q+ { 1-0 White wins. } 1-0
+
+
+[Event "Il Giuoco degli Scacchi#158"]
+[Date "1766.??.??"]
+[White "Cozio, C"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Cozio, C"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/8mHeVDZB"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/8/8/8/p1k5/P1q5/K7/1R6 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Rc1! Qxc1 { 1/2-1/2 The game is a draw. } (1... Kd3 2. Rxc3+ Kxc3) 1/2-1/2
+
+
+[Event "Il Giuoco degli Scacchi#142 (cr)"]
+[Date "1766.??.??"]
+[White "Cozio, C"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Cozio, C"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/JQxXuNO1"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "5R2/8/7r/8/6k1/6p1/7p/7K w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Rg8+! Kh3 2. Rxg3+ Kxg3 { 1/2-1/2 The game is a draw. } 1/2-1/2
+
+
+[Event "Il Giuoco degli Scacchi#117"]
+[Date "1766.??.??"]
+[White "Cozio, C"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Cozio, C"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/NANA3FfL"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/8/8/8/7k/4Nbp1/3n4/6K1 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Nf5+! Kh3 2. Nxg3 Kxg3 { 1/2-1/2 The game is a draw. } 1/2-1/2
+
+
+[Event "Il Giuoco degli Scacchi#034 (c)"]
+[Date "1766.??.??"]
+[White "Cozio, C"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Cozio, C"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/KV9C5q95"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "6r1/P7/KPk5/8/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. b7! Rg1 2. b8=N+ Kc7 3. a8=Q Ra1+ 4. Kb5 Rxa8 5. Na6+ { 1/2-1/2 The game is a draw. } 1/2-1/2
+
+
+[Event "Il Giuoco degli Scacchi#133"]
+[Date "1766.??.??"]
+[White "Cozio, C"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Cozio, C"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/ACmkxxIp"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/8/8/7k/8/5q2/6R1/6K1 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Rh2+! Kg4 2. Rg2+ Kh3 (2... Kf4 3. Rf2) 3. Rh2+ Kg3 4. Rh3+ Kxh3 { 1/2-1/2 The game is a draw. } 1/2-1/2
+
+
+[Event "Il Giuoco degli Scacchi#162"]
+[Date "1766.??.??"]
+[White "Cozio, C"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Cozio, C"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/y3hdsRIQ"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "6R1/kp3qP1/p1p4K/2P1b2P/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Ra8+! Kxa8 2. g8=Q+ Qxg8 { 1/2-1/2 The game is a draw. } 1/2-1/2
+
+
+[Event "Il Giuoco degli Scacchi#164"]
+[Date "1766.??.??"]
+[White "Cozio, C"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Cozio, C"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/bxCmsh0e"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/7p/8/8/7P/2pk4/3pR3/3K4 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Rxd2+! cxd2 2. h5 Ke3 3. h6 Kd3 { 1/2-1/2 The game is a draw. } 1/2-1/2
+
+
+[Event "Il Giuoco degli Scacchi#068"]
+[Date "1766.??.??"]
+[White "Cozio, C"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Cozio, C"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/JOPhOaNq"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/6pk/2Q4p/5p1K/7P/6q1/7r/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Qxh6+! Kg8 (1... gxh6) 2. Qxg7+ Qxg7 { 1/2-1/2 The game is a draw. } (2... Kxg7) 1/2-1/2
+
+
+[Event "Il Giuoco degli Scacchi#068"]
+[Date "1766.??.??"]
+[White "Cozio, C"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Cozio, C"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/CyEOEY0D"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/6pk/2Q4p/5p1K/7P/6q1/7r/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Qxh6+! Kg8 (1... gxh6) 2. Qxg7+ Qxg7 { 1/2-1/2 The game is a draw. } (2... Kxg7) 1/2-1/2
+
+
+[Event "Il Giuoco degli Scacchi#103"]
+[Date "1766.??.??"]
+[White "Cozio, C"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Cozio, C"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/3HzViWC5"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "1k3B2/8/P7/8/4n3/6p1/6Pp/7K w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Bd6+! Nxd6 2. a7+ Kb7 3. a8=Q+ Kxa8 { 1/2-1/2 The game is a draw. } 1/2-1/2
+
+
+[Event "Il Giuoco degli Scacchi#031"]
+[Date "1766.??.??"]
+[White "Cozio, C"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Cozio, C"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/6FuTExre"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "k2r4/1p1P4/1P6/2PK4/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Kd6! Kb8 (1... Rh8 2. Kc7 Rh7 3. Kc8 Rh8+ 4. d8=Q Rg8! 5. Kc7+ Rxd8 6. Kxd8 Kb8 7. Kd7 Ka8 8. c6 bxc6 9. Kc7 c5 10. b7+) 2. Ke7 Rh8 3. d8=Q+ Rxd8 4. Kxd8 Ka8 5. c6 bxc6 6. Kc7 c5 7. b7+ { 1-0 White wins. } 1-0
+
+
+[Event "source unknown (cr)"]
+[Date "1766.??.??"]
+[White "Cozio, C"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Cozio, C"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/EdULA1wm"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/8/8/8/6Np/4K3/8/7k w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Kf2! h3 2. Kf1 h2 3. Nf2# { 1-0 White wins. } 1-0
+
+
+[Event "Il Giuoco degli Scacchi#088"]
+[Date "1766.??.??"]
+[White "Cozio, C"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Cozio, C"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/BA9lmEpA"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "2k4B/2P5/3K4/8/7p/6p1/8/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Be5! g2 2. Bh2 h3 3. Bg1 h2 4. Bxh2 { 1-0 White wins. } 1-0
+
+
+[Event "Il Giuoco degli Scacchi (pl)"]
+[Date "1766.??.??"]
+[White "Cozio, C"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Cozio, C"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/5d8vGtGv"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "2R5/8/8/8/2p4R/3k2q1/3p4/3K4 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+{ = Stamma=P d1d3 1737. } 1. Rd8+! Kc3 (1... Ke3 2. Rh3 Qxh3 3. Rd3+) 2. Rh3 Qxh3 3. Rd3+ Kxd3 { 1/2-1/2 The game is a draw. } (3... Kb2 4. Rxh3 c3 5. Rh1) (3... Qxd3) (3... cxd3) 1/2-1/2
+
+
+[Event "Il Giuoco Incomparabile (1769)"]
+[Date "1769.??.??"]
+[White "Ponziani, D"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Ponziani, D"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/nvmNPeOm"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "7k/8/5P2/7P/ppp5/8/8/K7 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. h6! Kg8 2. Kb1! b3 (2... a3 3. Ka2) (2... c3 3. Kc2) 3. Kb2 { 1-0 White wins. } 1-0
+
+
+[Event "Il Giuoco Incomparabile (1769)"]
+[Date "1769.??.??"]
+[White "Ponziani, D"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Ponziani, D"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/ioQXZN0u"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "k7/8/1p6/pK6/P4B2/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Ka6! b5 2. axb5 a4 3. b6 a3 4. b7# { 1-0 White wins. } 1-0
+
+
+[Event "Il Giuoco Incomparabile (1769)#44 (cr)"]
+[Date "1769.??.??"]
+[White "Ponziani, D"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Ponziani, D"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/8Z6GzuZp"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/8/7P/8/5Kpk/4N3/5p2/6r1 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Nf1! Rxf1 2. h7 { 1-0 White wins. } 1-0
+
+
+[Event "Il Giuoco Incomparabile (1769)#50 (cr)"]
+[Date "1769.??.??"]
+[White "Ponziani, D"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Ponziani, D"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/sdUWjohm"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/8/6R1/8/6n1/7k/r5p1/6K1 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+{ (c): Korschelt=O Der gereinigte Alexander-29 1913. } 1. Rh6+! Kg3 2. Rh3+ Kf4 3. Rf3+ Kg5 4. Rf5+ Kh6 5. Rh5+ Kg6 6. Rg5+ Kxg5 { 1/2-1/2 The game is a draw. } 1/2-1/2
+
+
+[Event "Il Giuoco Incomparabile (1769)"]
+[Date "1769.??.??"]
+[White "Ponziani, D"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Ponziani, D"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/Qb8W5Ae1"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "k7/8/1p6/pK6/P4B2/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Ka6! b5 2. axb5 a4 3. b6 a3 4. b7# { 1-0 White wins. } 1-0
+
+
+[Event "Il Giuoco Incomparabile (1769)#44 (cr)"]
+[Date "1769.??.??"]
+[White "Ponziani, D"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Ponziani, D"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/O8DQRPNH"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/8/7P/8/5Kpk/4N3/5p2/6r1 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Nf1! Rxf1 2. h7 { 1-0 White wins. } 1-0
+
+
+[Event "Il Giuoco Incomparabile (1769)#50 (cr)"]
+[Date "1769.??.??"]
+[White "Ponziani, D"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Ponziani, D"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/UjHoPJjd"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/8/6R1/8/6n1/7k/r5p1/6K1 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+{ (c): Korschelt=O Der gereinigte Alexander-29 1913. } 1. Rh6+! Kg3 2. Rh3+ Kf4 3. Rf3+ Kg5 4. Rf5+ Kh6 5. Rh5+ Kg6 6. Rg5+ Kxg5 { 1/2-1/2 The game is a draw. } 1/2-1/2
+
+
+[Event "Il Giuoco Incomparabile (1769)#26 (v)"]
+[Date "1769.??.??"]
+[White "Ponziani, D"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Ponziani, D"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/VPyJeF5G"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "1K1k4/8/P7/7p/8/6P1/2P5/7b w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. a7! Ba8 2. Kxa8 Kc8 (2... Kc7 3. c4!) 3. c3! Kc7 4. c4 Kc8 5. c5 Kc7 6. c6 Kc8 7. g4 hxg4 (7... h4 8. g5 h3 9. g6 h2 10. g7 h1=Q 11. g8=Q+ Kc7 12. Qb8+ Kxc6 13. Qb7+) 8. c7 g3 { 1/2-1/2 The game is a draw. } 1/2-1/2
+
+
+[Event "Il Giuoco Incomparabile (1769)#14 (cr)"]
+[Date "1769.??.??"]
+[White "Ponziani, D"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Ponziani, D"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/H354X5eN"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/6p1/5p1p/5K1k/p7/5P2/1P4PP/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. g3! g6+ 2. Kxf6 g5 3. Kf5 g4 4. fxg4# { 1-0 White wins. } 1-0
+
+
+[Event "Il Giuoco Incomparabile (1769)#20 (cr)"]
+[Date "1769.??.??"]
+[White "Ponziani, D"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Ponziani, D"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/3Uknn92f"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "7k/3p2pp/4q3/8/4Q3/5Kp1/P6b/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Qxe6! dxe6 2. Kg2 h5 (2... e5 3. a4 e4 4. a5 e3 5. a6 e2 6. a7 e1=Q 7. a8=Q+ Qe8 8. Qxe8#) 3. a4 h4 4. a5 h3+ 5. Kh1 { 1-0 White wins. } 1-0
+
+
+[Event "Il Giuoco Incomparabile (1769)#44 (cr)"]
+[Date "1769.??.??"]
+[White "Ponziani, D"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Ponziani, D"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/Jjur8khi"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/8/7P/8/5K1k/4N1p1/5p2/6r1 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Nf1! Rxf1 2. h7 { 1-0 White wins. } 1-0
+
+
+[Event "Traité Théorique du Jeu des Échecs (ea)"]
+[Date "1775.??.??"]
+[White "Bernard, H"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Bernard, H"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/SE1cczWT"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/8/8/kPPp3p/P2Pp1p1/6K1/8/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+{ Bernard=H Carlier Leger Verdoni. } 1. b6! Ka6 2. a5 e3 3. c6 h4+ 4. Kf4 e2 5. c7 Kb7 6. a6+ Kc8 7. a7 Kb7 8. c8=Q+ Kxc8 9. a8=Q+ { 1-0 White wins. } 1-0
+
+
+[Event "Analyse du jeu des Échecs"]
+[Date "1777.??.??"]
+[White "Philidor, F"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Philidor, F"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/pOtAR9RD"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/8/4p3/2p2k2/2P1p1p1/6P1/5K2/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Ke2! Kf6 2. Kd2 (2. Kf2 { or }) 2... e5 3. Ke3 Kf5 4. Ke2 e3 5. Kxe3 e4 6. Ke2! Ke6 7. Kd2 Ke5 8. Ke3 { 1/2-1/2 The game is a draw. } 1/2-1/2
+
+
+[Event "Analyse du jeu des Échecs"]
+[Date "1777.??.??"]
+[White "Philidor, F"]
+[Result "1/2-1/2"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Philidor, F"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/0DgMkxC3"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/8/8/8/8/pk6/N6K/8 w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Nc1+! Kb2 2. Nd3+ Kc2 3. Nb4+! (3. Ne1+? Kd1) 3... Kb3 4. Nd3! Kc3 (4... a2 5. Nc1+ Kb2 6. Nxa2) 5. Nc1 Kc2 6. Na2 Kb2 7. Nb4 { 1/2-1/2 The game is a draw. } 1/2-1/2
+
+
+[Event "Essais-analytiques sur les échecs-340"]
+[Date "1780.??.??"]
+[White "Chapais"]
+[Result "1-0"]
+[Variant "Standard"]
+[ECO "?"]
+[Opening "?"]
+[StudyName "ncd's Study"]
+[ChapterName "Chapais"]
+[ChapterURL "https://lichess.org/study/OUJtIoAE/ZZaXwWid"]
+[Annotator "https://lichess.org/@/ncd"]
+[FEN "8/7p/7p/8/5K2/5N2/8/7k w - - 0 1"]
+[SetUp "1"]
+[Orientation "white"]
+
+1. Kg3! h5 2. Kf2 h4 3. Kf1 h3 4. Kf2 h6 5. Kf1 h5 6. Kf2 h4 7. Nd2 Kh2 8. Nf1+ Kh1 9. Ne3 Kh2 10. Ng4+ Kh1 11. Kf1 h2 12. Nf2# { 1-0 White wins. } 1-0
+
+
