@@ -8,7 +8,9 @@
   var defaultSet = 'back-rank-2000-2200';
   var query = new URLSearchParams(window.location.search);
   var setSlug = query.get('set') || defaultSet;
-  var studyMode = /^Etud/i.test(setSlug);
+  var studyMode = /(^|-)Etud/i.test(setSlug);
+  var commentaryMode = /(^|-)Yorumlu(?:-|$)/i.test(setSlug);
+  var userStartsMove = studyMode || commentaryMode;
   var startButton = document.getElementById('practice-start');
   var nextButton = document.getElementById('practice-next');
   var endButton = document.getElementById('practice-end');
@@ -18,6 +20,9 @@
   var message = document.getElementById('practice-message');
   var error = document.getElementById('practice-error');
   var boardEl = document.getElementById('practice-board');
+  var commentary = document.getElementById('practice-commentary');
+  var commentaryContinue = document.getElementById('practice-commentary-continue');
+  var commentaryContinueCallback = null;
   var title = document.getElementById('practice-title');
   var setupTitle = document.getElementById('practice-setup-title');
   var setTitle = query.get('title');
@@ -70,17 +75,19 @@
       puzzles = games.map(function (game, index) {
         var headers = window.ChessPublica.parseHeaders(game);
         var tree = window.ChessPublica.buildMoveTree(game);
-        if (!headers.FEN || !tree || !tree.next) throw new Error((headers.Event || ('Soru ' + (index + 1))) + ': FEN veya çözüm hamleleri eksik.');
+        if (!tree || !tree.next) throw new Error((headers.Event || ('Soru ' + (index + 1))) + ': Çözüm hamleleri eksik.');
         var position = new window.Chess();
-        if (!position.load(headers.FEN)) throw new Error((headers.Event || ('Soru ' + (index + 1))) + ': FEN okunamadı.');
+        var startingFen = headers.FEN || position.fen();
+        if (!position.load(startingFen)) throw new Error((headers.Event || ('Soru ' + (index + 1))) + ': FEN okunamadı.');
         if (!position.move({ from: tree.from, to: tree.to, promotion: 'q' })) {
-          throw new Error((headers.Event || ('Soru ' + (index + 1))) + ': FEN’den sonraki hamle oynatılamadı.');
+          throw new Error((headers.Event || ('Soru ' + (index + 1))) + ': Başlangıç konumundan sonraki hamle oynatılamadı.');
         }
         return {
           id: (headers.Event || 'Soru ' + (index + 1)).replace(/^Lichess Puzzle\s+/i, ''),
           rating: headers.LichessPuzzleRating || '',
           themes: (headers.LichessPuzzleTags || '').split(',').map(function (tag) { return tag.trim(); }).filter(Boolean),
-          fen: headers.FEN,
+          fen: startingFen,
+          result: headers.Result || '',
           trigger: tree,
           solution: tree.next
         };
@@ -187,32 +194,75 @@
     }
   }
 
+  function showComment(node, onContinue) {
+    if (!commentaryMode || !commentary || !node) {
+      if (onContinue) onContinue();
+      return;
+    }
+    var comments = [].concat(node.preComments || []);
+    (node.parts || []).forEach(function (part) {
+      if (part && part.type === 'text' && part.value) comments.push(part.value);
+    });
+    comments = comments.filter(Boolean);
+    if (!comments.length) {
+      commentary.hidden = true;
+      if (commentaryContinue) commentaryContinue.hidden = true;
+      commentaryContinueCallback = null;
+      if (onContinue) onContinue();
+      return;
+    }
+    commentary.textContent = comments.join(' ');
+    commentary.hidden = false;
+    commentaryContinueCallback = onContinue || null;
+    if (commentaryContinue) {
+      commentaryContinue.hidden = false;
+      commentaryContinue.focus();
+    }
+  }
+
+  if (commentaryContinue) {
+    commentaryContinue.addEventListener('click', function () {
+      var callback = commentaryContinueCallback;
+      commentaryContinueCallback = null;
+      commentaryContinue.hidden = true;
+      commentary.hidden = true;
+      if (callback) callback();
+    });
+  }
+
   function beginPuzzle(index) {
     window.clearTimeout(replyTimer);
     puzzleIndex = index;
     var puzzle = puzzles[index];
+    if (commentary) commentary.hidden = true;
+    if (commentaryContinue) commentaryContinue.hidden = true;
     chess = new window.Chess();
     if (!chess.load(puzzle.fen)) throw new Error('Başlangıç konumu yüklenemedi: ' + puzzle.id);
-    expected = studyMode ? puzzle.trigger : puzzle.solution;
-    board.orientation(expected.color === 'b' ? 'black' : 'white');
+    expected = userStartsMove ? puzzle.trigger : puzzle.solution;
+    var winningColor = puzzle.result === '1-0' ? 'w' : puzzle.result === '0-1' ? 'b' : expected.color;
+    board.orientation(winningColor === 'b' ? 'black' : 'white');
     board.position(puzzle.fen, false);
-    message.textContent = 'Son hamle oynatılıyor…';
+    message.textContent = commentaryMode ? 'Hamleyi kazanan taraf olarak bulun.' : 'Son hamle oynatılıyor…';
     nextButton.hidden = true;
     inputEnabled = false;
     thinkingStartedAt = null;
     updateProgress();
 
-    if (!studyMode) {
+    if (!userStartsMove) {
       var trigger = chess.move({ from: puzzle.trigger.from, to: puzzle.trigger.to, promotion: 'q' });
       if (!trigger) throw new Error('Sorunun son hamlesi oynatılamadı: ' + puzzle.id);
       board.position(chess.fen(), true);
     }
-    replyTimer = window.setTimeout(function () {
+    var enableInput = function () {
       if (sessionEnded) return;
-      inputEnabled = true;
-      thinkingStartedAt = getSessionElapsedMs();
-      message.textContent = 'Sıra sizde. Kazandıran hamleyi bulun.';
-    }, 300);
+      replyTimer = window.setTimeout(function () {
+        if (sessionEnded) return;
+        inputEnabled = true;
+        thinkingStartedAt = getSessionElapsedMs();
+        message.textContent = 'Sıra sizde. Kazandıran hamleyi bulun.';
+      }, 300);
+    };
+    showComment(puzzle.trigger, enableInput);
   }
 
   function moveMatches(node, move) {
@@ -245,32 +295,37 @@
 
       inputEnabled = false;
       thinkingStartedAt = null;
-      expected = accepted.next;
-      var reply = expected;
-      if (!reply) {
-        finishPuzzle();
-        return;
-      }
-      replyTimer = window.setTimeout(function () {
-        if (sessionEnded) return;
-        var response = chess.move({ from: reply.from, to: reply.to, promotion: 'q' });
-        if (!response) {
-          error.hidden = false;
-          error.textContent = 'PGN çözümündeki rakip hamlesi oynatılamadı.';
+      showComment(accepted, function () {
+        expected = accepted.next;
+        var reply = expected;
+        if (!reply) {
+          finishPuzzle();
           return;
         }
-        expected = reply.next;
-        board.position(chess.fen(), true);
-        if (!expected) finishPuzzle();
-        else {
-          replyTimer = window.setTimeout(function () {
-            if (sessionEnded) return;
-            inputEnabled = true;
-            thinkingStartedAt = getSessionElapsedMs();
-            message.textContent = 'Sıra sizde. Devam yolunu bulun.';
-          }, 260);
-        }
-      }, 260);
+        replyTimer = window.setTimeout(function () {
+          if (sessionEnded) return;
+          var response = chess.move({ from: reply.from, to: reply.to, promotion: 'q' });
+          if (!response) {
+            error.hidden = false;
+            error.textContent = 'PGN çözümündeki rakip hamlesi oynatılamadı.';
+            return;
+          }
+          expected = reply.next;
+          board.position(chess.fen(), true);
+          showComment(reply, function () {
+            if (!expected) {
+              finishPuzzle();
+              return;
+            }
+            replyTimer = window.setTimeout(function () {
+              if (sessionEnded) return;
+              inputEnabled = true;
+              thinkingStartedAt = getSessionElapsedMs();
+              message.textContent = 'Sıra sizde. Devam yolunu bulun.';
+            }, 260);
+          });
+        }, 260);
+      });
     },
     onSnapEnd: function () {
       if (chess) board.position(chess.fen());
