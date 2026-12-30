@@ -34,24 +34,6 @@
 1. Ka3! Kd4 2. Rh4+ Kc3 3. Rh3+ Kd2 4. Rh2+ Kc1 (4... Ke3 5. Rh3+ Kf2 6. Rh1 Kg2 7. Rc1 Kf2 8. Kb2 Ke2 9. Kc3!) 5. Rh1+ { 1/2-1/2 The game is a draw. } 1/2-1/2
 
 
-[Event "Il Puttino"]
-[Date "1634.??.??"]
-[White "Salvio, A"]
-[Result "1/2-1/2"]
-[Variant "Standard"]
-[ECO "?"]
-[Opening "?"]
-[StudyName "ncd's Study"]
-[ChapterName "Salvio, A"]
-[ChapterURL "https://lichess.org/study/OUJtIoAE/HSolCkuC"]
-[Annotator "https://lichess.org/@/ncd"]
-[FEN "8/8/8/8/3pk3/4p3/4Kp2/3R4 w - - 0 1"]
-[SetUp "1"]
-[Orientation "white"]
-
-1. Rh1! d3+ 2. Kf1 Kf3 3. Rh3+ Kf4 4. Rh8 { 1/2-1/2 The game is a draw. } 1/2-1/2
-
-
 [Event "Essai sur le Jeu des échecs#085"]
 [Date "1737.??.??"]
 [White "Stamma, P"]
