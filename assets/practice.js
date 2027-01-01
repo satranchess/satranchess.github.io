@@ -8,6 +8,75 @@
   var defaultSet = 'back-rank-2000-2200';
   var query = new URLSearchParams(window.location.search);
   var setSlug = query.get('set') || defaultSet;
+  var requestedLanguage = String(query.get('lang') || '').toLowerCase();
+  var browserLanguages = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'tr'];
+  var language = requestedLanguage === 'en' || requestedLanguage === 'tr' ?
+    requestedLanguage :
+    browserLanguages.some(function (code) { return /^tr(?:-|$)/i.test(code); }) ? 'tr' : 'en';
+  var english = language === 'en';
+  var texts = english ? {
+    backRankTitle: 'Back-rank mate',
+    invalidSet: 'Invalid set link. Use only English letters, numbers and hyphens in the set name.',
+    setLoadError: 'Could not load ',
+    pgnMissing: 'No puzzles found in the PGN file.',
+    noSolutions: 'Solution moves are missing.',
+    badFen: 'Could not read the FEN.',
+    badStartMove: 'Could not play the move after the starting position.',
+    questionFallback: 'Question ',
+    history: 'History',
+    solved: 'Solved',
+    gameFallback: 'Game ',
+    question: 'Question ',
+    sessionTitle: 'Session time',
+    completedSet: 'Set completed. Session time: ',
+    downloadResults: 'Download the results file.',
+    endedIncomplete: 'Session ended. The unfinished puzzle was added to the results.',
+    ended: 'Session ended. Download the results file.',
+    correct: 'Correct! You solved this puzzle.',
+    commentaryContinue: 'Continue',
+    winningMove: 'Find the move for the winning side.',
+    lastMove: 'Playing the last move…',
+    previouslySolved: 'This puzzle was solved earlier.',
+    yourMoveWin: 'Your turn. Find the winning move.',
+    wrongMove: 'That move is not the solution. Try again.',
+    badReply: 'Could not play the opponent move from the PGN solution.',
+    yourMoveContinue: 'Your turn. Find the continuation.',
+    historyLabel: 'Puzzle history',
+    puzzleBoard: 'Chess board',
+    chessTime: 'Elapsed active time',
+    promotionTitle: 'Choose the promotion piece',
+    queen: 'Queen',
+    rook: 'Rook',
+    bishop: 'Bishop',
+    knight: 'Knight',
+    setupInstruction: 'The position is on the board. It is your turn. Find the best continuation.',
+    setupNote: 'Your moves and thinking time will be measured. At the end of the session, you can download the results as CSV. After refreshing, your current puzzle is restored.',
+    start: 'Start practice',
+    next: 'Next puzzle',
+    end: 'End session',
+    download: 'Download CSV results',
+    loaded: ' puzzles loaded.',
+    confirmEnd: 'End the session now and prepare the results file? Any unfinished puzzle will also be added to the CSV with its time and attempts.',
+    setComplete: 'Set completed. Download the results file.',
+    incompleteStatus: 'Incomplete',
+    solvedStatus: 'Solved',
+    csvQuestion: 'Question',
+    csvPuzzle: 'Lichess ID',
+    csvRating: 'Rating',
+    csvThemes: 'Themes',
+    csvAttempts: 'Attempt count',
+    csvWrong: 'Wrong moves',
+    csvCorrect: 'Solution moves',
+    csvSeconds: 'Total thinking time (s)',
+    csvStatus: 'Status',
+    csvStarted: 'Session started (local)',
+    csvEnded: 'Session ended (local)',
+    csvSessionSeconds: 'Total active session time (s)'
+  } : null;
+  var t = function (key, turkish) { return english && texts[key] !== undefined ? texts[key] : turkish; };
+  document.documentElement.lang = language;
+  var site = document.querySelector('.site');
+  if (site) site.lang = language;
   var studyMode = /(^|-)Etud/i.test(setSlug);
   var commentaryMode = /(^|-)Yorumlu(?:-|$)/i.test(setSlug);
   var userStartsMove = studyMode || commentaryMode;
@@ -47,21 +116,71 @@
   var historySelect = document.getElementById('practice-history-select');
   var promotionDialog = document.getElementById('practice-promotion');
   var pendingPromotion = null;
-  var storageKey = 'satranchess-practice-' + setSlug;
+  var storageKey = 'satranchess-practice-' + language + '-' + setSlug;
   var savedState = null;
   var questionElapsedMs = [];
+
+  if (english) {
+    var setupInstruction = document.querySelector('.practice-setup-instruction');
+    var setupNote = document.querySelector('.practice-note');
+    var setupStart = document.getElementById('practice-start');
+    var setupEnd = document.getElementById('practice-end');
+    var setupDownload = document.getElementById('practice-download');
+    var setupNext = document.getElementById('practice-next');
+    var continueButton = document.getElementById('practice-commentary-continue');
+    var promotionTitle = document.getElementById('practice-promotion-title');
+    var sessionTimerLabel = document.querySelector('.practice-timer');
+    var historyLabel = document.querySelector('.practice-history label');
+    var boardLabel = document.getElementById('practice-board');
+    var themeToggle = document.getElementById('theme-toggle');
+    if (setupInstruction) setupInstruction.textContent = t('setupInstruction', 'Tahtadaki konumda hamle sırası sizde. En iyi devamı bulun.');
+    if (setupNote) setupNote.textContent = t('setupNote', 'Hamleleriniz ve düşünme süreniz ölçülür.');
+    if (setupStart) setupStart.textContent = t('start', 'Alıştırmaya başla');
+    if (setupEnd) setupEnd.textContent = t('end', 'Seansı bitir');
+    if (setupDownload) setupDownload.textContent = t('download', 'Sonuçları CSV indir');
+    if (setupNext) setupNext.textContent = t('next', 'Sonraki soru');
+    if (continueButton) continueButton.textContent = t('commentaryContinue', 'Devam et');
+    if (promotionTitle) promotionTitle.textContent = t('promotionTitle', 'Terfi taşını seçin');
+    if (sessionTimerLabel) sessionTimerLabel.firstChild.textContent = t('sessionTitle', 'Seans süresi') + ' ';
+    if (historyLabel) historyLabel.textContent = t('historyLabel', 'Soru geçmişi');
+    if (boardLabel) boardLabel.setAttribute('aria-label', t('puzzleBoard', 'Satranç tahtası'));
+    if (timer) timer.setAttribute('aria-label', t('chessTime', 'Geçen aktif süre'));
+    if (themeToggle) {
+      themeToggle.setAttribute('aria-label', 'Switch light / dark view');
+      themeToggle.setAttribute('title', 'Switch light / dark view');
+    }
+    var promotionNames = { q: 'queen', r: 'rook', b: 'bishop', n: 'knight' };
+    document.querySelectorAll('[data-promotion]').forEach(function (button) {
+      button.textContent = t(promotionNames[button.getAttribute('data-promotion')], button.textContent);
+    });
+  }
+  document.querySelectorAll('[data-practice-language]').forEach(function (link) {
+    link.setAttribute('aria-current', link.getAttribute('data-practice-language') === language ? 'true' : 'false');
+    link.addEventListener('click', function (event) {
+      event.preventDefault();
+      var params = new URLSearchParams(window.location.search);
+      params.set('lang', link.getAttribute('data-practice-language'));
+      window.location.search = params.toString();
+    });
+  });
 
   if (!/^[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*$/.test(setSlug)) {
     startButton.disabled = true;
     error.hidden = false;
-    error.textContent = 'Set bağlantısı geçersiz. Set adında yalnızca İngilizce harfler, rakamlar ve tire kullanın.';
+    error.textContent = t('invalidSet', 'Set bağlantısı geçersiz. Set adında yalnızca İngilizce harfler, rakamlar ve tire kullanın.');
     return;
   }
   if (!setTitle || !setTitle.trim()) {
-    setTitle = setSlug === defaultSet ? 'Arka sıra matı' :
+    setTitle = setSlug === defaultSet ? t('backRankTitle', 'Arka sıra matı') :
       setSlug.replace(/-/g, ' ').replace(/^[a-z]/, function (letter) { return letter.toLocaleUpperCase('tr-TR'); });
   } else {
     setTitle = setTitle.trim();
+    if (english) {
+      var englishTitles = {
+        'Arka sıra matı': 'Back-rank mate'
+      };
+      if (englishTitles[setTitle]) setTitle = englishTitles[setTitle];
+    }
   }
   title.textContent = setTitle;
   setupTitle.textContent = setTitle;
@@ -79,23 +198,29 @@
 
   function loadPuzzles() {
     return fetch('/assets/puzzles/' + setSlug + '.pgn').then(function (response) {
-      if (!response.ok) throw new Error(setSlug + '.pgn dosyası yüklenemedi (HTTP ' + response.status + ').');
+      if (!response.ok) throw new Error(english ?
+        'Could not load ' + setSlug + '.pgn (HTTP ' + response.status + ').' :
+        setSlug + '.pgn dosyası yüklenemedi (HTTP ' + response.status + ').');
       return response.text();
     }).then(function (text) {
       var games = gameTexts(text);
-      if (!games.length) throw new Error('PGN dosyasında soru bulunamadı.');
+      if (!games.length) throw new Error(t('pgnMissing', 'PGN dosyasında soru bulunamadı.'));
       puzzles = games.map(function (game, index) {
         var headers = window.ChessPublica.parseHeaders(game);
         var tree = window.ChessPublica.buildMoveTree(game);
-        if (!tree || !tree.next) throw new Error((headers.Event || ('Soru ' + (index + 1))) + ': Çözüm hamleleri eksik.');
+        var fallbackQuestion = english ? 'Question ' + (index + 1) : 'Soru ' + (index + 1);
+        if (!tree || !tree.next) throw new Error((headers.Event || fallbackQuestion) + ': ' +
+          t('noSolutions', 'Çözüm hamleleri eksik.'));
         var position = new window.Chess();
         var startingFen = headers.FEN || position.fen();
-        if (!position.load(startingFen)) throw new Error((headers.Event || ('Soru ' + (index + 1))) + ': FEN okunamadı.');
+        if (!position.load(startingFen)) throw new Error((headers.Event || fallbackQuestion) + ': ' +
+          t('badFen', 'FEN okunamadı.'));
         if (!position.move({ from: tree.from, to: tree.to, promotion: getPromotion(tree) })) {
-          throw new Error((headers.Event || ('Soru ' + (index + 1))) + ': Başlangıç konumundan sonraki hamle oynatılamadı.');
+          throw new Error((headers.Event || fallbackQuestion) + ': ' +
+            t('badStartMove', 'Başlangıç konumundan sonraki hamle oynatılamadı.'));
         }
         return {
-          id: (headers.Event || 'Soru ' + (index + 1)).replace(/^Lichess Puzzle\s+/i, ''),
+          id: (headers.Event || fallbackQuestion).replace(/^Lichess Puzzle\s+/i, ''),
           displayName: headers.ChapterName || headers.Event || '',
           rating: headers.LichessPuzzleRating || '',
           themes: (headers.LichessPuzzleTags || '').split(',').map(function (tag) { return tag.trim(); }).filter(Boolean),
@@ -146,23 +271,23 @@
     historySelect.textContent = '';
     var placeholder = document.createElement('option');
     placeholder.value = '';
-    placeholder.textContent = 'Geçmiş';
+    placeholder.textContent = t('history', 'Geçmiş');
     historySelect.appendChild(placeholder);
     puzzles.forEach(function (puzzle, index) {
       var option = document.createElement('option');
       option.value = String(index);
       var label = commentaryMode ?
-        (index + 1) + '. ' + (puzzle.displayName || 'Oyun ' + (index + 1)) :
-        'Soru ' + (index + 1);
+        (index + 1) + '. ' + (puzzle.displayName || t('gameFallback', 'Oyun ') + (index + 1)) :
+        t('question', 'Soru ') + (index + 1);
       option.textContent = label +
-        (solvedPuzzles[puzzle.id] ? ' — Çözüldü' : '');
+        (solvedPuzzles[puzzle.id] ? ' — ' + t('solved', 'Çözüldü') : '');
       historySelect.appendChild(option);
     });
     if (puzzleIndex >= 0) historySelect.value = String(puzzleIndex);
   }
 
   function updateProgress() {
-    progress.textContent = 'Soru ' + (puzzleIndex + 1);
+    progress.textContent = t('question', 'Soru ') + (puzzleIndex + 1);
   }
 
   function getSessionElapsedMs() {
@@ -224,12 +349,12 @@
     endButton.hidden = true;
     downloadButton.hidden = false;
     if (completed) {
-      message.textContent = 'Set tamamlandı. Seans süresi: ' + formatElapsedTime(sessionElapsedMs) +
-        '. Sonuç dosyasını indirebilirsiniz.';
+      message.textContent = t('completedSet', 'Set tamamlandı. Seans süresi: ') + formatElapsedTime(sessionElapsedMs) +
+        '. ' + t('downloadResults', 'Sonuç dosyasını indirebilirsiniz.');
     } else if (incomplete) {
-      message.textContent = 'Seans bitirildi. Yarım kalan soru da sonuçlara eklendi.';
+      message.textContent = t('endedIncomplete', 'Seans bitirildi. Yarım kalan soru da sonuçlara eklendi.');
     } else {
-      message.textContent = 'Seans bitirildi. Sonuç dosyasını indirebilirsiniz.';
+      message.textContent = t('ended', 'Seans bitirildi. Sonuç dosyasını indirebilirsiniz.');
     }
     downloadButton.focus();
   }
@@ -262,7 +387,7 @@
     if (puzzleIndex + 1 === puzzles.length) {
       finishSession(true);
     } else {
-      message.textContent = 'Doğru! Bu soruyu çözdünüz.';
+      message.textContent = t('correct', 'Doğru! Bu soruyu çözdünüz.');
       nextButton.hidden = false;
       nextButton.focus();
     }
@@ -311,12 +436,14 @@
     if (commentary) commentary.hidden = true;
     if (commentaryContinue) commentaryContinue.hidden = true;
     chess = new window.Chess();
-    if (!chess.load(puzzle.fen)) throw new Error('Başlangıç konumu yüklenemedi: ' + puzzle.id);
+    if (!chess.load(puzzle.fen)) throw new Error(t('badFen', 'Başlangıç konumu yüklenemedi: ') + puzzle.id);
     expected = userStartsMove ? puzzle.trigger : puzzle.solution;
     var winningColor = puzzle.result === '1-0' ? 'w' : puzzle.result === '0-1' ? 'b' : expected.color;
     board.orientation(winningColor === 'b' ? 'black' : 'white');
     board.position(puzzle.fen, false);
-    message.textContent = commentaryMode ? 'Hamleyi kazanan taraf olarak bulun.' : 'Son hamle oynatılıyor…';
+    message.textContent = commentaryMode ?
+      t('winningMove', 'Hamleyi kazanan taraf olarak bulun.') :
+      t('lastMove', 'Son hamle oynatılıyor…');
     nextButton.hidden = true;
     inputEnabled = false;
     thinkingStartedAt = null;
@@ -325,7 +452,7 @@
     saveState();
     if (solvedPuzzles[puzzle.id]) {
       pauseSessionTimer();
-      message.textContent = 'Bu soru daha önce çözüldü.';
+      message.textContent = t('previouslySolved', 'Bu soru daha önce çözüldü.');
     } else {
       resumeSessionTimer();
     }
@@ -345,7 +472,7 @@
         if (sessionEnded) return;
         inputEnabled = true;
         thinkingStartedAt = getSessionElapsedMs();
-        message.textContent = 'Sıra sizde. Kazandıran hamleyi bulun.';
+        message.textContent = t('yourMoveWin', 'Sıra sizde. Kazandıran hamleyi bulun.');
       }, 300);
     };
     showComment(puzzle.trigger, enableInput);
@@ -365,7 +492,7 @@
     record(move.san, !!accepted);
     if (!accepted) {
       chess.undo();
-      message.textContent = 'Bu hamle çözüm değil. Yeniden deneyin.';
+      message.textContent = t('wrongMove', 'Bu hamle çözüm değil. Yeniden deneyin.');
       return 'snapback';
     }
 
@@ -383,7 +510,7 @@
         var response = chess.move({ from: reply.from, to: reply.to, promotion: getPromotion(reply) });
         if (!response) {
           error.hidden = false;
-          error.textContent = 'PGN çözümündeki rakip hamlesi oynatılamadı.';
+          error.textContent = t('badReply', 'PGN çözümündeki rakip hamlesi oynatılamadı.');
           return;
         }
         expected = reply.next;
@@ -397,7 +524,7 @@
             if (sessionEnded) return;
             inputEnabled = true;
             thinkingStartedAt = getSessionElapsedMs();
-            message.textContent = 'Sıra sizde. Devam yolunu bulun.';
+            message.textContent = t('yourMoveContinue', 'Sıra sizde. Devam yolunu bulun.');
           }, 260);
         });
       }, 260);
@@ -467,11 +594,11 @@
 
   function downloadResults() {
     var columns = [
-      ['Soru', 'number'], ['Lichess ID', 'puzzle'], ['Reyting', 'rating'], ['Temalar', 'themes'],
-      ['Deneme sayısı', 'attempts'], ['Yanlış denemeler', 'wrongMoves'], ['Çözüm hamleleri', 'correctMoves'],
-      ['Toplam düşünme süresi (sn)', 'seconds'], ['Durum', 'status'],
-      ['Seans başlangıcı (yerel)', 'sessionStarted'], ['Seans bitişi (yerel)', 'sessionEnded'],
-      ['Toplam aktif seans süresi (sn)', 'sessionSeconds']
+      [t('csvQuestion', 'Soru'), 'number'], [t('csvPuzzle', 'Lichess ID'), 'puzzle'], [t('csvRating', 'Reyting'), 'rating'], [t('csvThemes', 'Temalar'), 'themes'],
+      [t('csvAttempts', 'Deneme sayısı'), 'attempts'], [t('csvWrong', 'Yanlış denemeler'), 'wrongMoves'], [t('csvCorrect', 'Çözüm hamleleri'), 'correctMoves'],
+      [t('csvSeconds', 'Toplam düşünme süresi (sn)'), 'seconds'], [t('csvStatus', 'Durum'), 'status'],
+      [t('csvStarted', 'Seans başlangıcı (yerel)'), 'sessionStarted'], [t('csvEnded', 'Seans bitişi (yerel)'), 'sessionEnded'],
+      [t('csvSessionSeconds', 'Toplam aktif seans süresi (sn)'), 'sessionSeconds']
     ];
     var quote = function (value) { return '"' + String(value == null ? '' : value).replace(/"/g, '""') + '"'; };
     var groups = Object.create(null), order = [];
@@ -486,7 +613,8 @@
       var group = groups[result.puzzle];
       group.attempts++;
       group.seconds += result.seconds;
-      (result.correct ? group.correctMoves : group.wrongMoves).push(result.move + ' (' + result.seconds.toFixed(1) + ' sn)');
+      (result.correct ? group.correctMoves : group.wrongMoves).push(result.move + ' (' +
+        result.seconds.toFixed(1) + (english ? ' s' : ' sn') + ')');
     });
     var currentPuzzle = puzzles[puzzleIndex];
     if (currentPuzzle && !groups[currentPuzzle.id]) {
@@ -508,9 +636,9 @@
         wrongMoves: group.wrongMoves.join(' → '),
         correctMoves: group.correctMoves.join(' → '),
         seconds: group.seconds.toFixed(1),
-        status: solvedPuzzles[id] ? 'Çözüldü' : 'Yarım kaldı',
-        sessionStarted: sessionStartDate ? sessionStartDate.toLocaleString('tr-TR') : '',
-        sessionEnded: sessionEndDate ? sessionEndDate.toLocaleString('tr-TR') : '',
+        status: solvedPuzzles[id] ? t('solvedStatus', 'Çözüldü') : t('incompleteStatus', 'Yarım kaldı'),
+        sessionStarted: sessionStartDate ? sessionStartDate.toLocaleString(english ? 'en-US' : 'tr-TR') : '',
+        sessionEnded: sessionEndDate ? sessionEndDate.toLocaleString(english ? 'en-US' : 'tr-TR') : '',
         sessionSeconds: (sessionElapsedMs / 1000).toFixed(1)
       };
     });
@@ -520,7 +648,8 @@
     var url = URL.createObjectURL(new Blob(['\uFEFF' + csv], { type: 'text/csv;charset=utf-8' }));
     var link = document.createElement('a');
     link.href = url;
-    link.download = 'satranchess-sonuclar-' + new Date().toISOString().slice(0, 10) + '.csv';
+    link.download = (english ? 'satranchess-results-' : 'satranchess-sonuclar-') +
+      new Date().toISOString().slice(0, 10) + '.csv';
     link.click();
     window.setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
   }
@@ -541,7 +670,7 @@
       sessionActive = true;
       var startIndex = Number.isInteger(puzzleIndex) ? puzzleIndex : 0;
       startIndex = Math.max(0, Math.min(startIndex, puzzles.length - 1));
-      message.textContent = count + ' soru yüklendi.';
+      message.textContent = english ? count + t('loaded', ' puzzles loaded.') : count + ' soru yüklendi.';
       updateHistory();
       beginPuzzle(startIndex);
     }).catch(function (err) {
@@ -554,7 +683,7 @@
   nextButton.addEventListener('click', function () {
     if (puzzleIndex + 1 >= puzzles.length) {
       nextButton.hidden = true;
-      message.textContent = 'Set tamamlandı. Sonuç dosyasını indirebilirsiniz.';
+      message.textContent = t('setComplete', 'Set tamamlandı. Sonuç dosyasını indirebilirsiniz.');
       return;
     }
     try { beginPuzzle(puzzleIndex + 1); } catch (err) {
@@ -563,7 +692,7 @@
     }
   });
   endButton.addEventListener('click', function () {
-    if (!window.confirm('Seansı şimdi bitirip sonuç dosyasını hazırlamak istiyor musunuz? Varsa yarım kalan sorunun süre ve denemeleri CSV’ye eklenir.')) return;
+    if (!window.confirm(t('confirmEnd', 'Seansı şimdi bitirip sonuç dosyasını hazırlamak istiyor musunuz? Varsa yarım kalan sorunun süre ve denemeleri CSV’ye eklenir.'))) return;
     finishSession(false);
   });
   downloadButton.addEventListener('click', downloadResults);

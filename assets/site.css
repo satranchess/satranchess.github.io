@@ -229,6 +229,10 @@ a, .morebtn, .mv, .board-reset, .game-controls button, .theme-toggle { transitio
 .site-single:has(.practice-app) { max-width: 44rem; }
 .practice-app { width: 100%; max-width: 44rem; margin-inline: auto; }
 .practice-app [hidden] { display: none !important; }
+.practice-language { display: flex; justify-content: flex-end; gap: .35rem; margin: 0 0 .75rem; font-size: .85rem; }
+.practice-language a { color: var(--muted); text-decoration: none; }
+.practice-language a[aria-current="true"] { color: var(--fg); font-weight: 700; }
+.practice-language a:hover, .practice-language a:focus-visible { text-decoration: underline; }
 .practice-note { color: var(--muted); }
 .practice-setup { display: grid; gap: .85rem; max-width: 36rem; }
 .practice-setup-title { margin: 0; font-family: var(--display); font-size: clamp(1.5rem, 5vw, 2rem); line-height: 1.1; letter-spacing: -.03em; }
