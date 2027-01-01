@@ -250,6 +250,15 @@ a, .morebtn, .mv, .board-reset, .game-controls button, .theme-toggle { transitio
 .practice-commentary-continue { margin: .65rem 0 .15rem; }
 .practice-message { min-height: 1.6em; margin: .8rem 0; font-weight: 600; }
 .practice-actions { display: flex; flex-wrap: wrap; gap: .65rem; }
+.practice-history { display: flex; align-items: center; gap: .65rem; margin: 0 0 .75rem; }
+.practice-history label { color: var(--muted); font-size: .9rem; }
+.practice-history select { min-width: 12rem; padding: .45rem .6rem; border: 1px solid var(--rule); border-radius: .35rem; background: var(--bg); color: var(--fg); font: inherit; }
+.practice-promotion[hidden] { display: none; }
+.practice-promotion { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 1rem; background: rgb(0 0 0 / 55%); }
+.practice-promotion-panel { width: min(26rem, 100%); padding: 1rem; border: 1px solid var(--rule); border-radius: .5rem; background: var(--bg); color: var(--fg); }
+.practice-promotion-panel h2 { margin: 0 0 .8rem; font-size: 1.1rem; }
+.practice-promotion-actions { display: grid; grid-template-columns: repeat(4, 1fr); gap: .5rem; }
+.practice-promotion-piece { min-height: 3rem; border: 1px solid var(--fg); border-radius: .35rem; background: var(--bg); color: var(--fg); font: inherit; font-weight: 600; cursor: pointer; }
 .practice-button-secondary { background: transparent; color: var(--fg); }
 .practice-error { padding: .8rem; border: 1px solid #c33; border-radius: .35rem; color: #c33; }
 @media (min-width: 48rem) {

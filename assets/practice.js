@@ -44,6 +44,12 @@
   var partialThinkingSeconds = 0;
   var inputEnabled = false;
   var replyTimer = 0;
+  var historySelect = document.getElementById('practice-history-select');
+  var promotionDialog = document.getElementById('practice-promotion');
+  var pendingPromotion = null;
+  var storageKey = 'satranchess-practice-' + setSlug;
+  var savedState = null;
+  var questionElapsedMs = [];
 
   if (!/^[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*$/.test(setSlug)) {
     startButton.disabled = true;
@@ -60,6 +66,12 @@
   title.textContent = setTitle;
   setupTitle.textContent = setTitle;
   document.title = setTitle + ' – ' + document.title.split(' – ').pop();
+
+  function getPromotion(node) {
+    if (!node) return 'q';
+    var match = String(node.san || '').match(/=([qrbn])$/i);
+    return match ? match[1].toLowerCase() : 'q';
+  }
 
   function gameTexts(text) {
     return text.replace(/^\uFEFF/, '').split(/(?=^\[Event\s)/m).map(function (s) { return s.trim(); }).filter(Boolean);
@@ -79,7 +91,7 @@
         var position = new window.Chess();
         var startingFen = headers.FEN || position.fen();
         if (!position.load(startingFen)) throw new Error((headers.Event || ('Soru ' + (index + 1))) + ': FEN okunamadı.');
-        if (!position.move({ from: tree.from, to: tree.to, promotion: 'q' })) {
+        if (!position.move({ from: tree.from, to: tree.to, promotion: getPromotion(tree) })) {
           throw new Error((headers.Event || ('Soru ' + (index + 1))) + ': Başlangıç konumundan sonraki hamle oynatılamadı.');
         }
         return {
@@ -94,6 +106,54 @@
       });
       return puzzles.length;
     });
+  }
+
+  function loadSavedState() {
+    try {
+      var parsed = JSON.parse(localStorage.getItem(storageKey));
+      if (!parsed || !Array.isArray(parsed.solved) || !Number.isInteger(parsed.currentIndex)) return;
+      savedState = parsed;
+      sessionElapsedMs = Math.max(0, Number(parsed.elapsedMs) || 0);
+      puzzleIndex = Math.max(0, parsed.currentIndex);
+      questionElapsedMs = Array.isArray(parsed.questionElapsedMs) ? parsed.questionElapsedMs : [];
+      parsed.solved.forEach(function (id) { solvedPuzzles[id] = true; });
+    } catch (error) {
+      savedState = null;
+    }
+  }
+
+  function saveState() {
+    if (!puzzles.length) return;
+    var solved = [];
+    puzzles.forEach(function (puzzle) {
+      if (solvedPuzzles[puzzle.id]) solved.push(puzzle.id);
+    });
+    try {
+      localStorage.setItem(storageKey, JSON.stringify({
+        currentIndex: puzzleIndex,
+        elapsedMs: getSessionElapsedMs(),
+        questionElapsedMs: questionElapsedMs,
+        solved: solved
+      }));
+    } catch (error) {
+      // Storage may be unavailable in private browsing; the practice still works for this page.
+    }
+  }
+
+  function updateHistory() {
+    if (!historySelect) return;
+    historySelect.textContent = '';
+    var placeholder = document.createElement('option');
+    placeholder.value = '';
+    placeholder.textContent = 'Geçmiş';
+    historySelect.appendChild(placeholder);
+    puzzles.forEach(function (puzzle, index) {
+      var option = document.createElement('option');
+      option.value = String(index);
+      option.textContent = (index + 1) + '. ' + puzzle.id + (solvedPuzzles[puzzle.id] ? ' - Çözüldü' : '');
+      historySelect.appendChild(option);
+    });
+    if (puzzleIndex >= 0) historySelect.value = String(puzzleIndex);
   }
 
   function updateProgress() {
@@ -119,6 +179,11 @@
 
   function resumeSessionTimer() {
     if (!sessionActive || sessionEnded || document.hidden || sessionStartedAt !== null) return;
+    var currentPuzzle = puzzles[puzzleIndex];
+    if (currentPuzzle && solvedPuzzles[currentPuzzle.id]) {
+      updateTimer();
+      return;
+    }
     sessionStartedAt = performance.now();
     timerInterval = window.setInterval(updateTimer, 1000);
     updateTimer();
@@ -132,6 +197,7 @@
     window.clearInterval(timerInterval);
     timerInterval = 0;
     updateTimer();
+    saveState();
   }
 
   function finishSession(completed) {
@@ -185,6 +251,9 @@
     thinkingStartedAt = null;
     expected = null;
     solvedPuzzles[puzzles[puzzleIndex].id] = true;
+    pauseSessionTimer();
+    updateHistory();
+    saveState();
     if (puzzleIndex + 1 === puzzles.length) {
       finishSession(true);
     } else {
@@ -247,9 +316,21 @@
     inputEnabled = false;
     thinkingStartedAt = null;
     updateProgress();
+    updateHistory();
+    saveState();
+    if (solvedPuzzles[puzzle.id]) {
+      pauseSessionTimer();
+      message.textContent = 'Bu soru daha önce çözüldü.';
+    } else {
+      resumeSessionTimer();
+    }
 
     if (!userStartsMove) {
-      var trigger = chess.move({ from: puzzle.trigger.from, to: puzzle.trigger.to, promotion: 'q' });
+      var trigger = chess.move({
+        from: puzzle.trigger.from,
+        to: puzzle.trigger.to,
+        promotion: getPromotion(puzzle.trigger)
+      });
       if (!trigger) throw new Error('Sorunun son hamlesi oynatılamadı: ' + puzzle.id);
       board.position(chess.fen(), true);
     }
@@ -270,6 +351,54 @@
       (!move.promotion || node.san.indexOf('=' + move.promotion.toUpperCase()) !== -1);
   }
 
+  function executeDrop(source, target, promotion) {
+    var move = chess.move({ from: source, to: target, promotion: promotion });
+    if (!move) return 'snapback';
+
+    var candidates = [expected].concat(expected && expected.variations || []);
+    var accepted = candidates.filter(function (node) { return moveMatches(node, move); })[0];
+    record(move.san, !!accepted);
+    if (!accepted) {
+      chess.undo();
+      message.textContent = 'Bu hamle çözüm değil. Yeniden deneyin.';
+      return 'snapback';
+    }
+
+    inputEnabled = false;
+    thinkingStartedAt = null;
+    showComment(accepted, function () {
+      expected = accepted.next;
+      var reply = expected;
+      if (!reply) {
+        finishPuzzle();
+        return;
+      }
+      replyTimer = window.setTimeout(function () {
+        if (sessionEnded) return;
+        var response = chess.move({ from: reply.from, to: reply.to, promotion: getPromotion(reply) });
+        if (!response) {
+          error.hidden = false;
+          error.textContent = 'PGN çözümündeki rakip hamlesi oynatılamadı.';
+          return;
+        }
+        expected = reply.next;
+        board.position(chess.fen(), true);
+        showComment(reply, function () {
+          if (!expected) {
+            finishPuzzle();
+            return;
+          }
+          replyTimer = window.setTimeout(function () {
+            if (sessionEnded) return;
+            inputEnabled = true;
+            thinkingStartedAt = getSessionElapsedMs();
+            message.textContent = 'Sıra sizde. Devam yolunu bulun.';
+          }, 260);
+        });
+      }, 260);
+    });
+  }
+
   board = window.Chessboard(boardEl, {
     position: 'start',
     draggable: true,
@@ -281,51 +410,16 @@
     },
     onDrop: function (source, target) {
       if (!inputEnabled) return 'snapback';
-      var move = chess.move({ from: source, to: target, promotion: 'q' });
-      if (!move) return 'snapback';
-
-      var candidates = [expected].concat(expected && expected.variations || []);
-      var accepted = candidates.filter(function (node) { return moveMatches(node, move); })[0];
-      record(move.san, !!accepted);
-      if (!accepted) {
-        chess.undo();
-        message.textContent = 'Bu hamle çözüm değil. Yeniden deneyin.';
+      var piece = chess.get(source);
+      var targetRank = target.charAt(1);
+      if (piece && piece.type === 'p' && (targetRank === '1' || targetRank === '8')) {
+        pendingPromotion = { source: source, target: target };
+        promotionDialog.hidden = false;
+        var firstButton = promotionDialog.querySelector('[data-promotion]');
+        if (firstButton) firstButton.focus();
         return 'snapback';
       }
-
-      inputEnabled = false;
-      thinkingStartedAt = null;
-      showComment(accepted, function () {
-        expected = accepted.next;
-        var reply = expected;
-        if (!reply) {
-          finishPuzzle();
-          return;
-        }
-        replyTimer = window.setTimeout(function () {
-          if (sessionEnded) return;
-          var response = chess.move({ from: reply.from, to: reply.to, promotion: 'q' });
-          if (!response) {
-            error.hidden = false;
-            error.textContent = 'PGN çözümündeki rakip hamlesi oynatılamadı.';
-            return;
-          }
-          expected = reply.next;
-          board.position(chess.fen(), true);
-          showComment(reply, function () {
-            if (!expected) {
-              finishPuzzle();
-              return;
-            }
-            replyTimer = window.setTimeout(function () {
-              if (sessionEnded) return;
-              inputEnabled = true;
-              thinkingStartedAt = getSessionElapsedMs();
-              message.textContent = 'Sıra sizde. Devam yolunu bulun.';
-            }, 260);
-          });
-        }, 260);
-      });
+      return executeDrop(source, target, null);
     },
     onSnapEnd: function () {
       if (chess) board.position(chess.fen());
@@ -333,6 +427,32 @@
   });
   if (window.ResizeObserver) new ResizeObserver(function () { board.resize(); }).observe(boardEl);
   else window.addEventListener('resize', function () { board.resize(); });
+
+  if (promotionDialog) {
+    promotionDialog.querySelectorAll('[data-promotion]').forEach(function (button) {
+      button.addEventListener('click', function () {
+        if (!pendingPromotion) return;
+        var promotion = button.getAttribute('data-promotion');
+        var pending = pendingPromotion;
+        pendingPromotion = null;
+        promotionDialog.hidden = true;
+        executeDrop(pending.source, pending.target, promotion);
+        board.position(chess.fen(), true);
+      });
+    });
+  }
+
+  if (historySelect) {
+    historySelect.addEventListener('change', function () {
+      if (historySelect.value === '') return;
+      var index = Number(historySelect.value);
+      if (!Number.isInteger(index) || index < 0 || index >= puzzles.length) return;
+      try { beginPuzzle(index); } catch (err) {
+        error.hidden = false;
+        error.textContent = err.message;
+      }
+    });
+  }
 
   document.addEventListener('visibilitychange', function () {
     if (!sessionActive || sessionEnded) return;
@@ -404,18 +524,21 @@
     startButton.disabled = true;
     error.hidden = true;
     loadPuzzles().then(function (count) {
+      loadSavedState();
       setup.hidden = true;
       session.hidden = false;
       startButton.disabled = false;
       board.resize();
-      sessionElapsedMs = 0;
-      sessionStartDate = new Date();
+      if (!savedState) sessionElapsedMs = 0;
+      sessionStartDate = sessionStartDate || new Date();
       sessionEndDate = null;
       sessionEnded = false;
       sessionActive = true;
-      resumeSessionTimer();
+      var startIndex = Number.isInteger(puzzleIndex) ? puzzleIndex : 0;
+      startIndex = Math.max(0, Math.min(startIndex, puzzles.length - 1));
       message.textContent = count + ' soru yüklendi.';
-      beginPuzzle(0);
+      updateHistory();
+      beginPuzzle(startIndex);
     }).catch(function (err) {
       startButton.disabled = false;
       error.hidden = false;
@@ -439,4 +562,9 @@
     finishSession(false);
   });
   downloadButton.addEventListener('click', downloadResults);
+
+  loadSavedState();
+  if (savedState) {
+    window.setTimeout(function () { startButton.click(); }, 0);
+  }
 })();

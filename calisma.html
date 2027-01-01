@@ -11,7 +11,7 @@ title: Arka sıra matı
   <div class="practice-setup" id="practice-setup">
     <h2 class="practice-setup-title" id="practice-setup-title">Arka sıra matı</h2>
     <p class="practice-setup-instruction">Tahtadaki konumda hamle sırası sizde. En iyi devamı bulun.</p>
-    <p class="practice-note">Hamleleriniz ve düşünme süreniz ölçülür. Seans sonunda sonuçları CSV olarak indirebilirsiniz. Sayfayı kapatırsanız kayıtlar silinir.</p>
+    <p class="practice-note">Hamleleriniz ve düşünme süreniz ölçülür. Seans sonunda sonuçları CSV olarak indirebilirsiniz. Yenileme sonrası kaldığınız soru devam eder.</p>
     <button class="practice-button" id="practice-start" type="button">Alıştırmaya başla</button>
   </div>
 
@@ -19,6 +19,12 @@ title: Arka sıra matı
     <div class="practice-session-status">
       <p class="practice-progress" id="practice-progress" aria-live="polite"></p>
       <p class="practice-timer">Seans süresi <time id="practice-timer" role="timer" aria-label="Geçen aktif süre">00:00</time></p>
+    </div>
+    <div class="practice-history">
+      <label for="practice-history-select">Soru geçmişi</label>
+      <select id="practice-history-select">
+        <option value="">Geçmiş</option>
+      </select>
     </div>
     <div class="practice-board-wrap">
       <div class="practice-board" id="practice-board" aria-label="Satranç tahtası"></div>
@@ -30,6 +36,17 @@ title: Arka sıra matı
       <button class="practice-button" id="practice-next" type="button" hidden>Sonraki soru</button>
       <button class="practice-button practice-button-secondary" id="practice-end" type="button">Seansı bitir</button>
       <button class="practice-button practice-button-secondary" id="practice-download" type="button" hidden>Sonuçları CSV indir</button>
+    </div>
+  </div>
+  <div class="practice-promotion" id="practice-promotion" role="dialog" aria-modal="true" aria-labelledby="practice-promotion-title" hidden>
+    <div class="practice-promotion-panel">
+      <h2 id="practice-promotion-title">Terfi taşını seçin</h2>
+      <div class="practice-promotion-actions">
+        <button type="button" class="practice-promotion-piece" data-promotion="q">Vezir</button>
+        <button type="button" class="practice-promotion-piece" data-promotion="r">Kale</button>
+        <button type="button" class="practice-promotion-piece" data-promotion="b">Fil</button>
+        <button type="button" class="practice-promotion-piece" data-promotion="n">At</button>
+      </div>
     </div>
   </div>
   <p class="practice-error" id="practice-error" role="alert" hidden></p>
