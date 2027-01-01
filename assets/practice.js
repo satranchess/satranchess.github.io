@@ -96,6 +96,7 @@
         }
         return {
           id: (headers.Event || 'Soru ' + (index + 1)).replace(/^Lichess Puzzle\s+/i, ''),
+          displayName: headers.ChapterName || headers.Event || '',
           rating: headers.LichessPuzzleRating || '',
           themes: (headers.LichessPuzzleTags || '').split(',').map(function (tag) { return tag.trim(); }).filter(Boolean),
           fen: startingFen,
@@ -150,7 +151,11 @@
     puzzles.forEach(function (puzzle, index) {
       var option = document.createElement('option');
       option.value = String(index);
-      option.textContent = (index + 1) + '. ' + puzzle.id + (solvedPuzzles[puzzle.id] ? ' - Çözüldü' : '');
+      var label = commentaryMode ?
+        (index + 1) + '. ' + (puzzle.displayName || 'Oyun ' + (index + 1)) :
+        'Soru ' + (index + 1);
+      option.textContent = label +
+        (solvedPuzzles[puzzle.id] ? ' — Çözüldü' : '');
       historySelect.appendChild(option);
     });
     if (puzzleIndex >= 0) historySelect.value = String(puzzleIndex);
