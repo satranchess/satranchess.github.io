@@ -3,6 +3,7 @@
 
   var setup = document.getElementById('practice-setup');
   var session = document.getElementById('practice-session');
+  var languageNav = document.getElementById('practice-language');
   if (!setup || !session || !window.ChessPublica || !window.Chessboard || !window.Chess) return;
 
   var defaultSet = 'back-rank-2000-2200';
@@ -661,6 +662,7 @@
       loadSavedState();
       setup.hidden = true;
       session.hidden = false;
+      if (languageNav) languageNav.hidden = true;
       startButton.disabled = false;
       board.resize();
       if (!savedState) sessionElapsedMs = 0;
